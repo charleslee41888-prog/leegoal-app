@@ -41,10 +41,25 @@
       .replace(/"/g, "&quot;");
   }
 
+  const NEWS_CATEGORIES = ["赚钱与就业", "科研与毕业", "AI与前沿科技"];
+  const NEWS_TOPICS = ["国家政策"];
+  const NEWS_FILTER_LABELS = {
+    "赚钱与就业": "赚钱就业",
+    "科研与毕业": "科研毕业",
+    "AI与前沿科技": "AI 前沿",
+    "国家政策": "国家政策",
+  };
+
   function newsCatBadge(cat) {
     if (cat === "AI与前沿科技") return "badge-ai";
     if (cat === "赚钱与就业") return "badge-fin";
     return "badge-bj";
+  }
+
+  function matchesNewsFilter(item, filter) {
+    if (filter === "ALL") return true;
+    if (NEWS_TOPICS.includes(filter)) return Array.isArray(item.topics) && item.topics.includes(filter);
+    return item.category === filter;
   }
 
   function promoStatusBadge(item) {
@@ -96,10 +111,11 @@
     const promoStats = hubData?.promos?.stats || {};
     if (activeTab === "news") {
       const issue = currentIssue();
-      const count = (hubData?.news?.items || []).filter((x) => x.date === issue).length;
+      const issueItems = (hubData?.news?.items || []).filter((x) => x.date === issue);
+      const count = issueItems.filter((x) => matchesNewsFilter(x, newsFilter)).length;
       headerTitle.textContent = "Leegoal · 新闻窗";
       headerSub.textContent = issue
-        ? `${issue} 期 · 本期 ${count} 条 · 共 ${issueDates().length} 期`
+        ? `${issue} 期 · ${newsFilter === "ALL" ? `本期 ${count} 条` : `${NEWS_FILTER_LABELS[newsFilter] || newsFilter} ${count} 条`} · 共 ${issueDates().length} 期`
         : "等待同步最新新闻";
     } else if (activeTab === "promos") {
       headerTitle.textContent = "Leegoal · 领鸡蛋";
@@ -140,9 +156,8 @@
       filterBar.classList.remove("hidden");
       const chips = [
         { id: "ALL", label: "全部" },
-        { id: "赚钱与就业", label: "赚钱就业" },
-        { id: "科研与毕业", label: "科研毕业" },
-        { id: "AI与前沿科技", label: "AI 前沿" },
+        ...NEWS_CATEGORIES.map((c) => ({ id: c, label: NEWS_FILTER_LABELS[c] })),
+        ...NEWS_TOPICS.map((t) => ({ id: t, label: NEWS_FILTER_LABELS[t] || t })),
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${newsFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
@@ -171,12 +186,16 @@
     const isRead = readSet.has(key);
     const isSaved = savedSet.has(key);
     const isHead = item.priority === "headline";
+    const topicBadges = (Array.isArray(item.topics) ? item.topics : [])
+      .map((t) => `<span class="badge badge-policy">${esc(t)}</span>`)
+      .join("");
     return `
       <article class="card ${isHead ? "headline" : ""} ${isRead ? "is-read" : ""}">
         <div class="card-meta">
           <div class="badges">
             ${isHead ? '<span class="badge badge-head">今日头条</span>' : ""}
             <span class="badge ${newsCatBadge(item.category)}">${esc(item.category)}</span>
+            ${topicBadges}
           </div>
           <span class="date-text">${esc(item.date)}</span>
         </div>
@@ -240,10 +259,11 @@
     }
     const list = all.filter((x) => {
       if (x.date !== issue) return false;
-      return newsFilter === "ALL" || x.category === newsFilter;
+      return matchesNewsFilter(x, newsFilter);
     });
     if (!list.length) {
-      viewRoot.innerHTML = `<div class="empty-box">${esc(issue)} 这一期没有该分类的内容，换期数或点右上角 ↻ 刷新。</div>`;
+      const fname = newsFilter === "ALL" ? "" : `该板块（${esc(newsFilter)}）`;
+      viewRoot.innerHTML = `<div class="empty-box">${esc(issue)} 这一期没有${fname ? fname + "的" : ""}内容，换期数或点右上角 ↻ 刷新。</div>`;
       return;
     }
     const heads = list.filter((x) => x.priority === "headline");

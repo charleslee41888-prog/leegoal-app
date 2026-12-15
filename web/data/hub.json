@@ -11,6 +11,9 @@
         "AI与前沿科技": 4,
         "赚钱与就业": 5,
         "科研与毕业": 2
+      },
+      "by_topic": {
+        "国家政策": 4
       }
     },
     "dates": [
@@ -34,7 +37,8 @@
           "Agent",
           "昇腾"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261215-nov-economic-data",
@@ -52,7 +56,8 @@
           "工业",
           "就业"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261215-consumption-tax-retail",
@@ -70,7 +75,10 @@
           "买车",
           "珠宝"
         ],
-        "archived": false
+        "archived": false,
+        "topics": [
+          "国家政策"
+        ]
       },
       {
         "id": "20261215-maimai-ai-jobs",
@@ -88,7 +96,8 @@
           "薪酬",
           "招聘"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261215-cas-ai-integrity",
@@ -106,7 +115,10 @@
           "生成式AI",
           "论文"
         ],
-        "archived": false
+        "archived": false,
+        "topics": [
+          "国家政策"
+        ]
       },
       {
         "id": "20261215-random-number-papers",
@@ -124,7 +136,8 @@
           "数据造假",
           "Nature"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261214-openai-gpt63-astra",
@@ -142,7 +155,8 @@
           "GPT-6.3",
           "API迁移"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261214-cewc-2027-policy",
@@ -160,7 +174,10 @@
           "人工智能+",
           "超长期特别国债"
         ],
-        "archived": false
+        "archived": false,
+        "topics": [
+          "国家政策"
+        ]
       },
       {
         "id": "20261214-google-gemini4-agent",
@@ -178,7 +195,8 @@
           "Gemini 4",
           "AI Agent"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261214-qwen4-open-weight",
@@ -196,7 +214,8 @@
           "开源模型",
           "多模态"
         ],
-        "archived": false
+        "archived": false,
+        "topics": []
       },
       {
         "id": "20261214-pboc-semiconductor",
@@ -214,7 +233,10 @@
           "半导体涨价",
           "类平准基金"
         ],
-        "archived": false
+        "archived": false,
+        "topics": [
+          "国家政策"
+        ]
       }
     ]
   },
@@ -1358,5 +1380,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-15T08:27:18+00:00"
+  "generated_at": "2026-12-15T08:51:33+00:00"
 }

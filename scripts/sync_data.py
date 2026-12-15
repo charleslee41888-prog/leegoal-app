@@ -93,6 +93,10 @@ def prepare_news(item, today):
     tags = item.get("tags")
     if not isinstance(tags, list) or not all(map(nonblank, tags)):
         raise ValueError("tags must be a list of nonempty strings")
+    topics = item.get("topics", [])
+    if not isinstance(topics, list) or not all(map(nonblank, topics)):
+        raise ValueError("topics must be a list of nonempty strings")
+    topics = list(dict.fromkeys(t.strip() for t in topics))
     if not isinstance(item.get("archived", False), bool):
         raise ValueError("archived must be a boolean")
     url = item["source_url"]
@@ -109,7 +113,7 @@ def prepare_news(item, today):
     ):
         raise ValueError("source_url must be an HTTP(S) article URL")
     day = parse_day(item.get("date"), "date")
-    return dict(item, category=category, archived=(today - day).days > 7)
+    return dict(item, category=category, topics=topics, archived=(today - day).days > 7)
 
 
 def build_news(data, today):
@@ -136,6 +140,7 @@ def build_news(data, today):
     dates = list(dict.fromkeys(item["date"] for item in items))
     archived = sum(item["archived"] for item in items)
     counts = Counter(item["category"] for item in items)
+    topic_counts = Counter(topic for item in items for topic in item["topics"])
     return {
         "updated_at": data["updated_at"],
         "latest_date": dates[0] if dates else None,
@@ -144,6 +149,7 @@ def build_news(data, today):
             "active": len(items) - archived,
             "archived": archived,
             "by_category": {category: counts[category] for category in CATEGORIES},
+            "by_topic": dict(sorted(topic_counts.items())),
         },
         "dates": dates,
         "items": items,

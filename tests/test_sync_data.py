@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TODAY = "2026-12-15"
 
 
-def news_item(item_id, day, category="AI与前沿科技", priority="pick"):
+def news_item(item_id, day, category="AI与前沿科技", priority="pick", **overrides):
     return {
         "id": item_id,
         "date": day,
@@ -24,6 +24,7 @@ def news_item(item_id, day, category="AI与前沿科技", priority="pick"):
         "lang": "zh",
         "priority": priority,
         "tags": ["测试"],
+        **overrides,
     }
 
 
@@ -106,11 +107,30 @@ class SyncDataTests(unittest.TestCase):
         self.assertEqual(news["stats"], {
             "total": 6, "active": 5, "archived": 1,
             "by_category": {"AI与前沿科技": 3, "赚钱与就业": 1, "科研与毕业": 2},
+            "by_topic": {},
         })
         self.assertEqual([item["id"] for item in news["items"]], [
             "headline", "a-ai", "z-ai", "jobs", "research", "expired",
         ])
         self.assertEqual([item["archived"] for item in news["items"]], [False] * 5 + [True])
+
+    def test_news_topics_passthrough(self):
+        self.set_news([
+            news_item("policy-a", TODAY, "赚钱与就业", topics=["国家政策", " 国家政策 "]),
+            news_item("policy-b", TODAY, "科研与毕业", topics=["国家政策"]),
+            news_item("plain", TODAY),
+        ])
+        self.sync_ok()
+        news = self.read_json(self.hub)["news"]
+        by_id = {item["id"]: item for item in news["items"]}
+        self.assertEqual(by_id["policy-a"]["topics"], ["国家政策"])
+        self.assertEqual(by_id["policy-b"]["category"], "科研与毕业")
+        self.assertEqual(by_id["plain"]["topics"], [])
+        self.assertEqual(news["stats"]["by_topic"], {"国家政策": 2})
+        self.set_news([news_item("bad", TODAY, topics="国家政策")])
+        result = self.sync()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("items[0]: topics", result.stderr)
 
     def test_news_retention_window(self):
         self.set_news([
