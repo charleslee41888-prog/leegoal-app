@@ -1,22 +1,131 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-14T19:45:00+08:00",
-    "latest_date": "2026-12-14",
+    "updated_at": "2026-12-15T14:20:00+08:00",
+    "latest_date": "2026-12-15",
     "stats": {
-      "total": 5,
-      "active": 5,
+      "total": 11,
+      "active": 11,
       "archived": 0,
       "by_category": {
-        "AI与前沿科技": 3,
-        "财经与商业": 2,
-        "国内与北京": 0
+        "AI与前沿科技": 4,
+        "财经与商业": 5,
+        "国内与北京": 2
       }
     },
     "dates": [
+      "2026-12-15",
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261215-deepseek-v41-flash-1214",
+        "date": "2026-12-15",
+        "category": "AI与前沿科技",
+        "title": "DeepSeek 迭代 V4.1-Flash-1214：英伟达与昇腾联合训练，主打自主操作电脑",
+        "summary": "12 月 14 日晚 DeepSeek 将 V4.1-Flash 迭代到 1214 版，由英伟达 GPU 与昇腾 950DT 联合训练，API 价格不变；新版强化自主操作电脑能力，可在 Codex、Claude Code 中读屏执行，官方演示了自动投简历、比价下单和改 PPT。",
+        "laoma_take": "你后台跑的就是它，白升级不用换 key，重复活儿让它干。",
+        "source_name": "DeepSeek API 文档",
+        "source_url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+        "lang": "zh",
+        "priority": "headline",
+        "tags": [
+          "DeepSeek",
+          "Agent",
+          "昇腾"
+        ],
+        "archived": false
+      },
+      {
+        "id": "20261215-nov-economic-data",
+        "date": "2026-12-15",
+        "category": "财经与商业",
+        "title": "11 月数据出炉：工业、社零、投资全线低于预期，地产投资仍跌 22.1%",
+        "summary": "11 月规上工业增加值增 4.6%、社零增 0.5%，均低于预期；1—11 月固投降 8.9%、地产投资降 22.1%，高技术制造业增 18.3%、出口增 23.4%，失业率 5.1% 持平。",
+        "laoma_take": "钱和订单都往高技术制造和出口跑，找工作选赛道比埋头努力重要。",
+        "source_name": "国家统计局",
+        "source_url": "https://www.gov.cn/lianbo/202612/content_7088948.htm",
+        "lang": "zh",
+        "priority": "headline",
+        "tags": [
+          "宏观数据",
+          "工业",
+          "就业"
+        ],
+        "archived": false
+      },
+      {
+        "id": "20261215-consumption-tax-retail",
+        "date": "2026-12-15",
+        "category": "财经与商业",
+        "title": "消费税改革落地：汽车、摩托车、游艇、珠宝 2027 年起改在零售环节征税",
+        "summary": "财政部等三部门 12 月 14 日公告，2027 年起小汽车、摩托车、游艇、珠宝玉石改在零售环节征消费税；珠宝玉石统一按 5%（原 10%），汽车计税价包含精品、装潢、服务等收费。",
+        "laoma_take": "买车别指望降价，精品装潢也算税基；想买玉石彩宝等到 1 月后。",
+        "source_name": "中国政府网",
+        "source_url": "https://www.gov.cn/lianbo/202612/content_7088779.htm",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "消费税",
+          "买车",
+          "珠宝"
+        ],
+        "archived": false
+      },
+      {
+        "id": "20261215-maimai-ai-jobs",
+        "date": "2026-12-15",
+        "category": "财经与商业",
+        "title": "脉脉报告：前 10 月新经济 AI 岗位量同比增 173.1%，AI 科学家月薪约 13.5 万",
+        "summary": "脉脉 12 月 14 日报告：1—10 月新经济 AI 岗位量同比增 173.1%，每 5 个新岗位约 2 个与 AI 相关；AI 科学家/负责人平均月薪约 13.5 万元，19.5% 招聘方愿为 AI 能力破格给薪。",
+        "laoma_take": "会调 AI 的人溢价这么高，实验室里搭 Agent 的活就是你的第二条简历。",
+        "source_name": "澎湃新闻",
+        "source_url": "https://www.thepaper.cn/newsDetail_forward_34694539",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "AI岗位",
+          "薪酬",
+          "招聘"
+        ],
+        "archived": false
+      },
+      {
+        "id": "20261215-cas-ai-integrity",
+        "date": "2026-12-15",
+        "category": "国内与北京",
+        "title": "中科院发第八次科研诚信提醒，专盯生成式 AI 的“选用—上传—使用—记录”",
+        "summary": "中科院科研道德委员会 11 日发布第八次诚信提醒（生成式 AI）：只能选已备案服务，个人信息、涉密数据、评审材料不得上传公共模型，能读本地文件的智能体要沙箱隔离，核心论述与图表需留存提示词并标注，责任不能推给 AI。",
+        "laoma_take": "不是不让用，是不让用完不认账：AI 碰过的段落，提示词和改稿记录都留着。",
+        "source_name": "中国科学院",
+        "source_url": "https://www.cas.cn/cm/202612/t20261214_5126394.shtml",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "科研诚信",
+          "生成式AI",
+          "论文"
+        ],
+        "archived": false
+      },
+      {
+        "id": "20261215-random-number-papers",
+        "date": "2026-12-15",
+        "category": "国内与北京",
+        "title": "AI 筛查百万篇论文：约 500 篇数据能用随机种子复现，含 20 篇 Nature",
+        "summary": "Blacklight 用 AI 扫描超 100 万篇论文，发现约 500 篇数值与 NumPy 随机数输出精确吻合，含 20 篇 Nature、168 篇 Nature Communications 及诺奖得主 David Baker 合著的一篇，至今无一撤稿。",
+        "laoma_take": "跑代码留的占位数据，将来就是撤稿证据；数据、脚本、种子都存好。",
+        "source_name": "IT之家",
+        "source_url": "https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczzwm1738753.shtml",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "科研诚信",
+          "数据造假",
+          "Nature"
+        ],
+        "archived": false
+      },
       {
         "id": "20261214-openai-gpt63-astra",
         "date": "2026-12-14",
@@ -1249,5 +1358,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-15T02:31:43+00:00"
+  "generated_at": "2026-12-15T06:15:58+00:00"
 }
