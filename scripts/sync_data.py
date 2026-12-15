@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SPACES = Path("C:/Users/lihaoran/HermesSpaces")
 HUB = ROOT / "web/data/hub.json"
 VERSION = ROOT / "web/version.json"
-CATEGORIES = ("AI与前沿科技", "财经与商业", "国内与北京")
-SOURCE_CATEGORIES = {"赚钱与就业": "财经与商业", "科研与毕业": "国内与北京"}
+CATEGORIES = ("AI与前沿科技", "赚钱与就业", "科研与毕业")
+SOURCE_CATEGORIES = {"财经与商业": "赚钱与就业", "国内与北京": "科研与毕业"}
 STATUSES = {"即将过期": "expiring", "可领": "available", "待验证": "unverified", "已结束": "expired"}
 STATUS_ORDER = {status: index for index, status in enumerate(STATUSES)}
 

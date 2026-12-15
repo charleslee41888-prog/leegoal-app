@@ -41,7 +41,7 @@
 
   function newsCatBadge(cat) {
     if (cat === "AI与前沿科技") return "badge-ai";
-    if (cat === "财经与商业") return "badge-fin";
+    if (cat === "赚钱与就业") return "badge-fin";
     return "badge-bj";
   }
 
@@ -101,9 +101,9 @@
       filterBar.classList.remove("hidden");
       const chips = [
         { id: "ALL", label: "全部" },
+        { id: "赚钱与就业", label: "赚钱就业" },
+        { id: "科研与毕业", label: "科研毕业" },
         { id: "AI与前沿科技", label: "AI 前沿" },
-        { id: "财经与商业", label: "财经商业" },
-        { id: "国内与北京", label: "国内与北京" },
         { id: "ARCHIVE", label: "历史归档" },
       ];
       filterBar.innerHTML = chips
@@ -268,8 +268,8 @@
         <h3>Leegoal 个人工作台</h3>
         <div class="settings-row"><span>当前版本</span><strong>v${APP_VERSION}</strong></div>
         <div class="settings-row"><span>最近数据同步</span><span>${esc(updated)}</span></div>
-        <div class="settings-row"><span>新闻窗定时</span><span>每天 14:00 自动更新</span></div>
-        <div class="settings-row"><span>领鸡蛋定时</span><span>每天 09:00 自动更新</span></div>
+        <div class="settings-row"><span>新闻窗定时</span><span>每天 07:30 采集 · 08:30 推微信</span></div>
+        <div class="settings-row"><span>领鸡蛋定时</span><span>每天 07:00 巡检 · 08:10 同步</span></div>
         <button class="primary-btn" id="btn-check-update">检查新版本 APK</button>
       </section>
       <section class="settings-card">

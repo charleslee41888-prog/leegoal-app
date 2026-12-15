@@ -105,7 +105,7 @@ class SyncDataTests(unittest.TestCase):
         self.assertEqual(news["updated_at"], "2026-12-15T03:10:00+00:00")
         self.assertEqual(news["stats"], {
             "total": 6, "active": 5, "archived": 1,
-            "by_category": {"AI与前沿科技": 3, "财经与商业": 1, "国内与北京": 2},
+            "by_category": {"AI与前沿科技": 3, "赚钱与就业": 1, "科研与毕业": 2},
         })
         self.assertEqual([item["id"] for item in news["items"]], [
             "headline", "a-ai", "z-ai", "jobs", "research", "expired",

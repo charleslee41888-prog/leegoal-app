@@ -1,0 +1,46 @@
+# Leegoal App · Hermes 维护与发版手册
+
+本仓库已正式交接给 Hermes Agent（老马）长期维护。李哥在微信或桌面端要求修改界面、加新板块、改图标、或发新 APK 时，按本手册直接执行。
+
+## 一、仓库与线上地址
+
+- **本地路径**：`C:\Users\lihaoran\HermesSpaces\leegoal-app`
+- **GitHub 仓库（小号隔离，勿与学术大号混淆）**：`https://github.com/charleslee41888-prog/leegoal-app`
+- **热更新托管（GitHub Pages）**：`https://charleslee41888-prog.github.io/leegoal-app/`
+- **Git 凭证**：已在本仓库配置 `credential.useHttpPath=true` 与独立 `origin`（含小号用户名），直接 `git push origin main` 即可（需保证 `HTTPS_PROXY=http://127.0.0.1:7890`）。
+
+## 二、核心目录与职责
+
+| 路径 | 职责 |
+|---|---|
+| `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（支持热更新、离线缓存、收藏/已读导出导入） |
+| `web/data/hub.json`, `web/version.json` | 由 `scripts/sync_data.py` 自动生成的数据与版本清单（勿手改 `hub.json`） |
+| `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json` 与 `lingjidan-space/data/promos.json` 并校验（仅标准库） |
+| `tests/test_sync_data.py` | 数据同步单元测试（改完脚本必须跑 `python -m unittest discover -s tests -v`） |
+| `assets/icon-only.png`, `assets/icon-foreground.png`, `assets/icon-background.png` | Android 自适应黑金桌面图标源图（1024x1024 PNG） |
+| `.github/workflows/deploy-pages.yml` | 推送 `web/**` 到 `main` 时自动部署 GitHub Pages 热更新 |
+| `.github/workflows/build-apk.yml` | 推送 `v*` 标签（或手动触发）时云端编译并签名发布 Android Release APK |
+
+## 三、两类更新的标准操作
+
+### 1. 界面 / 新功能 / 新板块更新（热更新，手机免重装 APK）
+1. 修改 `web/` 下的 HTML/CSS/JS；
+2. 顺手递增 `web/index.html` 里的 `?v=...` 查询参数以及 `web/sw.js` 里的 `CACHE_NAME`（绕过 Android WebView 缓存）；
+3. 若改了 `scripts/sync_data.py`，必须跑 `python -m unittest discover -s tests -v` 和 `python scripts/sync_data.py`；
+4. `git add` → `git commit` → `git push origin main`；约 40 秒后 GitHub Pages 自动生效，李哥在手机点右上角 `↻` 即可。
+
+### 2. 改桌面图标 / 加原生安卓权限 / 发新版 APK
+1. 替换 `assets/icon-only.png`、`assets/icon-foreground.png`、`assets/icon-background.png` 与 `web/assets/icon-*.png`；
+2. 同步升级 `package.json` 的 `version` 与 `web/app.js` 的 `APP_VERSION`（例如 `1.0.3`）；
+3. 运行：
+   `python scripts/sync_data.py --app-version 1.0.3 --version-code <递增整数> --apk-url "https://github.com/charleslee41888-prog/leegoal-app/releases/download/v1.0.3/Leegoal-v1.0.3.apk"`
+4. 提交并推标签：`git tag v1.0.3 && git push origin main --tags`（云端自动编译并发布 Release）。
+5. 固定签名证书存于本地 `.local-signing-secrets.txt`（已 gitignore，**严禁提交或泄露到公开仓库**）。
+
+## 四、早晨自动流水线（Hermes Cron）
+
+- `07:00`：`领鸡蛋 Space · 每日巡检`（更新 `promos.json` 并推微信）
+- `07:30`：`Muse 每日新闻窗`（早间采集、更新 `news.json`、生成 `dashboard.html` 与 `reports/YYYY-MM-DD.md`，不发微信）
+- `08:10`：`Leegoal 手机端自动同步`（`sync_leegoal.py`，0 Token 静默把最新新闻 + 领鸡蛋推上 GitHub Pages）
+- `08:30`：`Muse 每日新闻窗 · 08:30 准点推送`（`send_muse_report.py`，0 Token 准点把当天 `reports/YYYY-MM-DD.md` 推到微信）
+- `09:00`：`每日早安问候（北京）`
