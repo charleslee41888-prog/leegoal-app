@@ -276,9 +276,64 @@
         <h3>数据与缓存</h3>
         <div class="settings-row"><span>已读记录</span><span>${readSet.size} 条</span></div>
         <div class="settings-row"><span>本地收藏</span><span>${savedSet.size} 条</span></div>
+        <div class="btn-row">
+          <button class="primary-btn" id="btn-export-backup">📤 导出备份</button>
+          <button class="primary-btn" id="btn-toggle-import" style="background:#B45309;">📥 导入恢复</button>
+        </div>
+        <div id="backup-box" class="hidden">
+          <textarea id="backup-text" class="backup-area" placeholder="在此粘贴之前导出的备份 JSON…"></textarea>
+          <button class="primary-btn" id="btn-apply-import" style="background:#065F46;">确认恢复（合并现有记录）</button>
+        </div>
         <button class="primary-btn" id="btn-clear-read" style="background:#52525B;">清空已读状态</button>
       </section>
     `;
+
+    const backupBox = document.getElementById("backup-box");
+    const backupText = document.getElementById("backup-text");
+    const applyImportBtn = document.getElementById("btn-apply-import");
+
+    document.getElementById("btn-export-backup").addEventListener("click", async () => {
+      const payload = JSON.stringify({
+        app: "Leegoal",
+        exported_at: new Date().toISOString(),
+        saved: [...savedSet],
+        read: [...readSet],
+      });
+      backupText.value = payload;
+      backupBox.classList.remove("hidden");
+      applyImportBtn.classList.add("hidden");
+      try {
+        await navigator.clipboard.writeText(payload);
+        showToast("备份已复制，直接发给微信老马保存即可");
+      } catch {
+        backupText.focus();
+        backupText.select();
+        showToast("已生成备份文本，全选复制保存即可");
+      }
+    });
+
+    document.getElementById("btn-toggle-import").addEventListener("click", () => {
+      backupText.value = "";
+      backupBox.classList.remove("hidden");
+      applyImportBtn.classList.remove("hidden");
+      backupText.focus();
+    });
+
+    applyImportBtn.addEventListener("click", () => {
+      try {
+        const parsed = JSON.parse(backupText.value.trim());
+        const s = Array.isArray(parsed.saved) ? parsed.saved : [];
+        const r = Array.isArray(parsed.read) ? parsed.read : [];
+        if (!s.length && !r.length) throw new Error("empty");
+        s.forEach((k) => typeof k === "string" && savedSet.add(k));
+        r.forEach((k) => typeof k === "string" && readSet.add(k));
+        persistState();
+        showToast(`已恢复：收藏 ${s.length} 条，已读 ${r.length} 条`);
+        render();
+      } catch {
+        showToast("备份格式不对，请完整粘贴导出的 JSON");
+      }
+    });
 
     document.getElementById("btn-check-update").addEventListener("click", async () => {
       try {

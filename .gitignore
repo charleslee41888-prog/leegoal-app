@@ -7,4 +7,6 @@ android/.gradle/
 android/local.properties
 *.keystore
 *.jks
+*.p12
+.local-signing-secrets.txt
 dist/
