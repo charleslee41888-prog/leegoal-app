@@ -1,5 +1,6 @@
 (function () {
   const APP_VERSION = "1.0.2";
+  const UI_VERSION = "1.0.3-b4";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -125,7 +126,7 @@
       headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
     } else {
       headerTitle.textContent = "Leegoal · 我的";
-      headerSub.textContent = `v${APP_VERSION} · 支持云端热更新`;
+      headerSub.textContent = `安装包 v${APP_VERSION} · 界面 v${UI_VERSION}`;
     }
   }
 
@@ -328,7 +329,8 @@
     viewRoot.innerHTML = `
       <section class="settings-card">
         <h3>Leegoal 个人工作台</h3>
-        <div class="settings-row"><span>当前版本</span><strong>v${APP_VERSION}</strong></div>
+        <div class="settings-row"><span>安装包版本</span><strong>v${APP_VERSION}</strong></div>
+        <div class="settings-row"><span>界面版本（热更新）</span><strong>v${UI_VERSION}</strong></div>
         <div class="settings-row"><span>最近数据同步</span><span>${esc(updated)}</span></div>
         <div class="settings-row"><span>新闻窗定时</span><span>每天 07:30 采集 · 08:30 推微信</span></div>
         <div class="settings-row"><span>领鸡蛋定时</span><span>每天 07:00 巡检 · 08:10 同步</span></div>

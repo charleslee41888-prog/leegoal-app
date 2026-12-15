@@ -25,7 +25,7 @@
 
 ### 1. 界面 / 新功能 / 新板块更新（热更新，手机免重装 APK）
 1. 修改 `web/` 下的 HTML/CSS/JS；
-2. 顺手递增 `web/index.html` 里的 `?v=...` 查询参数以及 `web/sw.js` 里的 `CACHE_NAME`（绕过 Android WebView 缓存）；
+2. 顺手递增三处版本号：`web/index.html` 里的 `?v=...` 查询参数、`web/sw.js` 里的 `CACHE_NAME`、`web/app.js` 顶部的 `UI_VERSION`（例如统一 `1.0.3-b4`）。**绝对不要动 `APP_VERSION`**——那是安装包版本，只在发新 APK 时改（见第 2 类更新），否则点 ↻ 会误报「发现界面新版」乱 reload，「检查新版本 APK」也会拿旧包骗下载；「我的」页里「安装包版本」和「界面版本（热更新）」分开显示，李哥看界面版本来确认热更有没有到；
 3. 若改了 `scripts/sync_data.py`，必须跑 `python -m unittest discover -s tests -v` 和 `python scripts/sync_data.py`；
 4. `git add` → `git commit` → `git push origin main`；约 40 秒后 GitHub Pages 自动生效，李哥在手机点右上角 `↻` 即可。
 
