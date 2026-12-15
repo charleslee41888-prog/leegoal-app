@@ -7,7 +7,7 @@
 - **本地路径**：`C:\Users\lihaoran\HermesSpaces\leegoal-app`
 - **GitHub 仓库（小号隔离，勿与学术大号混淆）**：`https://github.com/charleslee41888-prog/leegoal-app`
 - **热更新托管（GitHub Pages）**：`https://charleslee41888-prog.github.io/leegoal-app/`
-- **Git 凭证**：已在本仓库配置 `credential.useHttpPath=true` 与独立 `origin`（含小号用户名），直接 `git push origin main` 即可（需保证 `HTTPS_PROXY=http://127.0.0.1:7890`）。
+- **Git 凭证**：已在本仓库配置 `credential.useHttpPath=true` 与独立 `origin`（含小号用户名）。本机 git 默认的 `credential.helper=helper-selector` 会要密码卡住，所以 `.git/config` 里加了 `credential.helper=""` + `credential.helper=manager`（走 Windows 凭据管理器里已存的 `git:https://github.com/charleslee41888-prog/leegoal-app.git`）。push 时带上 `GCM_INTERACTIVE=never GIT_TERMINAL_PROMPT=0 HTTPS_PROXY=http://127.0.0.1:7890`（需保证代理在跑），直接 `git push origin main` 即可。
 
 ## 二、核心目录与职责
 
