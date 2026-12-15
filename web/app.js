@@ -1,5 +1,5 @@
 (function () {
-  const APP_VERSION = "1.0.0";
+  const APP_VERSION = "1.0.1";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";

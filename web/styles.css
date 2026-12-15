@@ -2,7 +2,7 @@
   --bg: #FBF9F5;
   --surface: #FFFFFF;
   --surface-muted: #F3EFE6;
-  --header-bg: #18181B;
+  --header-bg: #09090B;
   --ink: #18181B;
   --ink-secondary: #52525B;
   --ink-muted: #71717A;
@@ -70,17 +70,13 @@ html, body {
   gap: 11px;
 }
 
-.brand-mark {
-  width: 34px;
-  height: 34px;
+.brand-mark-img {
+  width: 36px;
+  height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #F59E0B, #FDE68A);
-  color: #18181B;
-  font-family: Georgia, serif;
-  font-weight: 800;
-  font-size: 20px;
-  display: grid;
-  place-items: center;
+  object-fit: cover;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 
 .brand-name {
