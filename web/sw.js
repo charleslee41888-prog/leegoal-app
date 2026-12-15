@@ -1,4 +1,4 @@
-const CACHE_NAME = "leegoal-shell-v2";
+const CACHE_NAME = "leegoal-shell-v3";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -32,7 +32,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: "no-store" })
       .then((res) => {
         const copy = res.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));

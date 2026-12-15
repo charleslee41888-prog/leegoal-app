@@ -251,8 +251,18 @@
     viewRoot.innerHTML = html;
   }
 
+  function formatLocalTime(isoStr) {
+    if (!isoStr) return "尚未同步";
+    const d = new Date(isoStr);
+    if (Number.isNaN(d.getTime())) return String(isoStr).replace("T", " ").slice(0, 19);
+    return d.toLocaleString("zh-CN", {
+      year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+    }).replace(/\//g, "-");
+  }
+
   function renderSettingsTab() {
-    const updated = hubData?.generated_at ? hubData.generated_at.replace("T", " ").slice(0, 19) : "尚未同步";
+    const updated = formatLocalTime(hubData?.generated_at);
     viewRoot.innerHTML = `
       <section class="settings-card">
         <h3>Leegoal 个人工作台</h3>
@@ -335,7 +345,20 @@
     render();
   });
 
-  document.getElementById("btn-refresh").addEventListener("click", () => loadHub(true));
+  document.getElementById("btn-refresh").addEventListener("click", async () => {
+    try {
+      const res = await fetch(`./version.json?t=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) {
+        const ver = await res.json();
+        if (ver.latest_version && ver.latest_version !== APP_VERSION) {
+          showToast(`发现界面新版 v${ver.latest_version}，正在热更新…`);
+          setTimeout(() => window.location.reload(), 400);
+          return;
+        }
+      }
+    } catch {}
+    loadHub(true);
+  });
 
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
