@@ -19,6 +19,8 @@ CATEGORIES = ("AI与前沿科技", "赚钱与就业", "科研与毕业")
 SOURCE_CATEGORIES = {"财经与商业": "赚钱与就业", "国内与北京": "科研与毕业"}
 STATUSES = {"即将过期": "expiring", "可领": "available", "待验证": "unverified", "已结束": "expired"}
 STATUS_ORDER = {status: index for index, status in enumerate(STATUSES)}
+# 超过这个天数的新闻不再进入 hub.json（muse-daily-space 的 news.json 仍是全量），避免线上数据无限膨胀。
+NEWS_RETENTION_DAYS = 60
 
 
 def load_object(path):
@@ -130,6 +132,7 @@ def build_news(data, today):
         CATEGORIES.index(item["category"]),
         item["id"],
     ))
+    items = [item for item in items if (today - date.fromisoformat(item["date"])).days <= NEWS_RETENTION_DAYS]
     dates = list(dict.fromkeys(item["date"] for item in items))
     archived = sum(item["archived"] for item in items)
     counts = Counter(item["category"] for item in items)

@@ -8,6 +8,7 @@
   let activeTab = "news";
   let newsFilter = "ALL";
   let promoFilter = "ACTIVE";
+  let selectedIssue = null; // null = 始终跟随最新一期
 
   let readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
   let savedSet = new Set(JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"));
@@ -15,6 +16,7 @@
   const headerTitle = document.getElementById("header-title");
   const headerSub = document.getElementById("header-sub");
   const filterBar = document.getElementById("filter-bar");
+  const issueBar = document.getElementById("issue-bar");
   const viewRoot = document.getElementById("view-root");
   const offlineBanner = document.getElementById("offline-banner");
   const toastEl = document.getElementById("toast");
@@ -76,13 +78,28 @@
     render();
   }
 
+  function issueDates() {
+    const dates = Array.isArray(hubData?.news?.dates) ? hubData.news.dates.filter(Boolean) : [];
+    if (dates.length) return [...dates].sort().reverse();
+    const set = new Set((hubData?.news?.items || []).map((x) => x.date).filter(Boolean));
+    return [...set].sort().reverse();
+  }
+
+  function currentIssue() {
+    const dates = issueDates();
+    if (!dates.length) return null;
+    return dates.includes(selectedIssue) ? selectedIssue : dates[0];
+  }
+
   function renderHeader() {
     const newsStats = hubData?.news?.stats || {};
     const promoStats = hubData?.promos?.stats || {};
     if (activeTab === "news") {
+      const issue = currentIssue();
+      const count = (hubData?.news?.items || []).filter((x) => x.date === issue).length;
       headerTitle.textContent = "Leegoal · 新闻窗";
-      headerSub.textContent = hubData?.news?.latest_date
-        ? `${hubData.news.latest_date} 期 · 在架 ${newsStats.active || 0} 条`
+      headerSub.textContent = issue
+        ? `${issue} 期 · 本期 ${count} 条 · 共 ${issueDates().length} 期`
         : "等待同步最新新闻";
     } else if (activeTab === "promos") {
       headerTitle.textContent = "Leegoal · 领鸡蛋";
@@ -96,6 +113,28 @@
     }
   }
 
+  function renderIssueBar() {
+    if (activeTab !== "news") {
+      issueBar.classList.add("hidden");
+      issueBar.innerHTML = "";
+      return;
+    }
+    const dates = issueDates();
+    const cur = currentIssue();
+    issueBar.classList.remove("hidden");
+    if (!dates.length) {
+      issueBar.innerHTML = "";
+      return;
+    }
+    issueBar.innerHTML = dates
+      .map((d) => {
+        const isLatest = d === dates[0];
+        const wd = "日一二三四五六"[new Date(`${d}T00:00:00`).getDay()];
+        return `<button class="chip issue-chip ${d === cur ? "active" : ""}" data-issue="${esc(d)}">${esc(d.slice(5))} 周${wd}${isLatest ? '<span class="issue-latest">最新</span>' : ""}</button>`;
+      })
+      .join("");
+  }
+
   function renderFilterBar() {
     if (activeTab === "news") {
       filterBar.classList.remove("hidden");
@@ -104,7 +143,6 @@
         { id: "赚钱与就业", label: "赚钱就业" },
         { id: "科研与毕业", label: "科研毕业" },
         { id: "AI与前沿科技", label: "AI 前沿" },
-        { id: "ARCHIVE", label: "历史归档" },
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${newsFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
@@ -195,24 +233,28 @@
 
   function renderNewsTab() {
     const all = hubData?.news?.items || [];
+    const issue = currentIssue();
+    if (!issue) {
+      viewRoot.innerHTML = '<div class="empty-box">还没有新闻，点右上角 ↻ 刷新或等早上 08:10 同步。</div>';
+      return;
+    }
     const list = all.filter((x) => {
-      if (newsFilter === "ARCHIVE") return x.archived;
-      if (x.archived) return false;
+      if (x.date !== issue) return false;
       return newsFilter === "ALL" || x.category === newsFilter;
     });
     if (!list.length) {
-      viewRoot.innerHTML = '<div class="empty-box">该分类下暂无新闻，点右上角 ↻ 刷新或等 14:00 下一期送达。</div>';
+      viewRoot.innerHTML = `<div class="empty-box">${esc(issue)} 这一期没有该分类的内容，换期数或点右上角 ↻ 刷新。</div>`;
       return;
     }
     const heads = list.filter((x) => x.priority === "headline");
     const picks = list.filter((x) => x.priority !== "headline");
     let html = "";
     if (heads.length) {
-      html += `<div class="section-label"><span>🔥 今日头条</span><span>${heads.length} 条</span></div>`;
+      html += `<div class="section-label"><span>🔥 本期头条</span><span>${heads.length} 条</span></div>`;
       html += heads.map(newsCardHtml).join("");
     }
     if (picks.length) {
-      html += `<div class="section-label"><span>✨ 今日精选</span><span>${picks.length} 条</span></div>`;
+      html += `<div class="section-label"><span>✨ 本期精选</span><span>${picks.length} 条</span></div>`;
       html += picks.map(newsCardHtml).join("");
     }
     viewRoot.innerHTML = html;
@@ -361,6 +403,7 @@
 
   function render() {
     renderHeader();
+    renderIssueBar();
     renderFilterBar();
     if (activeTab === "news") renderNewsTab();
     else if (activeTab === "promos") renderPromosTab();
@@ -373,6 +416,17 @@
     if (!btn) return;
     activeTab = btn.dataset.tab;
     document.querySelectorAll(".nav-item").forEach((b) => b.classList.toggle("active", b === btn));
+    document.getElementById("main-scroll").scrollTop = 0;
+    render();
+  });
+
+  issueBar.addEventListener("click", (e) => {
+    const btn = e.target.closest(".issue-chip");
+    if (!btn) return;
+    const dates = issueDates();
+    const picked = btn.dataset.issue;
+    // 点回最新一期时回到「自动跟随」，以免新一期同步后还停在旧期
+    selectedIssue = picked === dates[0] ? null : picked;
     document.getElementById("main-scroll").scrollTop = 0;
     render();
   });

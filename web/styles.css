@@ -55,7 +55,7 @@ html, body {
 }
 
 .app-header {
-  padding: calc(12px + var(--safe-top)) 16px 12px;
+  padding: calc(12px + var(--safe-top)) 16px 8px;
   background: var(--header-bg);
   color: #FAFAFA;
   display: flex;
@@ -141,6 +141,51 @@ html, body {
   background: var(--ink);
   border-color: var(--ink);
   color: #FFFFFF;
+}
+
+.issue-bar {
+  display: flex;
+  gap: 8px;
+  padding: 0 14px 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--header-bg);
+  flex-shrink: 0;
+}
+
+.issue-bar::-webkit-scrollbar { display: none; }
+
+.issue-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #27272A;
+  border-color: #3F3F46;
+  color: #D4D4D8;
+  padding: 5px 12px;
+  font-size: 12.5px;
+}
+
+.issue-chip.active {
+  background: var(--accent-bright);
+  border-color: var(--accent-bright);
+  color: #1C1917;
+  font-weight: 700;
+}
+
+.issue-latest {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #FFFFFF;
+  line-height: 1.5;
+}
+
+.issue-chip.active .issue-latest {
+  background: #1C1917;
+  color: var(--accent-bright);
 }
 
 .main-scroll {

@@ -13,9 +13,9 @@
 
 | 路径 | 职责 |
 |---|---|
-| `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（支持热更新、离线缓存、收藏/已读导出导入） |
+| `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（顶部期号条可按日期切换期数，支持热更新、离线缓存、收藏/已读导出导入） |
 | `web/data/hub.json`, `web/version.json` | 由 `scripts/sync_data.py` 自动生成的数据与版本清单（勿手改 `hub.json`） |
-| `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json` 与 `lingjidan-space/data/promos.json` 并校验（仅标准库） |
+| `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json` 与 `lingjidan-space/data/promos.json` 并校验（仅标准库）；新闻只保留最近 60 天（`NEWS_RETENTION_DAYS`）进 hub.json，原始 news.json 仍是全量 |
 | `tests/test_sync_data.py` | 数据同步单元测试（改完脚本必须跑 `python -m unittest discover -s tests -v`） |
 | `assets/icon-only.png`, `assets/icon-foreground.png`, `assets/icon-background.png` | Android 自适应黑金桌面图标源图（1024x1024 PNG） |
 | `.github/workflows/deploy-pages.yml` | 推送 `web/**` 到 `main` 时自动部署 GitHub Pages 热更新 |

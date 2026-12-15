@@ -112,6 +112,18 @@ class SyncDataTests(unittest.TestCase):
         ])
         self.assertEqual([item["archived"] for item in news["items"]], [False] * 5 + [True])
 
+    def test_news_retention_window(self):
+        self.set_news([
+            news_item("too-old", "2026-10-15"),
+            news_item("edge", "2026-10-16"),
+            news_item("fresh", TODAY),
+        ])
+        self.sync_ok()
+        news = self.read_json(self.hub)["news"]
+        self.assertEqual([item["id"] for item in news["items"]], ["fresh", "edge"])
+        self.assertEqual(news["dates"], [TODAY, "2026-10-16"])
+        self.assertEqual(news["stats"]["total"], 2)
+
     def test_promo_boundaries_and_order(self):
         self.set_promos([
             promo("past", "2026-12-14", unverified=True, source_layer="社区线索"),
