@@ -1,0 +1,345 @@
+(function () {
+  const APP_VERSION = "1.0.0";
+  const CACHE_KEY = "leegoal_hub_cache_v1";
+  const READ_KEY = "leegoal_read_v1";
+  const SAVED_KEY = "leegoal_saved_v1";
+
+  let hubData = null;
+  let activeTab = "news";
+  let newsFilter = "ALL";
+  let promoFilter = "ACTIVE";
+
+  let readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
+  let savedSet = new Set(JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"));
+
+  const headerTitle = document.getElementById("header-title");
+  const headerSub = document.getElementById("header-sub");
+  const filterBar = document.getElementById("filter-bar");
+  const viewRoot = document.getElementById("view-root");
+  const offlineBanner = document.getElementById("offline-banner");
+  const toastEl = document.getElementById("toast");
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.remove("hidden");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => toastEl.classList.add("hidden"), 2200);
+  }
+
+  function persistState() {
+    localStorage.setItem(READ_KEY, JSON.stringify([...readSet]));
+    localStorage.setItem(SAVED_KEY, JSON.stringify([...savedSet]));
+  }
+
+  function esc(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function newsCatBadge(cat) {
+    if (cat === "AI与前沿科技") return "badge-ai";
+    if (cat === "财经与商业") return "badge-fin";
+    return "badge-bj";
+  }
+
+  function promoStatusBadge(item) {
+    if (item.urgent) return { cls: "badge-urgent", text: "🚨 即将到期" };
+    if (item.status === "即将过期") return { cls: "badge-warn", text: `⏰ 剩 ${item.days_left} 天` };
+    if (item.status === "可领") return { cls: "badge-ok", text: "可领" };
+    if (item.status === "待验证") return { cls: "badge-muted", text: "待验证" };
+    return { cls: "badge-muted", text: "已结束" };
+  }
+
+  async function loadHub(forceNetwork) {
+    try {
+      const url = `./data/hub.json?t=${Date.now()}`;
+      const res = await fetch(url, { cache: forceNetwork ? "no-store" : "default" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      hubData = await res.json();
+      localStorage.setItem(CACHE_KEY, JSON.stringify(hubData));
+      offlineBanner.classList.add("hidden");
+      if (forceNetwork) showToast("已更新到最新一期");
+    } catch (err) {
+      const cached = localStorage.getItem(CACHE_KEY);
+      if (cached) {
+        hubData = JSON.parse(cached);
+        offlineBanner.classList.remove("hidden");
+        if (forceNetwork) showToast("网络不可用，已展示本地缓存");
+      } else {
+        hubData = { news: { items: [], stats: {} }, promos: { items: [], stats: {} } };
+        offlineBanner.classList.remove("hidden");
+      }
+    }
+    render();
+  }
+
+  function renderHeader() {
+    const newsStats = hubData?.news?.stats || {};
+    const promoStats = hubData?.promos?.stats || {};
+    if (activeTab === "news") {
+      headerTitle.textContent = "Leegoal · 新闻窗";
+      headerSub.textContent = hubData?.news?.latest_date
+        ? `${hubData.news.latest_date} 期 · 在架 ${newsStats.active || 0} 条`
+        : "等待同步最新新闻";
+    } else if (activeTab === "promos") {
+      headerTitle.textContent = "Leegoal · 领鸡蛋";
+      headerSub.textContent = `可领 ${promoStats.available || 0} · 快到期 ${promoStats.expiring || 0} · 待验证 ${promoStats.unverified || 0}`;
+    } else if (activeTab === "saved") {
+      headerTitle.textContent = "Leegoal · 收藏";
+      headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
+    } else {
+      headerTitle.textContent = "Leegoal · 我的";
+      headerSub.textContent = `v${APP_VERSION} · 支持云端热更新`;
+    }
+  }
+
+  function renderFilterBar() {
+    if (activeTab === "news") {
+      filterBar.classList.remove("hidden");
+      const chips = [
+        { id: "ALL", label: "全部" },
+        { id: "AI与前沿科技", label: "AI 前沿" },
+        { id: "财经与商业", label: "财经商业" },
+        { id: "国内与北京", label: "国内与北京" },
+        { id: "ARCHIVE", label: "历史归档" },
+      ];
+      filterBar.innerHTML = chips
+        .map((c) => `<button class="chip ${newsFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
+        .join("");
+    } else if (activeTab === "promos") {
+      filterBar.classList.remove("hidden");
+      const chips = [
+        { id: "ACTIVE", label: "可领 / 快到期" },
+        { id: "Token", label: "Token" },
+        { id: "会员", label: "会员" },
+        { id: "云服务器", label: "云服务器" },
+        { id: "GPU", label: "GPU" },
+        { id: "待验证", label: "待验证" },
+      ];
+      filterBar.innerHTML = chips
+        .map((c) => `<button class="chip ${promoFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
+        .join("");
+    } else {
+      filterBar.classList.add("hidden");
+      filterBar.innerHTML = "";
+    }
+  }
+
+  function newsCardHtml(item) {
+    const key = `news:${item.id}`;
+    const isRead = readSet.has(key);
+    const isSaved = savedSet.has(key);
+    const isHead = item.priority === "headline";
+    return `
+      <article class="card ${isHead ? "headline" : ""} ${isRead ? "is-read" : ""}">
+        <div class="card-meta">
+          <div class="badges">
+            ${isHead ? '<span class="badge badge-head">今日头条</span>' : ""}
+            <span class="badge ${newsCatBadge(item.category)}">${esc(item.category)}</span>
+          </div>
+          <span class="date-text">${esc(item.date)}</span>
+        </div>
+        <h3 class="card-title">
+          <a href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a>
+        </h3>
+        <p class="card-body">${esc(item.summary)}</p>
+        <div class="laoma-box"><strong>老马说：</strong>${esc(item.laoma_take)}</div>
+        <div class="card-foot">
+          <a class="src-link" href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(item.source_name)}</a>
+          <div class="actions">
+            <button class="act-btn ${isSaved ? "on" : ""}" data-act="save" data-key="${esc(key)}">${isSaved ? "★ 已藏" : "☆ 收藏"}</button>
+            <button class="act-btn ${isRead ? "on" : ""}" data-act="read" data-key="${esc(key)}">${isRead ? "已读" : "标已读"}</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function promoCardHtml(item) {
+    const key = `promo:${item.id}`;
+    const isSaved = savedSet.has(key);
+    const st = promoStatusBadge(item);
+    const stars = "★".repeat(Math.max(1, Math.min(5, Number(item.difficulty) || 2)));
+    const ddl = item.deadline ? item.deadline : "长期有效";
+    return `
+      <article class="card ${item.urgent ? "urgent" : ""}">
+        <div class="card-meta">
+          <div class="badges">
+            <span class="badge ${st.cls}">${st.text}</span>
+            <span class="badge badge-muted">${esc(item.category)}</span>
+            <span class="badge badge-muted">${esc(item.source_layer)}</span>
+          </div>
+          <span class="date-text">${stars}</span>
+        </div>
+        <h3 class="card-title">
+          <a href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">${esc(item.name)}</a>
+        </h3>
+        <div class="promo-kv">
+          <div><span>额度：</span>${esc(item.amount)}</div>
+          <div><span>截止：</span>${esc(ddl)}</div>
+          <div style="grid-column: 1 / -1"><span>门槛：</span>${esc(item.threshold)}</div>
+        </div>
+        <p class="card-body">${esc(item.note)}</p>
+        <div class="card-foot">
+          <a class="src-link" href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">↗ 前往领取</a>
+          <div class="actions">
+            <button class="act-btn ${isSaved ? "on" : ""}" data-act="save" data-key="${esc(key)}">${isSaved ? "★ 已藏" : "☆ 收藏"}</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderNewsTab() {
+    const all = hubData?.news?.items || [];
+    const list = all.filter((x) => {
+      if (newsFilter === "ARCHIVE") return x.archived;
+      if (x.archived) return false;
+      return newsFilter === "ALL" || x.category === newsFilter;
+    });
+    if (!list.length) {
+      viewRoot.innerHTML = '<div class="empty-box">该分类下暂无新闻，点右上角 ↻ 刷新或等 14:00 下一期送达。</div>';
+      return;
+    }
+    const heads = list.filter((x) => x.priority === "headline");
+    const picks = list.filter((x) => x.priority !== "headline");
+    let html = "";
+    if (heads.length) {
+      html += `<div class="section-label"><span>🔥 今日头条</span><span>${heads.length} 条</span></div>`;
+      html += heads.map(newsCardHtml).join("");
+    }
+    if (picks.length) {
+      html += `<div class="section-label"><span>✨ 今日精选</span><span>${picks.length} 条</span></div>`;
+      html += picks.map(newsCardHtml).join("");
+    }
+    viewRoot.innerHTML = html;
+  }
+
+  function renderPromosTab() {
+    const all = hubData?.promos?.items || [];
+    const list = all.filter((x) => {
+      if (promoFilter === "ACTIVE") return x.status === "可领" || x.status === "即将过期";
+      if (promoFilter === "待验证") return x.status === "待验证";
+      return x.status !== "已结束" && x.category === promoFilter;
+    });
+    if (!list.length) {
+      viewRoot.innerHTML = '<div class="empty-box">当前筛选下没有在架福利。</div>';
+      return;
+    }
+    viewRoot.innerHTML = list.map(promoCardHtml).join("");
+  }
+
+  function renderSavedTab() {
+    const newsItems = (hubData?.news?.items || []).filter((x) => savedSet.has(`news:${x.id}`));
+    const promoItems = (hubData?.promos?.items || []).filter((x) => savedSet.has(`promo:${x.id}`));
+    if (!newsItems.length && !promoItems.length) {
+      viewRoot.innerHTML = '<div class="empty-box">还没有收藏内容。在新闻窗或领鸡蛋里点「☆ 收藏」就会出现在这里。</div>';
+      return;
+    }
+    let html = "";
+    if (newsItems.length) {
+      html += `<div class="section-label"><span>📰 收藏的新闻</span><span>${newsItems.length} 条</span></div>`;
+      html += newsItems.map(newsCardHtml).join("");
+    }
+    if (promoItems.length) {
+      html += `<div class="section-label"><span>🥚 收藏的福利</span><span>${promoItems.length} 条</span></div>`;
+      html += promoItems.map(promoCardHtml).join("");
+    }
+    viewRoot.innerHTML = html;
+  }
+
+  function renderSettingsTab() {
+    const updated = hubData?.generated_at ? hubData.generated_at.replace("T", " ").slice(0, 19) : "尚未同步";
+    viewRoot.innerHTML = `
+      <section class="settings-card">
+        <h3>Leegoal 个人工作台</h3>
+        <div class="settings-row"><span>当前版本</span><strong>v${APP_VERSION}</strong></div>
+        <div class="settings-row"><span>最近数据同步</span><span>${esc(updated)}</span></div>
+        <div class="settings-row"><span>新闻窗定时</span><span>每天 14:00 自动更新</span></div>
+        <div class="settings-row"><span>领鸡蛋定时</span><span>每天 09:00 自动更新</span></div>
+        <button class="primary-btn" id="btn-check-update">检查新版本 APK</button>
+      </section>
+      <section class="settings-card">
+        <h3>数据与缓存</h3>
+        <div class="settings-row"><span>已读记录</span><span>${readSet.size} 条</span></div>
+        <div class="settings-row"><span>本地收藏</span><span>${savedSet.size} 条</span></div>
+        <button class="primary-btn" id="btn-clear-read" style="background:#52525B;">清空已读状态</button>
+      </section>
+    `;
+
+    document.getElementById("btn-check-update").addEventListener("click", async () => {
+      try {
+        const res = await fetch(`./version.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("无法获取版本信息");
+        const ver = await res.json();
+        if (ver.latest_version && ver.latest_version !== APP_VERSION && ver.apk_url) {
+          showToast(`发现新版本 v${ver.latest_version}，正在跳转下载`);
+          window.open(ver.apk_url, "_blank", "noopener,noreferrer");
+        } else {
+          showToast(`当前已是最新版本 v${ver.latest_version || APP_VERSION}`);
+        }
+      } catch {
+        showToast("检查更新失败，请确认网络已连接");
+      }
+    });
+
+    document.getElementById("btn-clear-read").addEventListener("click", () => {
+      readSet.clear();
+      persistState();
+      showToast("已清空已读记录");
+      render();
+    });
+  }
+
+  function render() {
+    renderHeader();
+    renderFilterBar();
+    if (activeTab === "news") renderNewsTab();
+    else if (activeTab === "promos") renderPromosTab();
+    else if (activeTab === "saved") renderSavedTab();
+    else renderSettingsTab();
+  }
+
+  document.querySelector(".bottom-nav").addEventListener("click", (e) => {
+    const btn = e.target.closest(".nav-item");
+    if (!btn) return;
+    activeTab = btn.dataset.tab;
+    document.querySelectorAll(".nav-item").forEach((b) => b.classList.toggle("active", b === btn));
+    document.getElementById("main-scroll").scrollTop = 0;
+    render();
+  });
+
+  filterBar.addEventListener("click", (e) => {
+    const btn = e.target.closest(".chip");
+    if (!btn) return;
+    if (activeTab === "news") newsFilter = btn.dataset.filter;
+    else if (activeTab === "promos") promoFilter = btn.dataset.filter;
+    render();
+  });
+
+  viewRoot.addEventListener("click", (e) => {
+    const btn = e.target.closest(".act-btn");
+    if (!btn) return;
+    const key = btn.dataset.key;
+    const act = btn.dataset.act;
+    if (act === "save") {
+      savedSet.has(key) ? savedSet.delete(key) : savedSet.add(key);
+      showToast(savedSet.has(key) ? "已加入收藏" : "已取消收藏");
+    } else if (act === "read") {
+      readSet.has(key) ? readSet.delete(key) : readSet.add(key);
+    }
+    persistState();
+    render();
+  });
+
+  document.getElementById("btn-refresh").addEventListener("click", () => loadHub(true));
+
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+
+  loadHub(false);
+})();
