@@ -1381,15 +1381,29 @@
     ]
   },
   "todos": {
-    "updated_at": "2026-12-15T19:51:39+08:00",
+    "updated_at": "2026-12-15T20:31:31+08:00",
     "stats": {
-      "total": 0,
-      "open": 0,
+      "total": 1,
+      "open": 1,
       "done": 0,
       "today": 0,
       "overdue": 0
     },
-    "items": []
+    "items": [
+      {
+        "id": "td-20261215-01",
+        "title": "带旧手机回家（29号 16:11 Z87）",
+        "note": "28号晚上找出来充好电装包，出门前再确认一次",
+        "due": "2026-12-29",
+        "remind_on": "2026-12-28",
+        "done": false,
+        "created_at": "2026-12-15T20:31:31+08:00",
+        "done_at": null,
+        "status": "upcoming",
+        "days_left": 14,
+        "remind_today": false
+      }
+    ]
   },
-  "generated_at": "2026-12-15T11:51:40+00:00"
+  "generated_at": "2026-12-15T12:31:31+00:00"
 }
