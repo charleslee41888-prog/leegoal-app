@@ -81,7 +81,8 @@ jobs:
             npx cap add android
           fi
           if [[ -f assets/icon-only.png ]]; then
-            npx @capacitor/assets generate --android
+            npx @capacitor/assets generate --android --iconBackgroundColor '#09090B' --iconBackgroundColorDark '#09090B'
+            rm -f android/app/src/main/res/drawable*/ic_launcher_foreground.xml
           fi
           npx cap sync android
 

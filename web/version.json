@@ -1,9 +1,9 @@
 {
   "app_name": "Leegoal",
   "package_id": "com.leegoal.app",
-  "latest_version": "1.0.1",
-  "version_code": 2,
-  "apk_url": "https://github.com/charleslee41888-prog/leegoal-app/releases/download/v1.0.1/Leegoal-v1.0.1.apk",
+  "latest_version": "1.0.2",
+  "version_code": 3,
+  "apk_url": "https://github.com/charleslee41888-prog/leegoal-app/releases/download/v1.0.2/Leegoal-v1.0.2.apk",
   "release_notes": "",
-  "updated_at": "2026-12-15T03:13:11+00:00"
+  "updated_at": "2026-12-15T03:22:27+00:00"
 }
