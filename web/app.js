@@ -1,6 +1,6 @@
 (function () {
-  const APP_VERSION = "1.0.2";
-  const UI_VERSION = "1.0.3-b4";
+  const APP_VERSION = "1.1.0";
+  const UI_VERSION = "1.1.0";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -9,6 +9,7 @@
   let activeTab = "news";
   let newsFilter = "ALL";
   let promoFilter = "ACTIVE";
+  let todoFilter = "OPEN";
   let selectedIssue = null; // null = 始终跟随最新一期
 
   let readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
@@ -121,6 +122,10 @@
     } else if (activeTab === "promos") {
       headerTitle.textContent = "Leegoal · 领鸡蛋";
       headerSub.textContent = `可领 ${promoStats.available || 0} · 快到期 ${promoStats.expiring || 0} · 待验证 ${promoStats.unverified || 0}`;
+    } else if (activeTab === "todos") {
+      const todoStats = hubData?.todos?.stats || {};
+      headerTitle.textContent = "Leegoal · 待办";
+      headerSub.textContent = `未完成 ${todoStats.open || 0} · 今天 ${todoStats.today || 0} · 逾期 ${todoStats.overdue || 0}`;
     } else if (activeTab === "saved") {
       headerTitle.textContent = "Leegoal · 收藏";
       headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
@@ -175,6 +180,16 @@
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${promoFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
+        .join("");
+    } else if (activeTab === "todos") {
+      filterBar.classList.remove("hidden");
+      const chips = [
+        { id: "OPEN", label: "待办" },
+        { id: "TODAY", label: "今天" },
+        { id: "DONE", label: "已完成" },
+      ];
+      filterBar.innerHTML = chips
+        .map((c) => `<button class="chip ${todoFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
         .join("");
     } else {
       filterBar.classList.add("hidden");
@@ -295,6 +310,51 @@
     viewRoot.innerHTML = list.map(promoCardHtml).join("");
   }
 
+  function todoDueBadge(item) {
+    if (item.done) return { cls: "badge-ok", text: "已完成" };
+    if (item.status === "overdue") return { cls: "badge-urgent", text: `逾期 ${Math.abs(item.days_left)} 天` };
+    if (item.status === "today") return { cls: "badge-warn", text: "今天" };
+    if (item.status === "upcoming") return { cls: "badge-muted", text: item.days_left === 1 ? "明天" : item.due.slice(5) };
+    return { cls: "badge-muted", text: "未定日期" };
+  }
+
+  function todoCardHtml(item) {
+    const b = todoDueBadge(item);
+    const remind = !item.done && item.remind_today ? '<span class="badge badge-policy">🔔 提醒日</span>' : "";
+    return `
+      <article class="card todo-card ${item.done ? "is-done" : item.status === "overdue" ? "urgent" : ""}">
+        <div class="card-meta">
+          <div class="badges">
+            <span class="badge ${b.cls}">${b.text}</span>
+            ${remind}
+          </div>
+          ${item.due ? `<span class="date-text">${esc(item.due)}</span>` : ""}
+        </div>
+        <h3 class="todo-title">${item.done ? "✅ " : ""}${esc(item.title)}</h3>
+        ${item.note ? `<p class="card-body">${esc(item.note)}</p>` : ""}
+      </article>
+    `;
+  }
+
+  function renderTodosTab() {
+    const all = hubData?.todos?.items || [];
+    const list = all.filter((x) => {
+      if (todoFilter === "OPEN") return !x.done;
+      if (todoFilter === "TODAY") return !x.done && (x.status === "today" || x.status === "overdue");
+      if (todoFilter === "DONE") return x.done;
+      return true;
+    });
+    if (!all.length) {
+      viewRoot.innerHTML = '<div class="empty-box">还没有待办。<br>跟老马说一句「帮我记个事：xxx，周五前做」，就会出现在这里；到点还会跟着早安一起发到微信。</div>';
+      return;
+    }
+    if (!list.length) {
+      viewRoot.innerHTML = `<div class="empty-box">${todoFilter === "DONE" ? "还没有已完成的待办。" : "没有到期的待办，清闲。"}</div>`;
+      return;
+    }
+    viewRoot.innerHTML = list.map(todoCardHtml).join("");
+  }
+
   function renderSavedTab() {
     const newsItems = (hubData?.news?.items || []).filter((x) => savedSet.has(`news:${x.id}`));
     const promoItems = (hubData?.promos?.items || []).filter((x) => savedSet.has(`promo:${x.id}`));
@@ -334,6 +394,7 @@
         <div class="settings-row"><span>最近数据同步</span><span>${esc(updated)}</span></div>
         <div class="settings-row"><span>新闻窗定时</span><span>每天 07:30 采集 · 08:30 推微信</span></div>
         <div class="settings-row"><span>领鸡蛋定时</span><span>每天 07:00 巡检 · 08:10 同步</span></div>
+        <div class="settings-row"><span>待办提醒</span><span>每天 09:00 随早安推送</span></div>
         <button class="primary-btn" id="btn-check-update">检查新版本 APK</button>
       </section>
       <section class="settings-card">
@@ -429,6 +490,7 @@
     renderFilterBar();
     if (activeTab === "news") renderNewsTab();
     else if (activeTab === "promos") renderPromosTab();
+    else if (activeTab === "todos") renderTodosTab();
     else if (activeTab === "saved") renderSavedTab();
     else renderSettingsTab();
   }
@@ -458,6 +520,7 @@
     if (!btn) return;
     if (activeTab === "news") newsFilter = btn.dataset.filter;
     else if (activeTab === "promos") promoFilter = btn.dataset.filter;
+    else if (activeTab === "todos") todoFilter = btn.dataset.filter;
     render();
   });
 

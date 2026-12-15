@@ -183,6 +183,76 @@ def prepare_promo(item, today):
     return dict(item, priority=priority, status=status, urgent=urgent, days_left=days_left)
 
 
+def build_todos(data, today):
+    if type(data.get("schema_version")) is not int or data["schema_version"] != 1:
+        raise ValueError("schema_version must be the integer 1")
+    items = data.get("items")
+    if not isinstance(items, list):
+        raise ValueError("items must be a list")
+    seen = set()
+    result = []
+    for index, item in enumerate(items):
+        try:
+            if not isinstance(item, dict):
+                raise ValueError("expected an object")
+            require_strings(item, "id title", nonempty=True)
+            if item["id"] in seen:
+                raise ValueError(f"duplicate id {item['id']!r}")
+            seen.add(item["id"])
+            if "note" in item and not isinstance(item["note"], str):
+                raise ValueError("note must be a string")
+            if not isinstance(item.get("done", False), bool):
+                raise ValueError("done must be a boolean")
+            due = parse_day(item.get("due"), "due") if item.get("due") is not None else None
+            remind = parse_day(item.get("remind_on"), "remind_on") if item.get("remind_on") is not None else None
+            done = item.get("done", False)
+            days_left = (due - today).days if due is not None else None
+            if done:
+                status = "done"
+            elif days_left is None:
+                status = "someday"
+            elif days_left < 0:
+                status = "overdue"
+            elif days_left == 0:
+                status = "today"
+            else:
+                status = "upcoming"
+            result.append(dict(
+                item, done=done, status=status, days_left=days_left,
+                remind_today=bool(remind is not None and not done and remind <= today),
+            ))
+        except ValueError as exc:
+            raise ValueError(f"items[{index}]: {exc}") from exc
+    order = {"overdue": 0, "today": 1, "upcoming": 2, "someday": 3, "done": 4}
+    result.sort(key=lambda item: (
+        item["done"], order[str(item["status"])],
+        item["days_left"] if item["days_left"] is not None else 0, item["id"],
+    ))
+    counts = Counter(item["status"] for item in result)
+    return {
+        "updated_at": data.get("updated_at"),
+        "stats": {
+            "total": len(result), "open": len(result) - counts["done"], "done": counts["done"],
+            "today": counts["today"], "overdue": counts["overdue"],
+        },
+        "items": result,
+    }
+
+
+def load_todos(path, today):
+    if not path.exists():
+        return {
+            "updated_at": None,
+            "stats": {"total": 0, "open": 0, "done": 0, "today": 0, "overdue": 0},
+            "items": [],
+        }
+    data = load_object(path)
+    try:
+        return build_todos(data, today)
+    except ValueError as exc:
+        raise ValueError(f"{path}: {exc}") from exc
+
+
 def build_promos(data, today):
     meta = data.get("meta")
     if not isinstance(meta, dict) or not nonblank(meta.get("updated")):
@@ -259,6 +329,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--news", type=Path, default=SPACES / "muse-daily-space/data/news.json")
     parser.add_argument("--promos", type=Path, default=SPACES / "lingjidan-space/data/promos.json")
+    parser.add_argument("--todos", type=Path, default=ROOT / "data/todos.json")
     parser.add_argument("--out", type=Path, default=HUB)
     parser.add_argument("--version-out", type=Path, default=VERSION)
     parser.add_argument("--check", action="store_true")
@@ -281,6 +352,7 @@ def main():
 
         news = load_space(args.news, build_news, today)
         promos = load_space(args.promos, build_promos, today)
+        todos = load_todos(args.todos, today)
         if not args.check:
             targets = (args.out.resolve(), args.version_out.resolve())
             if targets[0] == targets[1] or set(targets) & {args.news.resolve(), args.promos.resolve()}:
@@ -288,7 +360,7 @@ def main():
             previous_version = read_optional(args.version_out)
             previous_hub = read_optional(args.out)
             now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            hub = {"schema_version": 1, "news": news, "promos": promos}
+            hub = {"schema_version": 1, "news": news, "promos": promos, "todos": todos}
             version = {
                 "app_name": "Leegoal",
                 "package_id": "com.leegoal.app",
@@ -306,11 +378,13 @@ def main():
         return 1
 
     news_stats, promo_stats = news["stats"], promos["stats"]
+    todo_stats = todos["stats"]
     print(
         f"Synced Leegoal hub: News {news_stats['total']} (active {news_stats['active']}) | "
         f"Promos {promo_stats['total']} (available {promo_stats['available']}, "
         f"expiring {promo_stats['expiring']}, unverified {promo_stats['unverified']}, "
-        f"expired {promo_stats['expired']})"
+        f"expired {promo_stats['expired']}) | "
+        f"Todos {todo_stats['open']} open (today {todo_stats['today']}, overdue {todo_stats['overdue']})"
     )
     return 0
 

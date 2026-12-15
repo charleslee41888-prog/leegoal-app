@@ -13,9 +13,10 @@
 
 | 路径 | 职责 |
 |---|---|
-| `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（顶部期号条可按日期切换期数，筛选含三大分类 + `国家政策` 主题板块，支持热更新、离线缓存、收藏/已读导出导入） |
+| `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（五个底栏：新闻窗 / 领鸡蛋 / 待办 / 收藏 / 我的；顶部期号条可按日期切换期数，筛选含三大分类 + `国家政策` 主题板块，支持热更新、离线缓存、收藏/已读导出导入） |
 | `web/data/hub.json`, `web/version.json` | 由 `scripts/sync_data.py` 自动生成的数据与版本清单（勿手改 `hub.json`） |
-| `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json` 与 `lingjidan-space/data/promos.json` 并校验（仅标准库）；新闻只保留最近 60 天（`NEWS_RETENTION_DAYS`）进 hub.json，原始 news.json 仍是全量；透传每条新闻的可选 `topics` 数组（目前是 `国家政策`，与三大 `category` 正交），并汇总到 `news.stats.by_topic` |
+| `data/todos.json`, `scripts/todo.py` | 待办真源与管理 CLI（`add` / `done` / `edit` / `reopen` / `rm` / `list`，带 `--push` 自动同步上线） |
+| `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json`、`lingjidan-space/data/promos.json` 与 `data/todos.json` 并校验（仅标准库）；新闻只保留最近 60 天（`NEWS_RETENTION_DAYS`）进 hub.json，原始 news.json 仍是全量；透传每条新闻的可选 `topics` 数组（目前是 `国家政策`，与三大 `category` 正交），并汇总到 `news.stats.by_topic`；待办计算出 `status` / `days_left` / `remind_today` 与 `todos.stats` |
 | `tests/test_sync_data.py` | 数据同步单元测试（改完脚本必须跑 `python -m unittest discover -s tests -v`） |
 | `assets/icon-only.png`, `assets/icon-foreground.png`, `assets/icon-background.png` | Android 自适应黑金桌面图标源图（1024x1024 PNG） |
 | `.github/workflows/deploy-pages.yml` | 推送 `web/**` 到 `main` 时自动部署 GitHub Pages 热更新 |
@@ -43,4 +44,14 @@
 - `07:30`：`Muse 每日新闻窗`（早间采集、更新 `news.json`、生成 `dashboard.html` 与 `reports/YYYY-MM-DD.md`，不发微信）
 - `08:10`：`Leegoal 手机端自动同步`（`sync_leegoal.py`，0 Token 静默把最新新闻 + 领鸡蛋推上 GitHub Pages）
 - `08:30`：`Muse 每日新闻窗 · 08:30 准点推送`（`send_muse_report.py`，0 Token 准点把当天 `reports/YYYY-MM-DD.md` 推到微信）
-- `09:00`：`每日早安问候（北京）`
+- `09:00`：`每日早安问候（北京）`（挂了 `todos_brief.py`：上下文带入【今日待办】，早安消息后面自动附上当日到期 / 逾期 / 提醒日的待办）
+
+## 五、待办管理（Leegoal · 待办板块）
+
+- 真源：`data/todos.json`（**不要**手改 `web/data/hub.json`）。字段：`id` / `title` / `note` / `due`（截止日 `YYYY-MM-DD` 或 `null`）/ `remind_on`（指定提醒日或 `null`）/ `done` / `created_at` / `done_at`。
+- 李哥聊天里说「帮我记个事：xxx，周五前」时，直接用 CLI 操作并推送：
+  - `python scripts/todo.py add "交报销单" --due 2026-12-18 --remind 2026-12-18 --note "带发票" --push`
+  - `python scripts/todo.py done <id 或标题关键词> --push`（还有 `reopen` / `edit --due ...` / `rm` / `list [--all]`）
+  - `--push` = 保存后自动跑 `sync_data.py --push`，约 40 秒后手机上点 ↻ 生效。
+- 微信提醒规则：每天 09:00 的早安 cron（33ed25baf5ec）带 `todos_brief.py`，列出「今天要办（`due` 到当天或已逾期）」和「`remind_on` 已到日的」未完成待办，最多 8 条；没有到期待办就不提。
+- App 端「待办」页只读：筛选 待办 / 今天 / 已完成，按 逾期 → 今天 → 未来 → 未定日期 → 已完成 排序。

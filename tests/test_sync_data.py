@@ -51,10 +51,12 @@ class SyncDataTests(unittest.TestCase):
         self.root = Path(temp.name)
         self.news = self.root / "news.json"
         self.promos = self.root / "promos.json"
+        self.todos_file = self.root / "todos.json"
         self.hub = self.root / "public" / "data" / "hub.json"
         self.version = self.root / "public" / "version.json"
         self.set_news([])
         self.set_promos([])
+        self.set_todos([])
 
     def write_json(self, path, value):
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -74,10 +76,13 @@ class SyncDataTests(unittest.TestCase):
     def set_promos(self, items):
         self.write_json(self.promos, {"meta": {"updated": "2026-12-15 07:05"}, "items": items})
 
+    def set_todos(self, items):
+        self.write_json(self.todos_file, {"schema_version": 1, "updated_at": None, "items": items})
+
     def sync(self, *args):
         return subprocess.run([
             sys.executable, "-X", "utf8", str(ROOT / "scripts" / "sync_data.py"),
-            "--news", str(self.news), "--promos", str(self.promos),
+            "--news", str(self.news), "--promos", str(self.promos), "--todos", str(self.todos_file),
             "--out", str(self.hub), "--version-out", str(self.version),
             "--today", TODAY, *args,
         ], cwd=self.root, capture_output=True, text=True, encoding="utf-8")
@@ -144,6 +149,42 @@ class SyncDataTests(unittest.TestCase):
         self.assertEqual(news["dates"], [TODAY, "2026-10-16"])
         self.assertEqual(news["stats"]["total"], 2)
 
+    def test_todos_status_sort_and_stats(self):
+        self.set_todos([
+            {"id": "td-done", "title": "已办完", "due": TODAY, "done": True},
+            {"id": "td-someday", "title": "没日期", "due": None, "done": False},
+            {"id": "td-up", "title": "后天", "due": "2026-12-17", "done": False},
+            {"id": "td-today", "title": "今天要交", "due": TODAY, "done": False, "remind_on": TODAY},
+            {"id": "td-over", "title": "逾期了", "due": "2026-12-13", "done": False},
+            {"id": "td-up2", "title": "明天", "due": "2026-12-16", "done": False, "remind_on": "2026-12-16"},
+        ])
+        self.sync_ok()
+        todos = self.read_json(self.hub)["todos"]
+        self.assertEqual([item["id"] for item in todos["items"]], [
+            "td-over", "td-today", "td-up2", "td-up", "td-someday", "td-done",
+        ])
+        by_id = {item["id"]: item for item in todos["items"]}
+        self.assertEqual(by_id["td-over"]["status"], "overdue")
+        self.assertEqual(by_id["td-over"]["days_left"], -2)
+        self.assertEqual(by_id["td-today"]["status"], "today")
+        self.assertTrue(by_id["td-today"]["remind_today"])
+        self.assertFalse(by_id["td-up2"]["remind_today"])
+        self.assertEqual(by_id["td-up2"]["status"], "upcoming")
+        self.assertEqual(by_id["td-someday"]["status"], "someday")
+        self.assertIsNone(by_id["td-someday"]["days_left"])
+        self.assertEqual(by_id["td-done"]["status"], "done")
+        self.assertEqual(todos["stats"], {
+            "total": 6, "open": 5, "done": 1, "today": 1, "overdue": 1,
+        })
+        self.set_todos([{"id": "td-bad", "title": "坏", "due": "2026-02-30", "done": False}])
+        result = self.sync()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("items[0]: due", result.stderr)
+        self.set_todos([{"id": "td-bad", "title": "坏", "due": None, "done": "yes"}])
+        result = self.sync()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("items[0]: done", result.stderr)
+
     def test_promo_boundaries_and_order(self):
         self.set_promos([
             promo("past", "2026-12-14", unverified=True, source_layer="社区线索"),
@@ -185,7 +226,8 @@ class SyncDataTests(unittest.TestCase):
         result = self.sync_ok("--check", "--push")
         self.assertEqual(result.stdout.strip(), (
             "Synced Leegoal hub: News 0 (active 0) | "
-            "Promos 0 (available 0, expiring 0, unverified 0, expired 0)"
+            "Promos 0 (available 0, expiring 0, unverified 0, expired 0) | "
+            "Todos 0 open (today 0, overdue 0)"
         ))
         self.assertFalse(self.hub.parent.parent.exists())
         for path in (self.hub, self.version):
