@@ -1,26 +1,162 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-15T14:20:00+08:00",
-    "latest_date": "2026-12-15",
+    "updated_at": "2026-12-16T10:55:00+08:00",
+    "latest_date": "2026-12-16",
     "stats": {
-      "total": 11,
-      "active": 11,
+      "total": 18,
+      "active": 18,
       "archived": 0,
       "by_category": {
-        "AI与前沿科技": 4,
-        "赚钱与就业": 5,
-        "科研与毕业": 2
+        "AI与前沿科技": 6,
+        "赚钱与就业": 8,
+        "科研与毕业": 4
       },
       "by_topic": {
-        "国家政策": 4
+        "国家政策": 5
       }
     },
     "dates": [
+      "2026-12-16",
       "2026-12-15",
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261216-anthropic-working-with-ai",
+        "date": "2026-12-16",
+        "category": "赚钱与就业",
+        "title": "Anthropic 报告：AI 没带来大裁员，约三分之二企业只是不招了",
+        "summary": "Anthropic 研究院报告《与 AI 共事》访谈 58 家美国企业 66 位高管与一线员工、梳理近 300 个 AI 应用案例：只有 2 家因 AI 直接裁员，约三分之二企业因 AI 减少招聘；22—25 岁高 AI 暴露岗位的就业缺口从 2025 年 10 月的 16% 升至 2026 年 6 月的 19%。研究还发现 AI 原生团队更小更平，55% 的价值来自产出扩张而非省钱。",
+        "laoma_take": "对新人最狠的一刀不是裁员名单，是校招名额悄悄没了——博士毕业找工作，别只盯公司裁不裁员，要看它还敢不敢招新人。",
+        "source_name": "虎嗅",
+        "source_url": "https://www.huxiu.com/article/4913735.html",
+        "lang": "zh",
+        "priority": "headline",
+        "tags": [
+          "就业",
+          "AI替代",
+          "招聘"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-shenzhen-game-studio-ai-rehire",
+        "date": "2026-12-16",
+        "category": "赚钱与就业",
+        "title": "深圳一网赚游戏公司全面转 AI：全员协商解约，再按 AI 岗重新面试",
+        "summary": "据 GameQuest 报道，深圳一家网赚游戏公司向全员发内部公开信，宣布国内业务全面转型 AI：现有产品全部并入新体系、原开发排期暂缓，拟依法与全体员工协商解除劳动关系，再按 AI 团队岗位需求重新面试、择优聘用，原岗位职级不自动对应，也不承诺全员入选，工资社保与经济补偿按法律落实。新团队要求成员用 AI 独立完成设计、开发、测试、部署和持续迭代。",
+        "laoma_take": "所谓 AI 转型最直白的版本：先全员清零，再重新竞标，工龄和职级都不作数。手里那点用 AI 交活的本事，现在就是续聘简历的第一行。",
+        "source_name": "IT之家",
+        "source_url": "https://www.ithome.com/1/042/576.htm",
+        "lang": "zh",
+        "priority": "headline",
+        "tags": [
+          "AI转型",
+          "裁员",
+          "就业"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-openai-skydive",
+        "date": "2026-12-16",
+        "category": "AI与前沿科技",
+        "title": "OpenAI 发布 Skydive：ChatGPT 桌面版直接看屏幕操作 Mac，速度提升 10 倍以上",
+        "summary": "OpenAI 12 月 14 日发布 Skydive，为 ChatGPT macOS 桌面版加入新的电脑操作界面：它看着屏幕内容点击、打字、在各应用里导航，可语音下指令并随时打断改方向，官方称速度比此前的 computer use 能力快 10 倍以上。该功能在 macOS 上提供，动作会占用已有的 ChatGPT 与 Codex 用量额度，ChatGPT Pro 500 用户额外有更快的 Fastest 档。",
+        "laoma_take": "电脑操作从能演示进入拼手速阶段：看屏快十倍，还能语音喊停。可惜先给 macOS，你这台 Windows 只能先眼馋。",
+        "source_name": "OpenAI",
+        "source_url": "https://openai.com/index/meet-skydive",
+        "lang": "en",
+        "priority": "pick",
+        "tags": [
+          "OpenAI",
+          "Computer Use",
+          "ChatGPT"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-sensenova-69-flash",
+        "date": "2026-12-16",
+        "category": "AI与前沿科技",
+        "title": "商汤发布 SenseNova 6.9 Flash：代码生成视频，每百万输入 token 1 元",
+        "summary": "商汤 12 月 14 日发布日日新 SenseNova 6.9 Flash，采用理解与生成统一架构，主打三维空间构建和动态视觉创作，支持用代码直接生成视频（Code2Video），能协同 Blender 做三维场景与室内设计；官方称其在 Flash 级模型中性能领先，在数据分析、办公和复杂工作流上比肩 3T 参数旗舰模型。API 定价为每百万 token 输入 1 元、输出 4 元，缓存命中输入 0.1 元。",
+        "laoma_take": "1 元 100 万输入 token，还敢拿去对标 3T 旗舰，国产模型现在卷的不是榜单，是长期用得起。做图做视频的门槛又被砸低一截。",
+        "source_name": "商汤科技",
+        "source_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "商汤",
+          "SenseNova",
+          "多模态"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-anthropic-43000-agents",
+        "date": "2026-12-16",
+        "category": "赚钱与就业",
+        "title": "Anthropic 内部同时在线 4.3 万个智能体，约为员工数的 8 倍",
+        "summary": "Anthropic 研究院 12 月 15 日发布《Evidence from scaling agents at Anthropic》：到 2026 年 10 月，公司最常用的内部智能体平台同时在线约 4.3 万个智能体，而员工约 5300 人；约四分之三的智能体在 10 个以上的团队里协作。文中提出团队扩展系数，用来衡量加智能体带来的能力提升，并称更大的智能体团队在 AI 研发与科研上都有可预测的增益。",
+        "laoma_take": "八个月，自家 Agent 数量干到员工的 8 倍，这不是科幻预告，是人家的生产环境。以后一个人干几个人的活不稀奇，稀奇的是还按一个人的价钱招你。",
+        "source_name": "Anthropic",
+        "source_url": "https://www.anthropic.com/institute/scaling-agents",
+        "lang": "en",
+        "priority": "pick",
+        "tags": [
+          "AI Agent",
+          "组织形态",
+          "就业"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-gemini4-antigravity-science",
+        "date": "2026-12-16",
+        "category": "科研与毕业",
+        "title": "Google 公布 Gemini 4 + Antigravity 科研案例：量子证明形式化验证、酶设计、仿真提速",
+        "summary": "Google DeepMind 12 月 15 日发文，给出科学家用 Gemini 4 搭配 Google Antigravity 智能体平台的三组案例：把量子物理证明做形式化验证、提高蛋白质结构预测精度并做湿实验酶设计、加速开源科学仿真软件，官方称大型计算模拟可从数周压缩到几天。Google 同时面向科研人员开放免费使用试点的等候名单。",
+        "laoma_take": "你手搓的 VASP 流程、后处理和画图，人家已经往一句话让 Agent 跑完、几周变几天挪了。先把重复活交出去，省下的时间拿去想物理。",
+        "source_name": "Google DeepMind",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "lang": "en",
+        "priority": "pick",
+        "tags": [
+          "科研Agent",
+          "Gemini 4",
+          "科研生产力"
+        ],
+        "archived": false,
+        "topics": []
+      },
+      {
+        "id": "20261216-nsfc-2027-poland-germany",
+        "date": "2026-12-16",
+        "category": "科研与毕业",
+        "title": "基金委发 2027 年度国际合作指南：中波拟资助 38 项、中德聚焦理论粒子物理",
+        "summary": "国家自然科学基金委 12 月 15 日发布 2027 年度与波兰国家科学中心（NCN）合作研究项目指南，覆盖数学物理、地球、信息、管理，拟资助约 38 项，中方资助不超过 150 万元/项、期限 3 年，系统申报期为 2027 年 1 月 1 日至 3 月 22 日 16 时，申请人须有高级职称并在研或承担过 3 年期以上国自然项目。同日还发布 2027 年度 NSFC-DFG 合作项目安排，领域为理论强子与粒子物理，拟资助 8 项左右。",
+        "laoma_take": "门槛写得明明白白：高级职称加在研 3 年期以上项目，博士生连门都摸不到。国际合作这张门票，是发给已经攒到基金信用的人的，所以老板的盘子你还得多掺和。",
+        "source_name": "国家自然科学基金委员会",
+        "source_url": "https://www.nsfc.gov.cn/p1/3381/2824/147575.html",
+        "lang": "zh",
+        "priority": "pick",
+        "tags": [
+          "国家自然科学基金",
+          "国际合作",
+          "项目申报"
+        ],
+        "archived": false,
+        "topics": [
+          "国家政策"
+        ]
+      },
       {
         "id": "20261215-deepseek-v41-flash-1214",
         "date": "2026-12-15",
@@ -1495,5 +1631,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-16T00:10:55+00:00"
+  "generated_at": "2026-12-16T03:08:55+00:00"
 }
