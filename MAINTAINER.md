@@ -42,7 +42,7 @@
 
 - `07:00`：`领鸡蛋 Space · 每日巡检`（更新 `promos.json` 并推微信）
 - `07:30`：`Muse 每日新闻窗`（早间采集、更新 `news.json`、生成 `dashboard.html` 与 `reports/YYYY-MM-DD.md`，不发微信）
-- `08:10`：`Leegoal 手机端自动同步`（`sync_leegoal.py`，0 Token 静默把最新新闻 + 领鸡蛋推上 GitHub Pages）
+- `08:30`：`Leegoal 手机端自动同步`（`sync_leegoal.py`，0 Token 静默把最新新闻 + 领鸡蛋推上 GitHub Pages；随后跑 `scripts/pages_watchdog.py` 盯 Deploy Pages 的结果——`deploy-pages` 偶发 `No artifacts named "github-pages"` 假失败（12-15、12-17 各一次），watchdog 会用 API 重新 `workflow_dispatch` 部署并核对线上 `hub.json` 的 `latest_date`，失败才报错）
 - `08:30`：`Muse 每日新闻窗 · 08:30 准点推送`（`send_muse_report.py`，0 Token 准点把当天 `reports/YYYY-MM-DD.md` 推到微信）
 - `09:00`：`每日早安问候（北京）`（挂了 `todos_brief.py`：上下文带入【今日待办】，早安消息后面自动附上当日到期 / 逾期 / 提醒日的待办）
 
