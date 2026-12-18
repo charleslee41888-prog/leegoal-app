@@ -4,12 +4,12 @@
     "updated_at": "2026-12-18T07:30:05.488428+08:00",
     "latest_date": "2026-12-18",
     "stats": {
-      "total": 33,
-      "active": 33,
+      "total": 32,
+      "active": 32,
       "archived": 0,
       "by_category": {
         "AI与前沿科技": 9,
-        "赚钱与就业": 13,
+        "赚钱与就业": 12,
         "科研与毕业": 11
       },
       "by_topic": {
@@ -63,25 +63,6 @@
         "priority": "pick",
         "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
         "source_name": "中国新闻网",
-        "lang": "zh",
-        "archived": false
-      },
-      {
-        "id": "20261218-2a75c53130b3",
-        "date": "2026-12-18",
-        "category": "赚钱与就业",
-        "title": "报告：AI岗位量同比增173%，AI科学家月薪约13.5万",
-        "summary": "脉脉报告显示2026年1至10月新经济行业AI岗位量同比增173.1%，深圳上海招聘增幅超250%，AI科学家/负责人平均月薪约13.5万元；报告另举优必选高薪招募首席科学家等个案。",
-        "laoma_take": "高薪集中在顶尖复合型人才，个案不能当普遍薪资预期。",
-        "tags": [
-          "招聘",
-          "薪资",
-          "AI人才"
-        ],
-        "topics": [],
-        "priority": "pick",
-        "source_url": "https://www.tmtpost.com/8244507.html",
-        "source_name": "钛媒体",
         "lang": "zh",
         "archived": false
       },
@@ -2238,5 +2219,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-18T00:30:05+00:00"
+  "generated_at": "2026-12-18T02:06:57+00:00"
 }
