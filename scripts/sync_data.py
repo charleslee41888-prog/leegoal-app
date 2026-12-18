@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 from collections import Counter
@@ -302,8 +303,13 @@ def write_revision(path, data, previous, timestamp_key, now):
 
 
 def push_outputs(out, version_out):
+    # The WindowsApps-bundled git can deny CreateProcess (WinError 5) from a service/cron env;
+    # prefer the installed git so manual runs and the cron behave the same.
+    installed = "C:/Program Files/Git/cmd/git.exe"
+    git_exe = installed if os.path.isfile(installed) else "git"
+
     def git(*args, **options):
-        return subprocess.run(["git", *args], cwd=ROOT, **options)
+        return subprocess.run([git_exe, *args], cwd=ROOT, **options)
 
     root = git("rev-parse", "--show-toplevel", capture_output=True, text=True)
     if root.returncode != 0 or Path(root.stdout.strip()).resolve() != ROOT:

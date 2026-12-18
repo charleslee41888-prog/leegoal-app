@@ -154,7 +154,12 @@ def main():
 
     last_id = item.get("id") if item else None
     for attempt in (1, 2):
-        api("POST", f"/actions/workflows/{WORKFLOW}/dispatches", tok, {"ref": "main"})
+        try:
+            api("POST", f"/actions/workflows/{WORKFLOW}/dispatches", tok, {"ref": "main"})
+        except Exception as exc:
+            print(f"pages_watchdog: dispatch attempt {attempt} request failed: {exc}", file=sys.stderr)
+            time.sleep(10)
+            continue
         time.sleep(15)
         new_run = wait_for_run(tok, sha, 110, exclude_id=last_id)
         state = new_run.get("conclusion") if new_run else "no new run found"
