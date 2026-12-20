@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-19T07:30:18.155417+08:00",
-    "latest_date": "2026-12-19",
+    "updated_at": "2026-12-20T07:30:18.400238+08:00",
+    "latest_date": "2026-12-20",
     "stats": {
-      "total": 39,
-      "active": 39,
+      "total": 46,
+      "active": 46,
       "archived": 0,
       "by_category": {
-        "AI与前沿科技": 10,
-        "赚钱与就业": 15,
-        "科研与毕业": 14
+        "AI与前沿科技": 14,
+        "赚钱与就业": 17,
+        "科研与毕业": 15
       },
       "by_topic": {
         "国家政策": 7
       }
     },
     "dates": [
+      "2026-12-20",
       "2026-12-19",
       "2026-12-18",
       "2026-12-17",
@@ -25,6 +26,139 @@
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261220-180dd28b1125",
+        "date": "2026-12-20",
+        "category": "AI与前沿科技",
+        "title": "海光信息厉军：中国可用算力将极度紧张",
+        "summary": "海光信息董事长历军称，未来3至5年中国可用算力将极度紧张，需靠系统能力弥补单芯片短板，2027年将迎算力黄金期。",
+        "laoma_take": "做大系统与互联，别把博士课题押在单颗芯片的制程补课上。",
+        "tags": [
+          "算力",
+          "芯片",
+          "产业判断"
+        ],
+        "topics": [],
+        "priority": "headline",
+        "source_url": "https://www.tmtpost.com/8246516.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-31ff987f9959",
+        "date": "2026-12-20",
+        "category": "AI与前沿科技",
+        "title": "西南林大用AI测算古树树龄，建木材数据库",
+        "summary": "西南林业大学展示EyeWood木材数据库、FRAI识别工具和古茶树平台，收录1.4万余条树种信息，树龄计算器已支撑云南古树普查。",
+        "laoma_take": "把领域专业知识变成特征规则，比单纯堆模型更易被行业接受。",
+        "tags": [
+          "AI应用",
+          "林业",
+          "数据库"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-19/10751658.shtml",
+        "source_name": "中国新闻网",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-51369d3f7373",
+        "date": "2026-12-20",
+        "category": "AI与前沿科技",
+        "title": "大摩：Anthropic约76%算力用于训练研发",
+        "summary": "摩根士丹利研报按2026年底预测，Anthropic将76%算力用于训练、研发与内部使用，Meta约64%，谷歌仅40%。",
+        "laoma_take": "大厂与初创的算力账不同；做AI研究要看研发投入占比。",
+        "tags": [
+          "算力",
+          "研报",
+          "AI训练"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/044/588.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-efa5329aee40",
+        "date": "2026-12-20",
+        "category": "AI与前沿科技",
+        "title": "三巨头据报重谈内存长约，拟减量并压价",
+        "summary": "外媒报道，阿里、腾讯、字节正与三星、SK海力士重新谈判多年期内存合同，寻求缩减采购量并要求降价，并调整与国内存储厂条款。",
+        "laoma_take": "国产AI芯片或近半改用LPDDR5，高带宽存储课题要换赛道。",
+        "tags": [
+          "存储芯片",
+          "HBM",
+          "AI算力"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8245322.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-1c4fc11a00e4",
+        "date": "2026-12-20",
+        "category": "赚钱与就业",
+        "title": "米哈游称AI是辅助工具，覆盖研发多个环节",
+        "summary": "米哈游公共事务总监高明静称，AI已从单点工具进入内容生产全流程，帮助团队从重复工作中释放精力，但无法取代人的灵感与判断。",
+        "laoma_take": "内容行业优先做AI辅助流程，同时留下创意岗位的优势。",
+        "tags": [
+          "游戏",
+          "AI应用",
+          "就业"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/044/548.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-44b67cc7b697",
+        "date": "2026-12-20",
+        "category": "赚钱与就业",
+        "title": "TCL称年用14万亿Token，AI须进入生产流程",
+        "summary": "TCL在2026全球技术创新大会提出AI向实与AI新基建。董事长李东生认为，AI要真正落地于产品技术和产业，创造实在价值。",
+        "laoma_take": "在制造业，AI落地的衡量标准是能否被写进工艺和交付结果。",
+        "tags": [
+          "AI落地",
+          "制造业",
+          "产业观点"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8246373.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261220-3a3b46752fd5",
+        "date": "2026-12-20",
+        "category": "科研与毕业",
+        "title": "Anthropic开源类Rust语言Rattle，含定理证明器",
+        "summary": "Anthropic开源依赖类型语言Rattle预览版，主打LLM生成代码的形式化验证，含AnTT证明助手与x86、Linux形式化模型。",
+        "laoma_take": "AI写代码难在读设计；形式化验证的博士可以从Rattle交易接口入手。",
+        "tags": [
+          "形式化验证",
+          "编程语言",
+          "AI生成代码"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/044/616.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
       {
         "id": "20261219-15d8ece615e5",
         "date": "2026-12-19",
@@ -783,12 +917,12 @@
     ]
   },
   "promos": {
-    "updated_at": "2026-12-19 07:20",
+    "updated_at": "2026-12-20 07:20",
     "stats": {
-      "total": 78,
-      "expiring": 1,
-      "available": 58,
-      "unverified": 10,
+      "total": 82,
+      "expiring": 2,
+      "available": 60,
+      "unverified": 11,
       "expired": 9
     },
     "items": [
@@ -805,13 +939,35 @@
           "big",
           "limited"
         ],
-        "note": "领额度时那个「用完继续按量计费」的勾必须取消，否则耗尽自动转付费；活动入口约 12/20 收口；本轮 12/16 未直连核实；本轮 12/17 官网概览页仍挂『零门槛领取 10 亿 tokens』入口，12/20 收口沿用上轮核实；本轮未核实",
+        "note": "领额度时那个「用完继续按量计费」的勾必须取消，否则耗尽自动转付费；活动入口约 12/20 收口；本轮 12/16 未直连核实；本轮 12/17 官网概览页仍挂『零门槛领取 10 亿 tokens』入口，12/20 收口沿用上轮核实；本轮未核实 aihr 日报52（12/19）复述今日 12/20 收口、注册实名即可领、先到先得；今日最后一天。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-17",
+        "last_seen": "2026-12-20",
         "status": "即将过期",
         "urgent": true,
-        "days_left": 1
+        "days_left": 0
+      },
+      {
+        "id": "arena-gpt63-astra-direct",
+        "name": "Arena · GPT-6.3 Astra (Medium) 直聊 72 小时限免",
+        "category": "其他",
+        "link": "https://arena.ai/",
+        "threshold": "Arena 网页账号，免绑卡、无需 ChatGPT 订阅",
+        "amount": "Direct Mode 指定 GPT-6.3 Astra (Medium) 免费直聊 72 小时（12/18 10:00 PT 起 → 12/21 10:00 PT = 北京 12/22 02:00）",
+        "deadline": "2026-12-22",
+        "difficulty": 1,
+        "priority": [
+          "easy",
+          "noc",
+          "limited"
+        ],
+        "note": "官方 @arena 12/17 X 公告 + smzdm/aipromonow/cryptobriefing 多源互证；仅网页 Direct Mode 对话、不给 API Key，活动后该模型仍在 Battle/Agent 模式；aihr 日报52 因本机 curl 000/403 标待确认，但官方 X 与多源已确认条款，按官方公告收录。北京 12/22 02:00 收口",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-20",
+        "last_seen": "2026-12-20",
+        "status": "即将过期",
+        "urgent": false,
+        "days_left": 2
       },
       {
         "id": "tencent-openclaw-free",
@@ -829,10 +985,10 @@
         "note": "活动页在线；2核4G3M/每日 100 台/12-24 截止来自官方规则页转述，领前看一眼规则；只给 1 个普通公网 IP，到期按官网价续费",
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-14",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 5
+        "days_left": 4
       },
       {
         "id": "madao-daily",
@@ -852,7 +1008,7 @@
         "last_seen": "2026-12-15",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "scaledown-free-december",
@@ -874,7 +1030,7 @@
         "last_seen": "2026-12-15",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "scnet-newuser",
@@ -892,10 +1048,10 @@
         "note": "12/18 CNESA 复看：官方活动页仍写新客 1000 万 Token、活动期至 12/31。12/19 aihr 日报51：MaaS 首单专场，新用户免费领 1000 万 GLM-5.3-Flash，另首单 0.1 元可选 DeepSeek V4.1 Flash 1 亿 Token 量包（30 天有效），至 12/31",
         "source_layer": "官方确认",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-19",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "tencent-tokenhub-newuser",
@@ -916,7 +1072,7 @@
         "last_seen": "2026-12-18",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "workbuddy-deepseek-v41",
@@ -935,10 +1091,10 @@
         "note": "官方 X @WorkBuddy_AI 12/14 帖『FREE through the end of December』，多源一致：原 12/1–12/14 窗口续到 12/31；仅 WorkBuddy 国际版（workbuddy.ai），国内版规则另算；客户端可能仍显示 1017 旧号，按模型名选；联网搜索/网页抓取/云沙箱等附加能力照扣积分；官方未写时区，别拖到月底最后一天。本轮 12/16 聚合站回源，未直连 X",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-16",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "mobileclaw-daily",
@@ -958,7 +1114,7 @@
         "last_seen": "2026-12-13",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "qiniu-conatus",
@@ -976,10 +1132,10 @@
         "note": "12/18 CNESA/tokenmost 双源复看：官方活动页仍写至 12/31 23:59、认证 1 亿/日、充值>100 升 10 亿/日，日清不结转",
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-18",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "siliconflow-newuser",
@@ -999,7 +1155,7 @@
         "last_seen": "2026-12-18",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "openference-deepseek",
@@ -1016,10 +1172,10 @@
         "note": "余额不足 $1 会直接 402；免费池进出频繁（Qwen4、GLM-5.3 通道已下线），调前先看 /v1/models 的 free_until",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-14",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 43
+        "days_left": 42
       },
       {
         "id": "ace-music",
@@ -1372,6 +1528,27 @@
         "days_left": null
       },
       {
+        "id": "deepgram-200-credit",
+        "name": "Deepgram · 新账号 $200 语音 API credits",
+        "category": "Token",
+        "link": "https://deepgram.com/pricing",
+        "threshold": "注册账号，免绑卡、无最低消费",
+        "amount": "$200 免费 credits（约 43,000 分钟 / 700+ 小时 Nova-3 转写），不过期",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "big",
+          "noc"
+        ],
+        "note": "官方 pricing 页 12/20 直读：Free $200 credit then pay-as-you-go、No minimums / no expiration / no credit card required；语音转写/合成/语音 Agent API，非通用 LLM；按秒计费不按块取整；超出后按量付费",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-20",
+        "last_seen": "2026-12-20",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
         "id": "gemini-api-free",
         "name": "Google Gemini API · 免费层",
         "category": "Token",
@@ -1528,10 +1705,10 @@
           "big",
           "noc"
         ],
-        "note": "Perq 12/16 核验；本轮 nebius.com/ai-builder-program 返回 404，入口先用官网首页，具体在站内找 program；GPU 走 Spot 价、额度有限",
+        "note": "Perq 12/16 核验；本轮 nebius.com/ai-builder-program 返回 404，入口先用官网首页，具体在站内找 program；GPU 走 Spot 价、额度有限 aihr 日报52（12/19）列官方核验新面孔、nebius.com 实测 200，Builder Program 额度口径与上一致，刷新 last_seen。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-17",
-        "last_seen": "2026-12-17",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -1762,7 +1939,7 @@
         "note": "12/18 tokenmost 复看：官方四文档确认新用户试用 5 天、GLM-5.4 300 万/天 + GLM-5.3-Flash 500 万/天，起算以客户端为准",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-15",
-        "last_seen": "2026-12-18",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -1785,6 +1962,27 @@
         "source_layer": "官方确认",
         "first_seen": "2026-12-18",
         "last_seen": "2026-12-18",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "antdigital-dtmaas-3000",
+        "name": "蚂蚁数科 DTMaaS · 新用户 3000 Credits",
+        "category": "Token",
+        "link": "https://maas.antdigital.com/",
+        "threshold": "支付宝扫码/蚂蚁云账号登录 + 控制台领 0 元 Token Plan；邀请码加赠（好友 24h 内填码）",
+        "amount": "注册 1000 + 邀请码 2000 = 3000 Credits（约 1 个月清零；20+ 国产模型按倍率扣减）",
+        "deadline": null,
+        "difficulty": 3,
+        "priority": [
+          "big",
+          "noc"
+        ],
+        "note": "aihr 日报52（12/19）实测 maas.antdigital.com 200，nodeseek/jidan.si/X/linux.do 多源一致；OpenAI 兼容 base_url https://maas-api.antdigital.com/v1，模型 deepseek-v4.1-flash-1214 / glm-5.4 / qwen4-max / kimi-k3.1-pro-highspeed / minimax-m4 / HappyWan 等 20 款；赠送与邀请积分约 1 个月过期，扫码绑本人实名支付宝，别跑高并发；邀请码各家自填（RM6QSFDN 等）",
+        "source_layer": "聚合站收录",
+        "first_seen": "2026-12-20",
+        "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2020,11 +2218,33 @@
           "big",
           "limited"
         ],
-        "note": "aihr 日报51 + linux.do 多源：申请窗口 11/25–12/20、机构邮箱过审、按提交顺序。李哥北理工直博有机构邮箱契合；官方 docs.qoder.com/events/research 返回 404，入口到 qoder.com 站内找『科研支持计划』。有用户反馈过审后 6.3/6.2 模型受限、只剩 Sonus，别当通用 API；未回源官方活动页，标待验证。明天 12/20 截止",
+        "note": "aihr 日报51 + linux.do 多源：申请窗口 11/25–12/20、机构邮箱过审、按提交顺序。李哥北理工直博有机构邮箱契合；官方 docs.qoder.com/events/research 返回 404，入口到 qoder.com 站内找『科研支持计划』。有用户反馈过审后 6.3/6.2 模型受限、只剩 Sonus，别当通用 API；未回源官方活动页，标待验证。明天 12/20 截止 aihr 日报52（12/19）复述今日 12/20 截止、按提交顺序审核；今日最后一天。",
         "source_layer": "社区线索",
         "unverified": true,
         "first_seen": "2026-12-19",
-        "last_seen": "2026-12-19",
+        "last_seen": "2026-12-20",
+        "status": "待验证",
+        "urgent": false,
+        "days_left": 0
+      },
+      {
+        "id": "zcode-weekend-100m",
+        "name": "智谱 ZCode · 周末 1 亿 GLM-5.4 Token 体验包",
+        "category": "Token",
+        "link": "https://zcode.z.ai/cn/docs/configuration",
+        "threshold": "ZCode 应用内领取（北京 12/18 21:00 与 12/20 00:00 两批），每账号限领一次",
+        "amount": "1 亿 GLM-5.4 Token，12/21 09:00 前用完",
+        "deadline": "2026-12-21",
+        "difficulty": 2,
+        "priority": [
+          "big",
+          "limited"
+        ],
+        "note": "aihr 日报52（12/19）单源：两批应用内领取、12/21 09:00 前用完。官方 zcode.z.ai 文档 12/20 直读只确认新用户 5 天体验套餐（GLM-5.4 300 万/天 + GLM-5.3-Flash 500 万/天），未单列周末 1 亿包；入口别去 zcode.ai（那是体育预测站）。未回源到官方活动页，标待验证",
+        "source_layer": "聚合站收录",
+        "unverified": true,
+        "first_seen": "2026-12-20",
+        "last_seen": "2026-12-20",
         "status": "待验证",
         "urgent": false,
         "days_left": 1
@@ -2049,7 +2269,7 @@
         "last_seen": "2026-12-15",
         "status": "待验证",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "sakana-code-credits",
@@ -2063,14 +2283,14 @@
         "priority": [
           "limited"
         ],
-        "note": "aihr 日报49（12/16）聚合站线索：新老账号登录送 $10、限 5000 账号、至 2027/1/31。sakana.ai 官网 12/19 直读只见产品介绍、未见 $10 横幅，未回源到活动页，标待验证；Fugu 是日本编排模型，通用性一般",
+        "note": "aihr 日报49（12/16）聚合站线索：新老账号登录送 $10、限 5000 账号、至 2027/1/31。sakana.ai 官网 12/19 直读只见产品介绍、未见 $10 横幅，未回源到活动页，标待验证；Fugu 是日本编排模型，通用性一般 aihr 日报52（12/19）列官方核验新面孔、sakana.ai 实测 200，但本项目 12/20 仍未在官网见 $10 横幅，维持待验证。",
         "source_layer": "聚合站收录",
         "unverified": true,
         "first_seen": "2026-12-19",
-        "last_seen": "2026-12-19",
+        "last_seen": "2026-12-20",
         "status": "待验证",
         "urgent": false,
-        "days_left": 43
+        "days_left": 42
       },
       {
         "id": "miaowu-daily",
@@ -2240,7 +2460,7 @@
         "last_seen": "2026-12-13",
         "status": "已结束",
         "urgent": false,
-        "days_left": -73
+        "days_left": -74
       },
       {
         "id": "kouzi-daily-120",
@@ -2261,7 +2481,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "teleai-10b-token",
@@ -2282,7 +2502,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "infron-kimi-glm-free",
@@ -2302,7 +2522,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "opper-bienenelfe",
@@ -2322,7 +2542,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "packet-token-factory",
@@ -2345,7 +2565,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "pirouter-free-gpt",
@@ -2367,7 +2587,7 @@
         "last_seen": "2026-12-16",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "trae-kuka-t",
@@ -2388,7 +2608,7 @@
         "last_seen": "2026-12-17",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "vercel-quiverai-arrow-25",
@@ -2409,7 +2629,7 @@
         "last_seen": "2026-12-18",
         "status": "已结束",
         "urgent": false,
-        "days_left": -1
+        "days_left": -2
       }
     ]
   },
@@ -2433,10 +2653,10 @@
         "created_at": "2026-12-15T20:31:31+08:00",
         "done_at": null,
         "status": "upcoming",
-        "days_left": 10,
+        "days_left": 9,
         "remind_today": false
       }
     ]
   },
-  "generated_at": "2026-12-19T00:30:18+00:00"
+  "generated_at": "2026-12-20T00:30:18+00:00"
 }
