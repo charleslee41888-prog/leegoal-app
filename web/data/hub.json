@@ -921,32 +921,11 @@
     "stats": {
       "total": 82,
       "expiring": 2,
-      "available": 60,
-      "unverified": 11,
-      "expired": 9
+      "available": 59,
+      "unverified": 10,
+      "expired": 11
     },
     "items": [
-      {
-        "id": "iflytek-spark-x26",
-        "name": "讯飞星辰 MaaS · Spark-X2.6 十亿 Token",
-        "category": "Token",
-        "link": "https://maas.xfyun.cn",
-        "threshold": "手机号注册 + 实名（一人一次，无门槛免抢）",
-        "amount": "10 亿 Tokens / 31 天",
-        "deadline": "2026-12-20",
-        "difficulty": 3,
-        "priority": [
-          "big",
-          "limited"
-        ],
-        "note": "领额度时那个「用完继续按量计费」的勾必须取消，否则耗尽自动转付费；活动入口约 12/20 收口；本轮 12/16 未直连核实；本轮 12/17 官网概览页仍挂『零门槛领取 10 亿 tokens』入口，12/20 收口沿用上轮核实；本轮未核实 aihr 日报52（12/19）复述今日 12/20 收口、注册实名即可领、先到先得；今日最后一天。",
-        "source_layer": "聚合站收录",
-        "first_seen": "2026-12-14",
-        "last_seen": "2026-12-20",
-        "status": "即将过期",
-        "urgent": true,
-        "days_left": 0
-      },
       {
         "id": "arena-gpt63-astra-direct",
         "name": "Arena · GPT-6.3 Astra (Medium) 直聊 72 小时限免",
@@ -966,8 +945,8 @@
         "first_seen": "2026-12-20",
         "last_seen": "2026-12-20",
         "status": "即将过期",
-        "urgent": false,
-        "days_left": 2
+        "urgent": true,
+        "days_left": 1
       },
       {
         "id": "tencent-openclaw-free",
@@ -986,9 +965,9 @@
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
         "last_seen": "2026-12-20",
-        "status": "可领",
+        "status": "即将过期",
         "urgent": false,
-        "days_left": 4
+        "days_left": 3
       },
       {
         "id": "madao-daily",
@@ -1008,7 +987,7 @@
         "last_seen": "2026-12-15",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "scaledown-free-december",
@@ -1030,7 +1009,7 @@
         "last_seen": "2026-12-15",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "scnet-newuser",
@@ -1051,7 +1030,7 @@
         "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "tencent-tokenhub-newuser",
@@ -1072,7 +1051,7 @@
         "last_seen": "2026-12-18",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "workbuddy-deepseek-v41",
@@ -1094,7 +1073,7 @@
         "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "mobileclaw-daily",
@@ -1114,7 +1093,7 @@
         "last_seen": "2026-12-13",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "qiniu-conatus",
@@ -1135,7 +1114,7 @@
         "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "siliconflow-newuser",
@@ -1155,7 +1134,7 @@
         "last_seen": "2026-12-18",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "openference-deepseek",
@@ -1175,7 +1154,7 @@
         "last_seen": "2026-12-20",
         "status": "可领",
         "urgent": false,
-        "days_left": 42
+        "days_left": 41
       },
       {
         "id": "ace-music",
@@ -2206,28 +2185,6 @@
         "days_left": null
       },
       {
-        "id": "qoder-research-program",
-        "name": "Qoder · 科研支持计划第一期（硕博 2 万积分）",
-        "category": "其他",
-        "link": "https://qoder.com",
-        "threshold": "硕博/高校教职，用机构邮箱注册 Qoder 国际版并过审（每人限 1 次，按提交顺序审核）",
-        "amount": "20,000 Qoder 积分（仅 Qoder 生态可用）",
-        "deadline": "2026-12-20",
-        "difficulty": 4,
-        "priority": [
-          "big",
-          "limited"
-        ],
-        "note": "aihr 日报51 + linux.do 多源：申请窗口 11/25–12/20、机构邮箱过审、按提交顺序。李哥北理工直博有机构邮箱契合；官方 docs.qoder.com/events/research 返回 404，入口到 qoder.com 站内找『科研支持计划』。有用户反馈过审后 6.3/6.2 模型受限、只剩 Sonus，别当通用 API；未回源官方活动页，标待验证。明天 12/20 截止 aihr 日报52（12/19）复述今日 12/20 截止、按提交顺序审核；今日最后一天。",
-        "source_layer": "社区线索",
-        "unverified": true,
-        "first_seen": "2026-12-19",
-        "last_seen": "2026-12-20",
-        "status": "待验证",
-        "urgent": false,
-        "days_left": 0
-      },
-      {
         "id": "zcode-weekend-100m",
         "name": "智谱 ZCode · 周末 1 亿 GLM-5.4 Token 体验包",
         "category": "Token",
@@ -2247,7 +2204,7 @@
         "last_seen": "2026-12-20",
         "status": "待验证",
         "urgent": false,
-        "days_left": 1
+        "days_left": 0
       },
       {
         "id": "tianyi-cloudpc-1month",
@@ -2269,7 +2226,7 @@
         "last_seen": "2026-12-15",
         "status": "待验证",
         "urgent": false,
-        "days_left": 10
+        "days_left": 9
       },
       {
         "id": "sakana-code-credits",
@@ -2290,7 +2247,7 @@
         "last_seen": "2026-12-20",
         "status": "待验证",
         "urgent": false,
-        "days_left": 42
+        "days_left": 41
       },
       {
         "id": "miaowu-daily",
@@ -2460,7 +2417,7 @@
         "last_seen": "2026-12-13",
         "status": "已结束",
         "urgent": false,
-        "days_left": -74
+        "days_left": -75
       },
       {
         "id": "kouzi-daily-120",
@@ -2481,7 +2438,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "teleai-10b-token",
@@ -2502,7 +2459,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "infron-kimi-glm-free",
@@ -2522,7 +2479,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "opper-bienenelfe",
@@ -2542,7 +2499,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "packet-token-factory",
@@ -2565,7 +2522,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "pirouter-free-gpt",
@@ -2587,7 +2544,7 @@
         "last_seen": "2026-12-16",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "trae-kuka-t",
@@ -2608,7 +2565,7 @@
         "last_seen": "2026-12-17",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "vercel-quiverai-arrow-25",
@@ -2629,7 +2586,50 @@
         "last_seen": "2026-12-18",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
+      },
+      {
+        "id": "iflytek-spark-x26",
+        "name": "讯飞星辰 MaaS · Spark-X2.6 十亿 Token",
+        "category": "Token",
+        "link": "https://maas.xfyun.cn",
+        "threshold": "手机号注册 + 实名（一人一次，无门槛免抢）",
+        "amount": "10 亿 Tokens / 31 天",
+        "deadline": "2026-12-20",
+        "difficulty": 3,
+        "priority": [
+          "big",
+          "limited"
+        ],
+        "note": "领额度时那个「用完继续按量计费」的勾必须取消，否则耗尽自动转付费；活动入口约 12/20 收口；本轮 12/16 未直连核实；本轮 12/17 官网概览页仍挂『零门槛领取 10 亿 tokens』入口，12/20 收口沿用上轮核实；本轮未核实 aihr 日报52（12/19）复述今日 12/20 收口、注册实名即可领、先到先得；今日最后一天。",
+        "source_layer": "聚合站收录",
+        "first_seen": "2026-12-14",
+        "last_seen": "2026-12-20",
+        "status": "已结束",
+        "urgent": false,
+        "days_left": -1
+      },
+      {
+        "id": "qoder-research-program",
+        "name": "Qoder · 科研支持计划第一期（硕博 2 万积分）",
+        "category": "其他",
+        "link": "https://qoder.com",
+        "threshold": "硕博/高校教职，用机构邮箱注册 Qoder 国际版并过审（每人限 1 次，按提交顺序审核）",
+        "amount": "20,000 Qoder 积分（仅 Qoder 生态可用）",
+        "deadline": "2026-12-20",
+        "difficulty": 4,
+        "priority": [
+          "big",
+          "limited"
+        ],
+        "note": "aihr 日报51 + linux.do 多源：申请窗口 11/25–12/20、机构邮箱过审、按提交顺序。李哥北理工直博有机构邮箱契合；官方 docs.qoder.com/events/research 返回 404，入口到 qoder.com 站内找『科研支持计划』。有用户反馈过审后 6.3/6.2 模型受限、只剩 Sonus，别当通用 API；未回源官方活动页，标待验证。明天 12/20 截止 aihr 日报52（12/19）复述今日 12/20 截止、按提交顺序审核；今日最后一天。",
+        "source_layer": "社区线索",
+        "unverified": true,
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-20",
+        "status": "已结束",
+        "urgent": false,
+        "days_left": -1
       }
     ]
   },
@@ -2653,10 +2653,10 @@
         "created_at": "2026-12-15T20:31:31+08:00",
         "done_at": null,
         "status": "upcoming",
-        "days_left": 9,
+        "days_left": 8,
         "remind_today": false
       }
     ]
   },
-  "generated_at": "2026-12-20T00:30:18+00:00"
+  "generated_at": "2026-12-21T02:23:34+00:00"
 }
