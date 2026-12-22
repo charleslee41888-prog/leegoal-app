@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-21T10:26:59.977869+08:00",
-    "latest_date": "2026-12-21",
+    "updated_at": "2026-12-22T09:24:18.853676+08:00",
+    "latest_date": "2026-12-22",
     "stats": {
-      "total": 53,
-      "active": 48,
+      "total": 60,
+      "active": 55,
       "archived": 5,
       "by_category": {
-        "AI与前沿科技": 17,
-        "赚钱与就业": 21,
-        "科研与毕业": 15
+        "AI与前沿科技": 19,
+        "赚钱与就业": 24,
+        "科研与毕业": 17
       },
       "by_topic": {
         "国家政策": 8
       }
     },
     "dates": [
+      "2026-12-22",
       "2026-12-21",
       "2026-12-20",
       "2026-12-19",
@@ -27,6 +28,139 @@
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261222-39dede520d35",
+        "date": "2026-12-22",
+        "category": "AI与前沿科技",
+        "title": "OpenAI推出Voyager定向部署计划，首个模型GPT-Ada",
+        "summary": "OpenAI称Voyager向经筛选企业与机构授予前沿模型访问权，首个模型GPT-Ada覆盖芯片设计、内核优化、机器人与软件工程；按用例授权，部分由OpenAI研究人员代跑实验，安全测试含第三方评估，但能力指标不等于企业实际生产力。",
+        "laoma_take": "先问返工和安全成本，别被代码行数和通过率带跑。",
+        "tags": [
+          "OpenAI",
+          "Voyager",
+          "GPT-Ada"
+        ],
+        "topics": [],
+        "priority": "headline",
+        "source_url": "https://www.tmtpost.com/8248688.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261222-28335815d521",
+        "date": "2026-12-22",
+        "category": "AI与前沿科技",
+        "title": "Anthropic试行AI研发限速，新模型用于自进化研究占比仅0.3%",
+        "summary": "Anthropic公布14天试验：禁止用最新内部模型Model 8开展旨在提升下一代AI能力的研究，相关算力占比降至0.3%，上一代约12%；安全研究照常。Model 8内核代码和ML研究略优，限制靠员工自觉加智能体检查。",
+        "laoma_take": "靠自觉限速不算强约束，重复安全审计工具值得借。",
+        "tags": [
+          "Anthropic",
+          "AI安全",
+          "递归自我改进"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/045/451.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261222-0a0b1102bba5",
+        "date": "2026-12-22",
+        "category": "赚钱与就业",
+        "title": "AI让白领岗位重构，马克思框架仍可解释",
+        "summary": "文章用生产力与生产关系、剩余价值、资本有机构成等马克思概念分析生成式AI对白领和算法劳动的影响，认为技术冲击与既得利益分配结构相关，并讨论劳动价值来源变化对工资、利润、价格概念的压力。",
+        "laoma_take": "技术不会自动分配收益，博士也要看清谁拿走了算力红利。",
+        "tags": [
+          "AI就业",
+          "劳动价值",
+          "平台经济"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8247167.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261222-846c39904129",
+        "date": "2026-12-22",
+        "category": "赚钱与就业",
+        "title": "OPC创业者转向协作：一个人能出发，走远靠一群人",
+        "summary": "中关村OPC校友创新日上，创业者称AI抹平产品门槛后卡点变成找伙伴与商业化。岩火教育创始人陈烨从零写代码做出中文教学工具My Wordflow，获世界中文大会奖；声序智能王钰博上线4个月获近7800用户，34%愿付费。",
+        "laoma_take": "AI把单干门槛降到很低，博士创业短板会变成找人能力。",
+        "tags": [
+          "OPC",
+          "一人公司",
+          "创业"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
+        "source_name": "中国新闻网",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261222-e10e40aa40a7",
+        "date": "2026-12-22",
+        "category": "赚钱与就业",
+        "title": "大模型分级付费：豆包三档68/200/500元每月",
+        "summary": "豆包2026年5月推三档付费会员：标准版连续包月68元、加强版200元、专业版500元，基础聊天、文案、查询和简单翻译仍免费，付费聚焦PPT、数据分析、影视制作。专家称词元成本刚性递增，免费流量带来“规模不经济”，免费换规模叙事失去融资支撑。",
+        "laoma_take": "做AI应用先算词元成本，免费用户越多未必越值钱。",
+        "tags": [
+          "大模型",
+          "付费订阅",
+          "商业化"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.chinanews.com.cn/cj/2026/12-22/10752702.shtml",
+        "source_name": "中国新闻网",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261222-79cc0ee99ecb",
+        "date": "2026-12-22",
+        "category": "科研与毕业",
+        "title": "PhononAgent：少样本微调力场并自主编排声子计算",
+        "summary": "arXiv论文称PhononAgent结合机器学习力场少样本微调与大模型智能体，自主编排声子计算流程。在AgI块体上，声子频率误差降至10^-2 THz量级，热导率误差约1%，较常规DFT工作流加速约百倍。",
+        "laoma_take": "做声子计算的博士可先复现这框架，少样本微调值得学。",
+        "tags": [
+          "机器学习力场",
+          "声子计算",
+          "智能体"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2612.30066",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
+      {
+        "id": "20261222-7d4fe2082f3c",
+        "date": "2026-12-22",
+        "category": "科研与毕业",
+        "title": "Qusager智能体工作流用于耦合热与电荷输运",
+        "summary": "arXiv论文提出Qusager工作流，AI智能体协调第一性原理计算、文献挖掘与实验测量，确定性代码拟合数据并按固定规则分类候选机制。应用于层状CeCd3P3，将晶体置于金属—绝缘体阈值附近，初步支持电离杂质和极性光学散射，但热导率在电场下下降仍未被解释。",
+        "laoma_take": "智能体只负责调度，结论要由可复现代码和物理模型兜底。",
+        "tags": [
+          "AI智能体",
+          "计算材料",
+          "热输运"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2612.29606",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
       {
         "id": "20261221-8285f9f93167",
         "date": "2026-12-21",
@@ -3279,5 +3413,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-22T00:30:57+00:00"
+  "generated_at": "2026-12-22T01:25:15+00:00"
 }
