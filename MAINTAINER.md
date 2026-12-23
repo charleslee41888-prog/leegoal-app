@@ -15,6 +15,7 @@
 |---|---|
 | `web/index.html`, `web/styles.css`, `web/app.js`, `web/sw.js` | 手机端单手触控 Web App（五个底栏：新闻窗 / 领鸡蛋 / 待办 / 收藏 / 我的；顶部期号条可按日期切换期数，筛选含三大分类 + `国家政策` 主题板块，支持热更新、离线缓存、收藏/已读导出导入） |
 | `web/data/hub.json`, `web/version.json` | 由 `scripts/sync_data.py` 自动生成的数据与版本清单（勿手改 `hub.json`） |
+| `data/jobs.json` | 就业市场真源（`market_note` + `items`：id/title/org/kind∈企业研发·AI4S·教职·博后 /direction/location/salary/deadline/source_name/source_url/note）；由 `sync_data.py` 汇总进 hub.jobs（算出 `days_left`/`expired`/`stats`），App「就业」tab 展示 |
 | `data/todos.json`, `scripts/todo.py` | 待办真源与管理 CLI（`add` / `done` / `edit` / `reopen` / `rm` / `list`，带 `--push` 自动同步上线） |
 | `scripts/sync_data.py` | 汇总 `muse-daily-space/data/news.json`、`lingjidan-space/data/promos.json` 与 `data/todos.json` 并校验（仅标准库）；新闻只保留最近 60 天（`NEWS_RETENTION_DAYS`）进 hub.json，原始 news.json 仍是全量；透传每条新闻的可选 `topics` 数组（目前是 `国家政策`，与三大 `category` 正交），并汇总到 `news.stats.by_topic`；待办计算出 `status` / `days_left` / `remind_today` 与 `todos.stats` |
 | `tests/test_sync_data.py` | 数据同步单元测试（改完脚本必须跑 `python -m unittest discover -s tests -v`） |
@@ -55,3 +56,9 @@
   - `--push` = 保存后自动跑 `sync_data.py --push`，约 40 秒后手机上点 ↻ 生效。
 - 微信提醒规则：每天 09:00 的早安 cron（33ed25baf5ec）带 `todos_brief.py`，列出「今天要办（`due` 到当天或已逾期）」和「`remind_on` 已到日的」未完成待办，最多 8 条；没有到期待办就不提。
 - App 端「待办」页只读：筛选 待办 / 今天 / 已完成，按 逾期 → 今天 → 未来 → 未定日期 → 已完成 排序。
+
+## 六、就业市场板块（2026-12-23 加）
+
+- 真源：`data/jobs.json`（不要手改 `web/data/hub.json`）。`kind` 仅限 `企业研发` / `AI4S` / `教职` / `博后`；`deadline` 可为 `null`；过期岗位仍留在 hub 但 App 不显示。
+- 内容口径（李哥要求）：岗位信息面向他本人——北理工力学直博（2029 毕业）、电化学固体力学/电池负极界面电子转移（DFT/VASP、MD、MLIP）；重心放**企业研发岗**（宁德时代、比亚迪、华为、寒武纪、特变电工、中科海钠、深势科技、晶泰科技、安世亚太、索辰科技 + AI4S 新公司），教职少量保留、博后尽量减少、**北上广降权**；`market_note` 由老马每天写 3–5 句行业观察。
+- 改完 `data/jobs.json` 后：`python scripts/sync_data.py --out web/data/hub.json --version-out web/version.json --push`，再 `python scripts/pages_watchdog.py` 确认上线。
