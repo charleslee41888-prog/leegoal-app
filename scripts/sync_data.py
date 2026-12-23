@@ -254,6 +254,63 @@ def load_todos(path, today):
         raise ValueError(f"{path}: {exc}") from exc
 
 
+JOB_KINDS = ("企业研发", "AI4S", "教职", "博后")
+JOB_KIND_ORDER = {kind: index for index, kind in enumerate(JOB_KINDS)}
+
+
+def build_jobs(data, today):
+    if type(data.get("schema_version")) is not int or data["schema_version"] != 1:
+        raise ValueError("schema_version must be the integer 1")
+    note = data.get("market_note", "")
+    if not isinstance(note, str):
+        raise ValueError("market_note must be a string")
+    items = data.get("items")
+    if not isinstance(items, list):
+        raise ValueError("items must be a list")
+    seen = set()
+    result = []
+    for index, item in enumerate(items):
+        try:
+            if not isinstance(item, dict):
+                raise ValueError("expected an object")
+            require_strings(item, "id title org kind direction location source_name source_url note", nonempty=True)
+            if item["kind"] not in JOB_KINDS:
+                raise ValueError(f"unknown kind {item['kind']!r}")
+            if item["id"] in seen:
+                raise ValueError(f"duplicate id {item['id']!r}")
+            seen.add(item["id"])
+            url = item["source_url"]
+            if not url.startswith(("http://", "https://")):
+                raise ValueError("source_url must be an HTTP(S) URL")
+            deadline = parse_day(item.get("deadline"), "deadline") if item.get("deadline") is not None else None
+            days_left = (deadline - today).days if deadline is not None else None
+            result.append(dict(item, days_left=days_left, expired=bool(days_left is not None and days_left < 0)))
+        except ValueError as exc:
+            raise ValueError(f"items[{index}]: {exc}") from exc
+    result.sort(key=lambda it: (
+        it["expired"], JOB_KIND_ORDER[it["kind"]],
+        it["days_left"] if it["days_left"] is not None else 10 ** 6, it["id"],
+    ))
+    active = [it for it in result if not it["expired"]]
+    kinds = Counter(it["kind"] for it in active)
+    return {
+        "updated_at": data.get("updated_at"),
+        "market_note": note,
+        "stats": {"total": len(result), "active": len(active), "by_kind": {k: kinds[k] for k in JOB_KINDS}},
+        "items": result,
+    }
+
+
+def load_jobs(path, today):
+    if not path.exists():
+        return {"updated_at": None, "market_note": "", "stats": {"total": 0, "active": 0, "by_kind": {k: 0 for k in JOB_KINDS}}, "items": []}
+    data = load_object(path)
+    try:
+        return build_jobs(data, today)
+    except ValueError as exc:
+        raise ValueError(f"{path}: {exc}") from exc
+
+
 def build_promos(data, today):
     meta = data.get("meta")
     if not isinstance(meta, dict) or not nonblank(meta.get("updated")):
@@ -336,6 +393,7 @@ def main():
     parser.add_argument("--news", type=Path, default=SPACES / "muse-daily-space/data/news.json")
     parser.add_argument("--promos", type=Path, default=SPACES / "lingjidan-space/data/promos.json")
     parser.add_argument("--todos", type=Path, default=ROOT / "data/todos.json")
+    parser.add_argument("--jobs", type=Path, default=ROOT / "data/jobs.json")
     parser.add_argument("--out", type=Path, default=HUB)
     parser.add_argument("--version-out", type=Path, default=VERSION)
     parser.add_argument("--check", action="store_true")
@@ -359,6 +417,7 @@ def main():
         news = load_space(args.news, build_news, today)
         promos = load_space(args.promos, build_promos, today)
         todos = load_todos(args.todos, today)
+        jobs = load_jobs(args.jobs, today)
         if not args.check:
             targets = (args.out.resolve(), args.version_out.resolve())
             if targets[0] == targets[1] or set(targets) & {args.news.resolve(), args.promos.resolve()}:
@@ -366,7 +425,7 @@ def main():
             previous_version = read_optional(args.version_out)
             previous_hub = read_optional(args.out)
             now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            hub = {"schema_version": 1, "news": news, "promos": promos, "todos": todos}
+            hub = {"schema_version": 1, "news": news, "promos": promos, "todos": todos, "jobs": jobs}
             version = {
                 "app_name": "Leegoal",
                 "package_id": "com.leegoal.app",
@@ -385,12 +444,14 @@ def main():
 
     news_stats, promo_stats = news["stats"], promos["stats"]
     todo_stats = todos["stats"]
+    job_stats = jobs["stats"]
     print(
         f"Synced Leegoal hub: News {news_stats['total']} (active {news_stats['active']}) | "
         f"Promos {promo_stats['total']} (available {promo_stats['available']}, "
         f"expiring {promo_stats['expiring']}, unverified {promo_stats['unverified']}, "
         f"expired {promo_stats['expired']}) | "
-        f"Todos {todo_stats['open']} open (today {todo_stats['today']}, overdue {todo_stats['overdue']})"
+        f"Todos {todo_stats['open']} open (today {todo_stats['today']}, overdue {todo_stats['overdue']}) | "
+        f"Jobs {job_stats['active']} active"
     )
     return 0
 

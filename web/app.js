@@ -1,6 +1,6 @@
 (function () {
   const APP_VERSION = "1.1.0";
-  const UI_VERSION = "1.1.0";
+  const UI_VERSION = "1.2.0";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -10,6 +10,7 @@
   let newsFilter = "ALL";
   let promoFilter = "ACTIVE";
   let todoFilter = "OPEN";
+  let jobFilter = "ALL";
   let selectedIssue = null; // null = 始终跟随最新一期
 
   let readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
@@ -126,6 +127,11 @@
       const todoStats = hubData?.todos?.stats || {};
       headerTitle.textContent = "Leegoal · 待办";
       headerSub.textContent = `未完成 ${todoStats.open || 0} · 今天 ${todoStats.today || 0} · 逾期 ${todoStats.overdue || 0}`;
+    } else if (activeTab === "jobs") {
+      const jobStats = hubData?.jobs?.stats || {};
+      const byKind = jobStats.by_kind || {};
+      headerTitle.textContent = "Leegoal · 就业市场";
+      headerSub.textContent = `在招 ${jobStats.active || 0} 条 · 企业研发 ${byKind["企业研发"] || 0} · AI4S ${byKind["AI4S"] || 0} · 教职 ${byKind["教职"] || 0}`;
     } else if (activeTab === "saved") {
       headerTitle.textContent = "Leegoal · 收藏";
       headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
@@ -180,6 +186,18 @@
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${promoFilter === c.id ? "active" : ""}" data-filter="${c.id}">${c.label}</button>`)
+        .join("");
+    } else if (activeTab === "jobs") {
+      filterBar.classList.remove("hidden");
+      const chips = [
+        { id: "ALL", label: "全部" },
+        { id: "企业研发", label: "企业研发" },
+        { id: "AI4S", label: "AI4S" },
+        { id: "教职", label: "教职" },
+        { id: "博后", label: "博后" },
+      ];
+      filterBar.innerHTML = chips
+        .map((c) => `<button class="chip ${jobFilter === c.id ? "active" : ""}" data-filter="${esc(c.id)}">${esc(c.label)}</button>`)
         .join("");
     } else if (activeTab === "todos") {
       filterBar.classList.remove("hidden");
@@ -355,6 +373,57 @@
     viewRoot.innerHTML = list.map(todoCardHtml).join("");
   }
 
+  function jobKindBadge(kind) {
+    const map = { "企业研发": "badge-fin", "AI4S": "badge-ai", "教职": "badge-head", "博后": "badge-muted" };
+    return map[kind] || "badge-muted";
+  }
+
+  function jobDeadlineText(item) {
+    if (!item.deadline) return "长期";
+    if (item.expired) return "已截止";
+    const dl = Number(item.days_left);
+    if (dl === 0) return "今天截止";
+    if (dl > 0) return `截止 ${String(item.deadline).slice(5)}（${dl} 天）`;
+    return `截止 ${String(item.deadline).slice(5)}`;
+  }
+
+  function jobCardHtml(item) {
+    return `
+      <article class="card job-card ${item.expired ? "is-read" : ""}">
+        <div class="card-meta">
+          <div class="badges">
+            <span class="badge ${jobKindBadge(item.kind)}">${esc(item.kind)}</span>
+            <span class="badge badge-muted">${esc(item.direction)}</span>
+          </div>
+          <span class="date-text">${esc(jobDeadlineText(item))}</span>
+        </div>
+        <h3 class="card-title">
+          <a href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a>
+        </h3>
+        <div class="job-org">${esc(item.org)} · ${esc(item.location)}${item.salary ? ` · ${esc(item.salary)}` : ""}</div>
+        <div class="laoma-box"><strong>老马说：</strong>${esc(item.note)}</div>
+        <div class="card-foot">
+          <a class="src-link" href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">↗ ${esc(item.source_name)}</a>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderJobsTab() {
+    const all = (hubData?.jobs?.items || []).filter((x) => !x.expired);
+    if (!all.length) {
+      viewRoot.innerHTML = '<div class="empty-box">就业市场还在搭，岗位马上来。<br>每天由老马从公司官网和招聘渠道整理，重点看企业研发、AI4S 和少量教职。</div>';
+      return;
+    }
+    const note = hubData?.jobs?.market_note || "";
+    const list = jobFilter === "ALL" ? all : all.filter((x) => x.kind === jobFilter);
+    let html = note ? `<div class="laoma-box market-note"><strong>老马看市场：</strong>${esc(note)}</div>` : "";
+    html += list.length
+      ? list.map(jobCardHtml).join("")
+      : `<div class="empty-box">「${esc(jobFilter)}」这个分类今天没有在招的岗位。</div>`;
+    viewRoot.innerHTML = html;
+  }
+
   function renderSavedTab() {
     const newsItems = (hubData?.news?.items || []).filter((x) => savedSet.has(`news:${x.id}`));
     const promoItems = (hubData?.promos?.items || []).filter((x) => savedSet.has(`promo:${x.id}`));
@@ -491,6 +560,7 @@
     if (activeTab === "news") renderNewsTab();
     else if (activeTab === "promos") renderPromosTab();
     else if (activeTab === "todos") renderTodosTab();
+    else if (activeTab === "jobs") renderJobsTab();
     else if (activeTab === "saved") renderSavedTab();
     else renderSettingsTab();
   }
@@ -521,6 +591,7 @@
     if (activeTab === "news") newsFilter = btn.dataset.filter;
     else if (activeTab === "promos") promoFilter = btn.dataset.filter;
     else if (activeTab === "todos") todoFilter = btn.dataset.filter;
+    else if (activeTab === "jobs") jobFilter = btn.dataset.filter;
     render();
   });
 

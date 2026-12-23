@@ -52,11 +52,13 @@ class SyncDataTests(unittest.TestCase):
         self.news = self.root / "news.json"
         self.promos = self.root / "promos.json"
         self.todos_file = self.root / "todos.json"
+        self.jobs_file = self.root / "jobs.json"
         self.hub = self.root / "public" / "data" / "hub.json"
         self.version = self.root / "public" / "version.json"
         self.set_news([])
         self.set_promos([])
         self.set_todos([])
+        self.set_jobs([])
 
     def write_json(self, path, value):
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -79,10 +81,16 @@ class SyncDataTests(unittest.TestCase):
     def set_todos(self, items):
         self.write_json(self.todos_file, {"schema_version": 1, "updated_at": None, "items": items})
 
+    def set_jobs(self, items, note=""):
+        self.write_json(self.jobs_file, {
+            "schema_version": 1, "updated_at": None, "market_note": note, "items": items,
+        })
+
     def sync(self, *args):
         return subprocess.run([
             sys.executable, "-X", "utf8", str(ROOT / "scripts" / "sync_data.py"),
             "--news", str(self.news), "--promos", str(self.promos), "--todos", str(self.todos_file),
+            "--jobs", str(self.jobs_file),
             "--out", str(self.hub), "--version-out", str(self.version),
             "--today", TODAY, *args,
         ], cwd=self.root, capture_output=True, text=True, encoding="utf-8")
@@ -185,6 +193,36 @@ class SyncDataTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("items[0]: done", result.stderr)
 
+    def test_jobs_sort_expired_and_stats(self):
+        base = {"direction": "电池/新能源", "location": "北京", "source_name": "官方",
+                "source_url": "https://example.com/job", "note": "点评"}
+        self.set_jobs([
+            dict(base, id="jm-post", title="博后", org="所", kind="博后", deadline="2027-01-12"),
+            dict(base, id="jm-fac", title="教职", org="校", kind="教职", deadline=None),
+            dict(base, id="jm-ai4s", title="AI4S岗", org="公司", kind="AI4S", deadline="2027-01-01"),
+            dict(base, id="jm-ent", title="研发", org="厂", kind="企业研发", deadline="2026-12-30"),
+            dict(base, id="jm-old", title="过期博后", org="所", kind="博后", deadline="2026-12-14"),
+        ], note="本期观察")
+        self.sync_ok()
+        jobs = self.read_json(self.hub)["jobs"]
+        self.assertEqual(jobs["market_note"], "本期观察")
+        self.assertEqual([item["id"] for item in jobs["items"]], [
+            "jm-ent", "jm-ai4s", "jm-fac", "jm-post", "jm-old",
+        ])
+        by_id = {item["id"]: item for item in jobs["items"]}
+        self.assertEqual(by_id["jm-ent"]["days_left"], 15)
+        self.assertFalse(by_id["jm-ent"]["expired"])
+        self.assertIsNone(by_id["jm-fac"]["days_left"])
+        self.assertTrue(by_id["jm-old"]["expired"])
+        self.assertEqual(jobs["stats"], {
+            "total": 5, "active": 4,
+            "by_kind": {"企业研发": 1, "AI4S": 1, "教职": 1, "博后": 1},
+        })
+        self.set_jobs([dict(base, id="jm-bad", title="x", org="y", kind="实习", deadline=None)])
+        result = self.sync()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("items[0]: unknown kind", result.stderr)
+
     def test_promo_boundaries_and_order(self):
         self.set_promos([
             promo("past", "2026-12-14", unverified=True, source_layer="社区线索"),
@@ -227,7 +265,7 @@ class SyncDataTests(unittest.TestCase):
         self.assertEqual(result.stdout.strip(), (
             "Synced Leegoal hub: News 0 (active 0) | "
             "Promos 0 (available 0, expiring 0, unverified 0, expired 0) | "
-            "Todos 0 open (today 0, overdue 0)"
+            "Todos 0 open (today 0, overdue 0) | Jobs 0 active"
         ))
         self.assertFalse(self.hub.parent.parent.exists())
         for path in (self.hub, self.version):
