@@ -59,6 +59,6 @@
 
 ## 六、就业市场板块（2026-12-23 加）
 
-- 真源：`data/jobs.json`（不要手改 `web/data/hub.json`）。`kind` 仅限 `企业研发` / `AI4S` / `教职` / `博后`；`deadline` 可为 `null`；过期岗位仍留在 hub 但 App 不显示。
+- 真源：`data/jobs.json`（不要手改 `web/data/hub.json`）。`kind` 仅限 `企业研发` / `AI4S` / `教职` / `博后`；`deadline` 可为 `null`；过期岗位保留 180 天做行情分析（`JOB_HISTORY_DAYS`），App 里「往期」筛选可见；更早的丢弃。
 - 内容口径（李哥要求）：岗位信息面向他本人——北理工力学直博（2029 毕业）、电化学固体力学/电池负极界面电子转移（DFT/VASP、MD、MLIP）；重心放**企业研发岗**（宁德时代、比亚迪、华为、寒武纪、特变电工、中科海钠、深势科技、晶泰科技、安世亚太、索辰科技 + AI4S 新公司），教职少量保留、博后尽量减少、**北上广降权**；`market_note` 由老马每天写 3–5 句行业观察。
 - 改完 `data/jobs.json` 后：`python scripts/sync_data.py --out web/data/hub.json --version-out web/version.json --push`，再 `python scripts/pages_watchdog.py` 确认上线。

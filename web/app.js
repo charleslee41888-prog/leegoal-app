@@ -1,6 +1,6 @@
 (function () {
   const APP_VERSION = "1.1.0";
-  const UI_VERSION = "1.2.0";
+  const UI_VERSION = "1.2.1";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -131,7 +131,7 @@
       const jobStats = hubData?.jobs?.stats || {};
       const byKind = jobStats.by_kind || {};
       headerTitle.textContent = "Leegoal · 就业市场";
-      headerSub.textContent = `在招 ${jobStats.active || 0} 条 · 企业研发 ${byKind["企业研发"] || 0} · AI4S ${byKind["AI4S"] || 0} · 教职 ${byKind["教职"] || 0}`;
+      headerSub.textContent = `在招 ${jobStats.active || 0} 条 · 企业研发 ${byKind["企业研发"] || 0} · AI4S ${byKind["AI4S"] || 0} · 教职 ${byKind["教职"] || 0} · 往期 ${jobStats.history || 0}`;
     } else if (activeTab === "saved") {
       headerTitle.textContent = "Leegoal · 收藏";
       headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
@@ -195,6 +195,7 @@
         { id: "AI4S", label: "AI4S" },
         { id: "教职", label: "教职" },
         { id: "博后", label: "博后" },
+        { id: "已截止", label: "往期" },
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${jobFilter === c.id ? "active" : ""}" data-filter="${esc(c.id)}">${esc(c.label)}</button>`)
@@ -410,17 +411,21 @@
   }
 
   function renderJobsTab() {
-    const all = (hubData?.jobs?.items || []).filter((x) => !x.expired);
-    if (!all.length) {
-      viewRoot.innerHTML = '<div class="empty-box">就业市场还在搭，岗位马上来。<br>每天由老马从公司官网和招聘渠道整理，重点看企业研发、AI4S 和少量教职。</div>';
+    const allItems = hubData?.jobs?.items || [];
+    const active = allItems.filter((x) => !x.expired);
+    const history = allItems.filter((x) => x.expired);
+    if (!allItems.length) {
+      viewRoot.innerHTML = '<div class="empty-box">就业市场还在搭，岗位马上来。<br>每天由老马从公司官网和招聘渠道整理，重点看企业研发、AI4S 和少量教职；已截止的岗位也留着做行情。</div>';
       return;
     }
     const note = hubData?.jobs?.market_note || "";
-    const list = jobFilter === "ALL" ? all : all.filter((x) => x.kind === jobFilter);
+    const list = jobFilter === "ALL" ? active
+      : jobFilter === "已截止" ? history
+      : active.filter((x) => x.kind === jobFilter);
     let html = note ? `<div class="laoma-box market-note"><strong>老马看市场：</strong>${esc(note)}</div>` : "";
     html += list.length
       ? list.map(jobCardHtml).join("")
-      : `<div class="empty-box">「${esc(jobFilter)}」这个分类今天没有在招的岗位。</div>`;
+      : `<div class="empty-box">${jobFilter === "已截止" ? "还没有往期岗位。" : `「${esc(jobFilter)}」这个分类今天没有在招的岗位。`}</div>`;
     viewRoot.innerHTML = html;
   }
 

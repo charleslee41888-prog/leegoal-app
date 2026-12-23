@@ -256,6 +256,7 @@ def load_todos(path, today):
 
 JOB_KINDS = ("企业研发", "AI4S", "教职", "博后")
 JOB_KIND_ORDER = {kind: index for index, kind in enumerate(JOB_KINDS)}
+JOB_HISTORY_DAYS = 180  # 过期岗位保留半年做行情分析，更早的丢弃
 
 
 def build_jobs(data, today):
@@ -284,7 +285,10 @@ def build_jobs(data, today):
                 raise ValueError("source_url must be an HTTP(S) URL")
             deadline = parse_day(item.get("deadline"), "deadline") if item.get("deadline") is not None else None
             days_left = (deadline - today).days if deadline is not None else None
-            result.append(dict(item, days_left=days_left, expired=bool(days_left is not None and days_left < 0)))
+            expired = bool(days_left is not None and days_left < 0)
+            if expired and -days_left > JOB_HISTORY_DAYS:
+                continue  # 过期超过半年，行情档案也不需要了
+            result.append(dict(item, days_left=days_left, expired=expired))
         except ValueError as exc:
             raise ValueError(f"items[{index}]: {exc}") from exc
     result.sort(key=lambda it: (
@@ -296,14 +300,15 @@ def build_jobs(data, today):
     return {
         "updated_at": data.get("updated_at"),
         "market_note": note,
-        "stats": {"total": len(result), "active": len(active), "by_kind": {k: kinds[k] for k in JOB_KINDS}},
+        "stats": {"total": len(result), "active": len(active), "history": len(result) - len(active),
+                  "by_kind": {k: kinds[k] for k in JOB_KINDS}},
         "items": result,
     }
 
 
 def load_jobs(path, today):
     if not path.exists():
-        return {"updated_at": None, "market_note": "", "stats": {"total": 0, "active": 0, "by_kind": {k: 0 for k in JOB_KINDS}}, "items": []}
+        return {"updated_at": None, "market_note": "", "stats": {"total": 0, "active": 0, "history": 0, "by_kind": {k: 0 for k in JOB_KINDS}}, "items": []}
     data = load_object(path)
     try:
         return build_jobs(data, today)

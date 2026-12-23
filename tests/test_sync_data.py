@@ -215,7 +215,7 @@ class SyncDataTests(unittest.TestCase):
         self.assertIsNone(by_id["jm-fac"]["days_left"])
         self.assertTrue(by_id["jm-old"]["expired"])
         self.assertEqual(jobs["stats"], {
-            "total": 5, "active": 4,
+            "total": 5, "active": 4, "history": 1,
             "by_kind": {"企业研发": 1, "AI4S": 1, "教职": 1, "博后": 1},
         })
         self.set_jobs([dict(base, id="jm-bad", title="x", org="y", kind="实习", deadline=None)])

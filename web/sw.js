@@ -1,4 +1,4 @@
-const CACHE_NAME = "leegoal-shell-v12";
+const CACHE_NAME = "leegoal-shell-v13";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
