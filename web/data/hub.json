@@ -5,8 +5,8 @@
     "latest_date": "2026-12-22",
     "stats": {
       "total": 60,
-      "active": 55,
-      "archived": 5,
+      "active": 49,
+      "archived": 11,
       "by_category": {
         "AI与前沿科技": 19,
         "赚钱与就业": 24,
@@ -983,7 +983,7 @@
           "Agent",
           "昇腾"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1002,7 +1002,7 @@
           "工业",
           "就业"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1021,7 +1021,7 @@
           "买车",
           "珠宝"
         ],
-        "archived": false,
+        "archived": true,
         "topics": [
           "国家政策"
         ]
@@ -1042,7 +1042,7 @@
           "薪酬",
           "招聘"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1061,7 +1061,7 @@
           "生成式AI",
           "论文"
         ],
-        "archived": false,
+        "archived": true,
         "topics": [
           "国家政策"
         ]
@@ -1082,7 +1082,7 @@
           "数据造假",
           "Nature"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1190,34 +1190,12 @@
     "updated_at": "2026-12-22 07:15",
     "stats": {
       "total": 105,
-      "expiring": 2,
+      "expiring": 1,
       "available": 80,
       "unverified": 9,
-      "expired": 14
+      "expired": 15
     },
     "items": [
-      {
-        "id": "perchai-deepseek-flash-1214-promo",
-        "name": "Perch AI · DeepSeek V4.1 Flash 1214 全档不限量",
-        "category": "其他",
-        "link": "https://www.perchai.app/announcements",
-        "threshold": "Perch AI 账号（Starter 免费档即可），网页/桌面/CLI 选 Promo 模型",
-        "amount": "DeepSeek V4.1 Flash 1214 不限量、不扣套餐额度，1M 上下文",
-        "deadline": "2026-12-22",
-        "difficulty": 2,
-        "priority": [
-          "big",
-          "easy",
-          "limited"
-        ],
-        "note": "官方公告 12/19：至美东 12/21 23:59（北京 12/22 12:59）全档免费不限量；12/22 07:00 复核公告页仍在架，网页/桌面选『DeepSeek V4.1 Flash 1214 (Promo)』，CLI 跑 /model promo-model；繁忙时重度自动化会排队。",
-        "source_layer": "官方确认",
-        "first_seen": "2026-12-21",
-        "last_seen": "2026-12-22",
-        "status": "即将过期",
-        "urgent": true,
-        "days_left": 0
-      },
       {
         "id": "tencent-openclaw-free",
         "name": "腾讯云 · OpenClaw 云服务器免费 1 个月",
@@ -1236,8 +1214,8 @@
         "first_seen": "2026-12-14",
         "last_seen": "2026-12-22",
         "status": "即将过期",
-        "urgent": false,
-        "days_left": 2
+        "urgent": true,
+        "days_left": 1
       },
       {
         "id": "madao-daily",
@@ -1257,7 +1235,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "scaledown-free-december",
@@ -1279,7 +1257,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "scnet-newuser",
@@ -1300,7 +1278,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "tencent-tokenhub-newuser",
@@ -1321,7 +1299,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "workbuddy-deepseek-v41",
@@ -1343,7 +1321,7 @@
         "last_seen": "2026-12-21",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "cloudbase-ai-inspire-plan",
@@ -1364,7 +1342,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "mobileclaw-daily",
@@ -1384,7 +1362,7 @@
         "last_seen": "2026-12-13",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "qiniu-conatus",
@@ -1405,7 +1383,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "siliconflow-newuser",
@@ -1425,7 +1403,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "anthropic-holiday-2x",
@@ -1445,7 +1423,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 12
+        "days_left": 11
       },
       {
         "id": "sakana-code-credits",
@@ -1465,7 +1443,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 40
+        "days_left": 39
       },
       {
         "id": "openference-deepseek",
@@ -1485,7 +1463,7 @@
         "last_seen": "2026-12-21",
         "status": "可领",
         "urgent": false,
-        "days_left": 40
+        "days_left": 39
       },
       {
         "id": "aliyun-bailian-student",
@@ -1505,7 +1483,7 @@
         "last_seen": "2026-12-22",
         "status": "可领",
         "urgent": false,
-        "days_left": 99
+        "days_left": 98
       },
       {
         "id": "ace-music",
@@ -2913,7 +2891,7 @@
         "last_seen": "2026-12-15",
         "status": "待验证",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "miaowu-daily",
@@ -3105,7 +3083,7 @@
         "last_seen": "2026-12-13",
         "status": "已结束",
         "urgent": false,
-        "days_left": -76
+        "days_left": -77
       },
       {
         "id": "kouzi-daily-120",
@@ -3126,7 +3104,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "teleai-10b-token",
@@ -3147,7 +3125,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "infron-kimi-glm-free",
@@ -3167,7 +3145,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "opper-bienenelfe",
@@ -3187,7 +3165,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "packet-token-factory",
@@ -3210,7 +3188,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -6
+        "days_left": -7
       },
       {
         "id": "pirouter-free-gpt",
@@ -3232,7 +3210,7 @@
         "last_seen": "2026-12-16",
         "status": "已结束",
         "urgent": false,
-        "days_left": -6
+        "days_left": -7
       },
       {
         "id": "trae-kuka-t",
@@ -3253,7 +3231,7 @@
         "last_seen": "2026-12-17",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "vercel-quiverai-arrow-25",
@@ -3274,7 +3252,7 @@
         "last_seen": "2026-12-18",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "iflytek-spark-x26",
@@ -3295,7 +3273,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "qoder-research-program",
@@ -3317,7 +3295,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "arena-gpt63-astra-direct",
@@ -3339,7 +3317,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -1
+        "days_left": -2
       },
       {
         "id": "zcode-weekend-100m",
@@ -3361,7 +3339,7 @@
         "last_seen": "2026-12-21",
         "status": "已结束",
         "urgent": false,
-        "days_left": -1
+        "days_left": -2
       },
       {
         "id": "zrouter-subq-savant-free",
@@ -3379,6 +3357,28 @@
           "limited"
         ],
         "note": "官方活动页 12/21 10:30 直读 Ends in 05:02:43（北京 15:30 收口）或 15B 池耗尽即止；已于 12/21 15:30 收口，交 render 自动归档。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-22",
+        "status": "已结束",
+        "urgent": false,
+        "days_left": -2
+      },
+      {
+        "id": "perchai-deepseek-flash-1214-promo",
+        "name": "Perch AI · DeepSeek V4.1 Flash 1214 全档不限量",
+        "category": "其他",
+        "link": "https://www.perchai.app/announcements",
+        "threshold": "Perch AI 账号（Starter 免费档即可），网页/桌面/CLI 选 Promo 模型",
+        "amount": "DeepSeek V4.1 Flash 1214 不限量、不扣套餐额度，1M 上下文",
+        "deadline": "2026-12-22",
+        "difficulty": 2,
+        "priority": [
+          "big",
+          "easy",
+          "limited"
+        ],
+        "note": "官方公告 12/19：至美东 12/21 23:59（北京 12/22 12:59）全档免费不限量；12/22 07:00 复核公告页仍在架，网页/桌面选『DeepSeek V4.1 Flash 1214 (Promo)』，CLI 跑 /model promo-model；繁忙时重度自动化会排队。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-21",
         "last_seen": "2026-12-22",
@@ -3408,10 +3408,10 @@
         "created_at": "2026-12-15T20:31:31+08:00",
         "done_at": null,
         "status": "upcoming",
-        "days_left": 7,
+        "days_left": 6,
         "remind_today": false
       }
     ]
   },
-  "generated_at": "2026-12-22T01:25:15+00:00"
+  "generated_at": "2026-12-23T02:00:40+00:00"
 }
