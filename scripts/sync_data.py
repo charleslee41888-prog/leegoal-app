@@ -254,7 +254,7 @@ def load_todos(path, today):
         raise ValueError(f"{path}: {exc}") from exc
 
 
-JOB_KINDS = ("企业研发", "AI4S", "教职", "博后")
+JOB_KINDS = ("企业研发", "AI4S", "国央企", "体制内", "教职", "博后")
 JOB_KIND_ORDER = {kind: index for index, kind in enumerate(JOB_KINDS)}
 JOB_HISTORY_DAYS = 180  # 过期岗位保留半年做行情分析，更早的丢弃
 

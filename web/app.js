@@ -1,6 +1,6 @@
 (function () {
   const APP_VERSION = "1.1.0";
-  const UI_VERSION = "1.2.1";
+  const UI_VERSION = "1.2.2";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -131,7 +131,7 @@
       const jobStats = hubData?.jobs?.stats || {};
       const byKind = jobStats.by_kind || {};
       headerTitle.textContent = "Leegoal · 就业市场";
-      headerSub.textContent = `在招 ${jobStats.active || 0} 条 · 企业研发 ${byKind["企业研发"] || 0} · AI4S ${byKind["AI4S"] || 0} · 教职 ${byKind["教职"] || 0} · 往期 ${jobStats.history || 0}`;
+      headerSub.textContent = `在招 ${jobStats.active || 0} 条 · 企业 ${byKind["企业研发"] || 0} · 国央企 ${byKind["国央企"] || 0} · 体制内 ${byKind["体制内"] || 0} · AI4S ${byKind["AI4S"] || 0} · 往期 ${jobStats.history || 0}`;
     } else if (activeTab === "saved") {
       headerTitle.textContent = "Leegoal · 收藏";
       headerSub.textContent = `已收藏 ${savedSet.size} 条内容`;
@@ -192,6 +192,8 @@
       const chips = [
         { id: "ALL", label: "全部" },
         { id: "企业研发", label: "企业研发" },
+        { id: "国央企", label: "国央企" },
+        { id: "体制内", label: "体制内" },
         { id: "AI4S", label: "AI4S" },
         { id: "教职", label: "教职" },
         { id: "博后", label: "博后" },
@@ -375,7 +377,7 @@
   }
 
   function jobKindBadge(kind) {
-    const map = { "企业研发": "badge-fin", "AI4S": "badge-ai", "教职": "badge-head", "博后": "badge-muted" };
+    const map = { "企业研发": "badge-fin", "AI4S": "badge-ai", "国央企": "badge-ok", "体制内": "badge-bj", "教职": "badge-head", "博后": "badge-muted" };
     return map[kind] || "badge-muted";
   }
 
