@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-23T17:08:51.893842+08:00",
-    "latest_date": "2026-12-23",
+    "updated_at": "2026-12-24T07:30:46.190887+08:00",
+    "latest_date": "2026-12-24",
     "stats": {
-      "total": 68,
-      "active": 57,
-      "archived": 11,
+      "total": 76,
+      "active": 58,
+      "archived": 18,
       "by_category": {
-        "AI与前沿科技": 20,
-        "赚钱与就业": 27,
-        "科研与毕业": 21
+        "AI与前沿科技": 22,
+        "赚钱与就业": 29,
+        "科研与毕业": 25
       },
       "by_topic": {
         "国家政策": 9
       }
     },
     "dates": [
+      "2026-12-24",
       "2026-12-23",
       "2026-12-22",
       "2026-12-21",
@@ -29,6 +30,158 @@
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261224-9129f080db4a",
+        "date": "2026-12-24",
+        "category": "科研与毕业",
+        "title": "法国CNRS南特所招全固态电池材料博后",
+        "summary": "法国CNRS南特材料研究所招博后，方向为全固态电池材料的合成与表征，截至2027-01-12，税前月薪3,071.50–4,258.87欧元。",
+        "laoma_take": "电化学固体力学背景对口，适合做固态电池界面与计算建模的博士。",
+        "tags": [
+          "博后",
+          "固态电池",
+          "电化学"
+        ],
+        "topics": [],
+        "priority": "headline",
+        "source_url": "https://emploi.cnrs.fr/Offres/CDD/UMR6502-THIBRO-014/Default.aspx",
+        "source_name": "PhDRadar·博后",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-ac61ac2f2684",
+        "date": "2026-12-24",
+        "category": "AI与前沿科技",
+        "title": "智谱开源GLM-5.4大模型，总参数754B",
+        "summary": "智谱在Hugging Face、ModelScope开放GLM-5.4权重，总参数754B，采用Loop Transformer架构，原生多模态，主打泛Coding场景。",
+        "laoma_take": "开源可用但自建推理成本高，做科研工具更宜用API或小规模微调。",
+        "tags": [
+          "大模型",
+          "开源",
+          "智谱"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/046/592.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-ccb8cb4b9f11",
+        "date": "2026-12-24",
+        "category": "AI与前沿科技",
+        "title": "奥尔特曼称AI某些方面已超人，提议联邦监管",
+        "summary": "奥尔特曼在X发文，称AI模型在某些重要方面已比人聪明，提议美国设联邦机构为最先进AI系统设通用能力上限。",
+        "laoma_take": "这是公司高管的政策表态与倡议，非已落地规则，需辨别其商业意图。",
+        "tags": [
+          "AI监管",
+          "OpenAI",
+          "政策倡议"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/046/614.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-03809c0c20ba",
+        "date": "2026-12-24",
+        "category": "赚钱与就业",
+        "title": "OpenAI明年算力账单至少900亿美元或加快IPO",
+        "summary": "The Information称OpenAI预计2027年算力费用至少900亿美元，2028年增至1200–1600亿美元，营收增速放缓或被迫加快上市。",
+        "laoma_take": "算力资本开支仍是AI行业主线，警惕高投入下的现金流与估值风险。",
+        "tags": [
+          "算力",
+          "OpenAI",
+          "资本开支"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/046/613.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-df7cb55065a5",
+        "date": "2026-12-24",
+        "category": "赚钱与就业",
+        "title": "腾讯混元否认裁员40%，多模态岗仍在招",
+        "summary": "脉脉传腾讯混元裁员40%，知情人士否认，称为7月架构合并后的局部调整，12月11日、15日仍更新多模态算法研究员等招聘。",
+        "laoma_take": "大厂AI岗持续招人但结构调整频繁，投递要看团队与方向匹配。",
+        "tags": [
+          "AI岗位",
+          "腾讯",
+          "招聘"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/046/578.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-6d2d0415a218",
+        "date": "2026-12-24",
+        "category": "科研与毕业",
+        "title": "CSIRO墨尔本招陶瓷电化学技术博后",
+        "summary": "澳大利亚CSIRO墨尔本招博后，方向为陶瓷电化学技术，截至2027-01-24，年薪AU$106K–116K。",
+        "laoma_take": "陶瓷电解质与电池界面研究直接相关，需有实验或计算电化学背景。",
+        "tags": [
+          "博后",
+          "固态电池",
+          "电化学"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://jobs.csiro.au/job/Melbourne%2C-VIC-CSIRO-Postdoctoral-Fellowship-in-Ceramic-Electrochemical-Technologies/1372006566/",
+        "source_name": "PhDRadar·博后",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261224-ac40cb487dcb",
+        "date": "2026-12-24",
+        "category": "科研与毕业",
+        "title": "机器学习势模拟稀土高熵氧化物离子扩散",
+        "summary": "法国CNRS等团队用CHGNet机器学习势结合分子动力学，研究Ce基稀土高熵氧化物的氧离子扩散与电导机制。",
+        "laoma_take": "MLIP+离子输运正对口，可借鉴其势函数微调与缺陷建模方法。",
+        "tags": [
+          "机器学习势",
+          "分子动力学",
+          "离子导体"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2607.21726",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
+      {
+        "id": "20261224-af5471020367",
+        "date": "2026-12-24",
+        "category": "科研与毕业",
+        "title": "铜-石墨烯界面热输运NEMD晶格初始化效应",
+        "summary": "研究用非平衡分子动力学模拟铜-石墨烯-铜界面热输运，发现晶格初始化方式可致Kapitza阻力差约一倍。",
+        "laoma_take": "AIMD/NEMD算力与数据构建细节敏感，做计算材料需重视初始化与收敛。",
+        "tags": [
+          "分子动力学",
+          "热输运",
+          "界面"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2607.16783",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
       {
         "id": "20261223-efdd9a1bceae",
         "date": "2026-12-23",
@@ -1003,7 +1156,7 @@
           "AI替代",
           "招聘"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1022,7 +1175,7 @@
           "裁员",
           "就业"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1041,7 +1194,7 @@
           "Computer Use",
           "ChatGPT"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1060,7 +1213,7 @@
           "SenseNova",
           "多模态"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1079,7 +1232,7 @@
           "组织形态",
           "就业"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1098,7 +1251,7 @@
           "Gemini 4",
           "科研生产力"
         ],
-        "archived": false,
+        "archived": true,
         "topics": []
       },
       {
@@ -1117,7 +1270,7 @@
           "国际合作",
           "项目申报"
         ],
-        "archived": false,
+        "archived": true,
         "topics": [
           "国家政策"
         ]
@@ -1342,12 +1495,12 @@
     ]
   },
   "promos": {
-    "updated_at": "2026-12-23 10:00",
+    "updated_at": "2026-12-24 07:00",
     "stats": {
-      "total": 120,
-      "expiring": 1,
-      "available": 92,
-      "unverified": 12,
+      "total": 139,
+      "expiring": 2,
+      "available": 109,
+      "unverified": 13,
       "expired": 15
     },
     "items": [
@@ -1367,10 +1520,32 @@
         "note": "12/22 07:00 复看活动页仍在线；2核4G3M/每日 100 台/12-24 截止来自官方规则页转述，领前看一眼规则；只给 1 个普通公网 IP，到期按官网价续费。；12/23 aihr 实测活动页 200，每日限量 100 个，12/24 收口",
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "即将过期",
         "urgent": true,
-        "days_left": 1
+        "days_left": 0
+      },
+      {
+        "id": "workbuddy-kimi-k32-flash-free",
+        "name": "WorkBuddy 国际版 · Kimi-K3.2-Flash 限免三天",
+        "category": "Token",
+        "link": "https://www.workbuddy.ai/",
+        "threshold": "WorkBuddy 国际版（workbuddy.ai）登录，免绑卡",
+        "amount": "12/23–12/26 调用 Kimi-K3.2-Flash 不扣积分",
+        "deadline": "2026-12-26",
+        "difficulty": 2,
+        "priority": [
+          "easy",
+          "noc",
+          "limited"
+        ],
+        "note": "赛博鸡蛋 12/23 引 WorkBuddy 官方 X 公告；新建任务在模型选择器选 Kimi-K3.2-Flash，过期恢复积分计费；仅国际版，国内版规则另算。",
+        "source_layer": "聚合站收录",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "即将过期",
+        "urgent": false,
+        "days_left": 2
       },
       {
         "id": "madao-daily",
@@ -1387,10 +1562,10 @@
         "note": "「活动福利」→ 每日领取；积分只用于码道内置模型；当日有效；AIHOT 12/22 核实 50 积分/天、至 12/31，新用户另送 300 积分（至 12/30）；以客户端实际显示为准。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "scaledown-free-december",
@@ -1409,10 +1584,10 @@
         "note": "12/22 AIHOT 复核官方文档：12 月五款专用模型 Classify/Extract/Toolcall/Summarize/Compress 无限免费、免绑卡、至 12/31。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-15",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "scnet-newuser",
@@ -1430,10 +1605,10 @@
         "note": "12/22 AIHOT 核实：新用户每日限量免费领 1 亿 GLM-5.3-Flash，至 12/31；官方活动页 https://www.scnet.cn/home/subject/double11/index.html；另有首单 0.1 元可选 DeepSeek V4.1 Flash 1 亿 Token 量包（30 天有效）。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "tencent-tokenhub-newuser",
@@ -1451,10 +1626,10 @@
         "note": "12/22 AIHOT 复核官方文档：语言与多模态模型各 100 万 Token、至 12/31，未开后付费则自动停；官方建议只勾近期真要用的模型，别一次领满。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-18",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "workbuddy-deepseek-v41",
@@ -1473,10 +1648,10 @@
         "note": "官方 X @WorkBuddy_AI 12/14 帖『FREE through the end of December』，多源一致：原 12/1–12/14 窗口续到 12/31；仅 WorkBuddy 国际版（workbuddy.ai），国内版规则另算；客户端可能仍显示 1017 旧号，按模型名选；联网搜索/网页抓取/云沙箱等附加能力照扣积分；官方未写时区，别拖到月底最后一天。本轮 12/16 聚合站回源，未直连 X",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "cloudbase-ai-inspire-plan",
@@ -1494,10 +1669,31 @@
         "note": "官方文档 12/22 直读：两档分别含 1 亿/10 亿 Token 与 1 万/10 万张图，hunyuan-2.0、DeepSeek V4.1 Flash 1017 等；额度仅限微信云开发内使用，不能当通用 API。；12/23 补：linux.do 引腾讯云官方文档，12/24 起治理调用来源，仅小程序基础库/云函数/云托管/CloudBase 控制台可扣免费额度，反代外调将扣套餐额度",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
+      },
+      {
+        "id": "kiro-holiday-10000-credits",
+        "name": "Kiro · 圣诞订阅送 10000 积分（≈$400）",
+        "category": "Token",
+        "link": "https://kiro.dev/2026/holiday-terms/",
+        "threshold": "12/31 UTC 前订阅任意 Kiro 个人付费套餐（$20/月起，需绑卡）；限个人非企业账号",
+        "amount": "10,000 赠送积分（按加购价 $0.04/积分≈$400），2027-01-31 过期",
+        "deadline": "2026-12-31",
+        "difficulty": 3,
+        "priority": [
+          "big",
+          "limited"
+        ],
+        "note": "官方条款 12/24 直读；明确排除中国大陆、香港、新加坡等地区居民，李哥在国内不符资格，别白折腾；需付费订阅非纯免费。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": 7
       },
       {
         "id": "mobileclaw-daily",
@@ -1517,7 +1713,7 @@
         "last_seen": "2026-12-13",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "mobilecloud-moma-25m",
@@ -1535,10 +1731,31 @@
         "note": "CNESA 12/22 引官方帮助文档：活动期 2026-02-15 至 12-31，确认领取即开始 30 天倒计时，限流 3000 tokens/min，仅覆盖部分自营模型。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
+      },
+      {
+        "id": "openrouter-inworld-realtime-free",
+        "name": "OpenRouter · Inworld 实时语音 TTS-2 / STT-1.5 限免",
+        "category": "Token",
+        "link": "https://openrouter.ai/inworld/inworld-stt-1.5-realtime:free",
+        "threshold": "注册 OpenRouter + 创建带 Realtime 权限的 Key（每会话预留 $0.50 余额，不实际扣费）",
+        "amount": "TTS-2 / TTS-2 Flash / STT-1.5 三个 :free 模型 $0 调用（省 $20/百万字符 TTS、$0.10/小时 STT）",
+        "deadline": "2026-12-31",
+        "difficulty": 3,
+        "priority": [
+          "noc",
+          "limited"
+        ],
+        "note": "官方模型页 12/24 直读『Free through December 31, 2026』；走 Realtime WebSocket wss://openrouter.ai/api/alpha/realtime，HTTP SDK 调不通；EU 区域内路由暂不支持。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": 7
       },
       {
         "id": "qiniu-conatus",
@@ -1556,10 +1773,10 @@
         "note": "12/22 AIHOT 核实：官方活动页仍写至 12/31 23:59、实名认证 1 亿/日、无需充值、每日零点重置用尽停用；充值 >¥100 可升 10 亿/日。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "siliconflow-newuser",
@@ -1576,10 +1793,10 @@
         "note": "12/22 AIHOT 复核：16 元实名代金券至 12/31（https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp）；OCR/语音/向量/生图 0 元模型仍在，0 元对话大模型无。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "chatgpt-skydive-plus-1h",
@@ -1599,7 +1816,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 10
+        "days_left": 9
       },
       {
         "id": "anthropic-holiday-2x",
@@ -1616,10 +1833,31 @@
         "note": "官方公告 12/21 直读翻倍条款；12/24 免费重置来自 jidan.si 引官方帮助中心，与 1/3 翻倍期独立；翻倍仅付费用户，免费版只是默认模型换成 Sonnet 5.6。；12/23 复核：support.claude.com 官方帮助中心确认 12/21 11:00 PT–1/3 16:00 PT，免费重置须 12/24 PT 前用掉（aihr 实测 claude.ai 403）",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
+      },
+      {
+        "id": "devin-chatgpt-200-cloud",
+        "name": "Devin · 连接 ChatGPT 免费领 $200 Cloud 额度",
+        "category": "其他",
+        "link": "https://app.devin.ai/chatgpt",
+        "threshold": "已有 ChatGPT Go/Plus/Pro 或个人 Business（需管理员开共享）+ 连接 GitHub，免绑 Devin 卡",
+        "amount": "$200 Devin Cloud 额度，自兑换起 30 天（约等于 Max 套餐 1 个月）",
+        "deadline": "2027-01-03",
+        "difficulty": 3,
+        "priority": [
+          "big",
+          "limited"
+        ],
+        "note": "赛博鸡蛋 12/23 + linux.do 实测；官方文档确认 GPT 模型用量走 ChatGPT 套餐，但机器时间与 Claude 等非 GPT 模型仍扣 Devin 额度；ChatGPT Free/Enterprise 不支持。",
+        "source_layer": "聚合站收录",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": 10
       },
       {
         "id": "zapier-mcp-free-tasks",
@@ -1639,7 +1877,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 13
+        "days_left": 12
       },
       {
         "id": "sakana-code-credits",
@@ -1659,7 +1897,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 39
+        "days_left": 38
       },
       {
         "id": "openference-deepseek",
@@ -1679,7 +1917,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 39
+        "days_left": 38
       },
       {
         "id": "aliyun-bailian-student",
@@ -1696,10 +1934,10 @@
         "note": "12/22 AIHOT 核实官方文档：在读学生实名领 ¥300 模型抵扣金，延至 2027-03-31，每日限量；可抵百炼后付费推理/训练/部署，不抵优惠账单与部分三方直供模型，超额按量收费。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
-        "days_left": 98
+        "days_left": 97
       },
       {
         "id": "ace-music",
@@ -1717,6 +1955,27 @@
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
         "last_seen": "2026-12-13",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "bilibili-index-translate-free",
+        "name": "哔哩哔哩 · Index-Translate 免费翻译 API",
+        "category": "Token",
+        "link": "https://index-translate.bilibili.com/site/home.html",
+        "threshold": "无需注册，OpenAI 兼容接口直调",
+        "amount": "Index-Translate-35B-A3B 文字/图片翻译免费公网推理，次数以官方为准",
+        "deadline": null,
+        "difficulty": 1,
+        "priority": [
+          "easy",
+          "noc"
+        ],
+        "note": "官方站 12/24 直读『免费公网 API 正式开放』，地址 https://index-translate.bilibili.com/v1；纯翻译用途，别当通用对话模型。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -1860,10 +2119,10 @@
           "big",
           "easy"
         ],
-        "note": "Perq 12/16 核验『10M free tokens with every new API key』；官网 12/17 可直开，r.jina.ai 读网页 / s.jina.ai 搜索免 Key 也有低限额；偏抓取与 embedding，非通用对话；本轮未核实（12/23 aihr 报官方站 502）",
+        "note": "Perq 12/16 核验『10M free tokens with every new API key』；官网 12/17 可直开，r.jina.ai 读网页 / s.jina.ai 搜索免 Key 也有低限额；偏抓取与 embedding，非通用对话；12/24 赛博鸡蛋 12/22 核验条目仍收录，官方站本轮未复测",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-17",
-        "last_seen": "2026-12-17",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -1923,7 +2182,7 @@
         "note": "头像 → 签到；AIHOT 12/21–22 核实免费账号 50 积分/天（旧记录 100），新用户注册送 1000、国内版每月 500；领取后 31 天有效；Seed-Evolving 只给会员。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -1985,7 +2244,7 @@
         "note": "12/18 token-fbi 复看：Hy4 flash 限免延至 12/31（每日分配免费额度、用尽转积分），免费档每月 500 积分 + 签到每日 100",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2011,6 +2270,27 @@
         "days_left": null
       },
       {
+        "id": "agenta-hobby-500-credits",
+        "name": "Agenta · 免费版送 500 积分 + 每日 75",
+        "category": "Token",
+        "link": "https://www.agenta.ai/pricing",
+        "threshold": "注册 Agenta Cloud 免费版，免绑卡",
+        "amount": "注册送 500 积分（12 个月有效）+ 每月最多 10 天每天 75 积分",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc",
+          "easy"
+        ],
+        "note": "官方定价页 12/24 直读；积分用于内置 Gemini 系列模型与 Agent 运行时间（50 积分/小时），2 个并发任务，用完即停。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
         "id": "agentastic-particle-1-free",
         "name": "Agentastic · 免费 Mac IDE + Particle-1 无限编码",
         "category": "其他",
@@ -2026,7 +2306,7 @@
         "note": "12/23 官网直读「Free unlimited coding agent for everyone: Particle-1」；可带自己的 Claude/Codex/Gemini 订阅，云端常驻 Agent 需付费档。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2068,7 +2348,28 @@
         "note": "官方定价文档 12/22 直读：『仅标注为 0 的计费项免费』，限时免费只对默认用户，结束时间以平台公告为准；Video 2.5 非 Flash 档 1080P ¥0.50/秒要收费。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "antigravity-remote-agents-free",
+        "name": "Google Antigravity · Remote Agents 免费用户开放",
+        "category": "云服务器",
+        "link": "https://antigravity.google/docs/remote-agents/",
+        "threshold": "个人 Google 账号（Free / AI Plus / Pro / Ultra 均可），免绑卡",
+        "amount": "云端沙箱跑 Agent，支持挂 GitHub / Drive、/swarm 并行，Web / App / CLI / 移动端入口",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc",
+          "easy"
+        ],
+        "note": "官方文档 12/24 直读确认 Free 账号支持；定时自动任务 Automations 仍需 Pro/Ultra，工作账号需管理员开启；非通用 VM。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2109,7 +2410,7 @@
         "note": "12/18 klymentiev 夜测：Workers AI 免费档仍在",
         "source_layer": "官方确认",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-18",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2136,6 +2437,27 @@
         "days_left": null
       },
       {
+        "id": "elevenlabs-free-10k-credits",
+        "name": "ElevenLabs · 免费档每月 1 万 Credits",
+        "category": "其他",
+        "link": "https://elevenlabs.io/pricing",
+        "threshold": "注册免费账号，免绑卡",
+        "amount": "每订阅周期 10,000 Credits，可用于 TTS/STT/音效/音乐与图片（图片每天最多 3 张）",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "easy",
+          "noc"
+        ],
+        "note": "官方定价页 12/24 直读 Free $0 / 10k credits；免费生成内容限非商用、公开发布须署名，不含视频生成与声音库声音。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
         "id": "fortytwo-free-models",
         "name": "Fortytwo · 免费调用 DeepSeek V4.1 Flash 1017",
         "category": "Token",
@@ -2151,7 +2473,7 @@
         "note": "官方文档 12/22 直读：:free 模型与付费档分离，升级付费套餐不影响 Free 档；部分账号另有 Free Community 独立限额。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2174,7 +2496,7 @@
         "note": "官方定价页 12/21 直读：Free $0、无卡、Windows CLI 可用（Node.js 22.15+），/usage 查当日额度；坑：免费档有终端广告，会话 trace 会被存储/训练/转售，敏感科研代码别喂；不限量只覆盖 CLI/桌面，不含 Bots 与 Inference API。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-21",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2194,7 +2516,27 @@
         "note": "12/18 klymentiev 夜测：Gemini API 免费层仍在（Flash/Flash-Lite），前沿模型不含",
         "source_layer": "官方确认",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "gemini-live-1-duplex-free",
+        "name": "Google · Gemini Live 1 / Duplex 1 免费层开放",
+        "category": "Token",
+        "link": "https://ai.google.dev/gemini-api/docs/pricing",
+        "threshold": "Google AI Studio 免费层 API Key",
+        "amount": "gemini-live-1 与 gemini-live-duplex-1 免费层输入输出 $0，70+ 语言全双工实时音视频",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc"
+        ],
+        "note": "官方定价页 12/24 直读两款模型已列免费层；v1beta Live Interactions API，免费层内容会被用于改进产品，别传敏感数据。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2361,7 +2703,7 @@
         "note": "赛博鸡蛋 12/21 引官方计费说明核验；数据分析/出图/报告，支持 Claude/GPT 等模型；开通付费套餐后剩余欢迎额度失效。官网 12/23 触发 Cloudflare 验证未直读，按聚合站收录。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2383,7 +2725,7 @@
         "note": "12/23 官方定价页直读：搜索+页面抓取转 Markdown，MCP 地址 https://api.keenable.ai/mcp；学术项目另可申每月 10 万 credits、初创 $5000 credits；超量 $4/千次，用完返 402 不自动扣费。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2403,7 +2745,7 @@
         "note": "官方定价页 12/22 直读『Start with 1000 free credits』；适合论文、扫描件与表格抽取，非通用对话。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2424,7 +2766,7 @@
         "note": "官方定价页 12/22 直读『Run 1 Studio free 24/7*. No credit card. No commitments』；免费档只有 CPU，GPU 要绑卡。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2473,6 +2815,27 @@
         "days_left": null
       },
       {
+        "id": "mimo-v25-tts-free",
+        "name": "小米 MiMo · 三款 V2.5 TTS 限时免费",
+        "category": "其他",
+        "link": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+        "threshold": "小米 MiMo 开放平台普通 API Key",
+        "amount": "mimo-v2.5-tts / -voiceclone / -voicedesign 限时免费，每款每分钟 100 次、1000 万 Token 限流",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc",
+          "limited"
+        ],
+        "note": "官方定价页 12/24 直读『TTS 系列 限时免费』；仅三款 V2.5 TTS，其他模型与联网搜索照常计费。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
         "id": "minimax-code",
         "name": "MiniMax Code · 每日签到",
         "category": "其他",
@@ -2488,6 +2851,27 @@
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
         "last_seen": "2026-12-13",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "moss-mova-11-free",
+        "name": "MOSS API · MOSS-MOVA-1.1 音视频生成限免",
+        "category": "其他",
+        "link": "https://platform.moss.cn/docs/models/moss-mova-1.1",
+        "threshold": "注册 MOSS API 控制台创建 Key，免绑卡",
+        "amount": "MOSS-MOVA-1.1 限时免费，不冻结不扣积分（0 积分），4–15 秒带对白音效 MP4",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc",
+          "limited"
+        ],
+        "note": "官方文档 12/24 直读：12/22 15:00 上线，收费安排另行公告；POST /v1/videos/generations 异步生成，每人同时 1 个任务、在途上限 3 个。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2576,6 +2960,26 @@
         "days_left": null
       },
       {
+        "id": "opencode-console-free-models",
+        "name": "OpenCode · Console 免费模型池（Hy4 flash / DeepSeek 1214 等）",
+        "category": "Token",
+        "link": "https://opencode.ai/docs/console/models/",
+        "threshold": "OpenCode Console 账号，选带 Free 标记的模型；免费档限 OpenCode 内使用",
+        "amount": "Hy4 flash、DeepSeek V4.1 Flash 1214 免费版、MiMo-V2.6-Flash、SubQ Savant 1.4 等限免",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc"
+        ],
+        "note": "官方文档 12/24 直读 Free-tier chat models；Hy4 flash 与 DeepSeek 免费版零留存不训练，Tidepool Alpha / Iceman / Big Pickle / Flint 1.1 会用数据改进模型，Nemotron 仅测试，别传机密。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
         "id": "openrouter-free",
         "name": "OpenRouter · 25+ 免费模型",
         "category": "Token",
@@ -2634,7 +3038,7 @@
         "note": "官方免费页 12/21 直读：$0/月、100h、空闲 15 分钟休眠（内存保留）、SSH/API/CLI/MCP，兼容 E2B/Daytona/Vercel Sandbox/Modal SDK；Token 只显示一次要存好；适合挂 Agent 和轻量沙盒。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-21",
-        "last_seen": "2026-12-21",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2655,7 +3059,7 @@
         "note": "官方 token-plan 页 12/22 直读『限时免费 免费套餐每月 3000 积分』；DeepSeek V4.1 Flash 1017/1214 仅 0.10x 积分倍率；签到在 code.phanthy.com/work/daily。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2675,7 +3079,29 @@
         "note": "qoder.com/pricing 12/14 复看，每日签到 Credits 仍在；另有 QBot 订阅用户 1000 Credits 活动至 12/17（需订阅，未单列）；本轮未核实；CNESA 12/22 提示 Qoder CN 新人福利礼品卡 12/25 23:59 兑换截止",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "qwenwork-desktop-activation",
+        "name": "千问办公 · 首次激活桌面端送 30 天基础版或 500 积分",
+        "category": "会员",
+        "link": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+        "threshold": "此前未在桌面端发起过任务、且当前无付费会员；下载桌面端完成新手任务",
+        "amount": "个人基础版会员 30 天（含 500 通用积分）；已是付费会员则改领 500 积分（30 天有效）",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "easy",
+          "noc",
+          "limited"
+        ],
+        "note": "官方文档 12/24 直读；仅限个人账号福利，活动为限时特惠未公布具体截止日；基础版标准模式纯文本任务不限量，图片音视频按积分扣。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2717,7 +3143,7 @@
         "note": "官方定价页 12/22 直读『$50 of usage every month, renews monthly』；语音垂类且不支持中文，别拿来做中文转写。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2843,7 +3269,7 @@
         "note": "官方定价页 12/22 直读『$10 free signup balance』；按更高吞吐升级付费。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2863,7 +3289,7 @@
         "note": "官方文档 12/22 直读『$10 free credit for new users upon signup』，余额不足即停。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2905,7 +3331,7 @@
         "note": "12/22 AIHOT 复核官方文档 dots.ai/platform/docs：dots3-note Preview 仍免费；280B MoE/16B 激活，文本+视觉+语音多模态；恢复收费时间未定。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-18",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2926,7 +3352,29 @@
         "note": "12/22 AIHOT 复核官方文档：新用户 5 天体验、GLM-5.4 300 万/天 + GLM-5.3-Flash 500 万/天，仅客户端内使用，起算以客户端为准。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-15",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "zed-pro-trial-5-usd",
+        "name": "Zed · Pro 14 天试用送 $5 GPT-6 Luna 额度",
+        "category": "会员",
+        "link": "https://zed.dev/docs/account/plans-and-pricing",
+        "threshold": "Zed 客户端开启 Pro 试用，免信用卡",
+        "amount": "14 天 $5 GPT-6 Luna 用量 + 无限 Edit Predictions（与 Delta 共用余额）",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc",
+          "easy",
+          "limited"
+        ],
+        "note": "官方文档 12/24 直读；试用期仅 GPT-6 Luna 一款托管模型可用，额度用完或到期自动转免费版，不扣费。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -2970,6 +3418,26 @@
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-20",
         "last_seen": "2026-12-23",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "antinuous-pro-1week-trial",
+        "name": "Antinuous · Pro 免费试用 1 周",
+        "category": "会员",
+        "link": "https://antinuous.com/pricing",
+        "threshold": "新账号 + 手机号验证 + 绑卡（不预充值）",
+        "amount": "Pro 免费 1 周（原价 $20/月），含全模型、沙盒与 CPU 任务，AI 用量按周释放",
+        "deadline": null,
+        "difficulty": 3,
+        "priority": [
+          "limited"
+        ],
+        "note": "官方定价页 12/24 直读；每账号每手机号仅一次，试用结束前一天发邮件，不取消自动按 $20/月扣费；不含 GPU。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -3127,7 +3595,48 @@
         "note": "日赠当日有效；可用于 API-Inference、图像/视频/音频生成与训练；AI Gazz 12/15 复看 200 魔粒/天 + 绑阿里云 50 仍在",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "sim-ai-pro-14day-trial",
+        "name": "sim.ai · Pro 14 天免费试用送 2000 Credits",
+        "category": "会员",
+        "link": "https://www.sim.ai/pricing",
+        "threshold": "新个人 Pro 订阅者 + 绑卡（不预充值）",
+        "amount": "14 天 Pro 试用 + 2,000 Credits（Pro 原 $25/月），含 Sim 托管模型与工具",
+        "deadline": null,
+        "difficulty": 3,
+        "priority": [
+          "limited"
+        ],
+        "note": "官方定价页 12/24 直读；每账号每卡仅一次，到期自动扣费需提前取消；社区实测其托管模型指纹匹配 Claude Opus 5.5。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "teleai-telechat3-438b-100m",
+        "name": "中国电信 · 星辰 TeleChat3-438B 免费 1 亿 Token",
+        "category": "Token",
+        "link": "https://www.teleai.com.cn/doc/Db1uOUi4PRXb2ZXtHaNv/cbJTcY905Q1b3lIA8FZV",
+        "threshold": "天翼 AI 开放平台实名认证，开通管理选 TeleChat3-438B-A24B 免费试用",
+        "amount": "1 亿 Token（按官方输入价折合约 ¥200），领取后 3 个月有效，限 1 次/秒",
+        "deadline": null,
+        "difficulty": 3,
+        "priority": [
+          "big",
+          "noc"
+        ],
+        "note": "官方能力介绍页 12/24 可达（200），但『1 亿免费』额度条款来自 AI Gazz 12/23 核实，官方正文 JS 渲染未直读到数字；另有按量后付费，领取时务必选免费试用。",
+        "source_layer": "聚合站收录",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -3168,7 +3677,7 @@
         "note": "官方活动页 12/22 直读；具体可抵扣型号以星力卡适用范围为准。",
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -3190,6 +3699,27 @@
         "source_layer": "官方确认",
         "first_seen": "2026-12-22",
         "last_seen": "2026-12-22",
+        "status": "可领",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "unisound-u2-decision-free",
+        "name": "云知声 · U2-Decision 决策模型限时免费",
+        "category": "Token",
+        "link": "https://maas.unisound.com/model-hub/u2-decision",
+        "threshold": "云知声 Token Hub 手机号登录 + 开发者实名 + 创建按量 Key",
+        "amount": "u2-decision 输入/缓存/输出全 ¥0/M tokens，RPM 100、128K 上下文",
+        "deadline": null,
+        "difficulty": 3,
+        "priority": [
+          "noc",
+          "limited"
+        ],
+        "note": "官方模型页 12/24 直读『限时免费』；SystemOne 接口 https://maas-api.unisound.com/v1/systemone，定位路由/评分/分类等结构化决策。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -3270,7 +3800,7 @@
         "note": "赛博鸡蛋 12/22 引官方活动页核验；免绑卡但审核时长与截止日均未公布；介意代码/对话被用于训练慎领。",
         "source_layer": "聚合站收录",
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "可领",
         "urgent": false,
         "days_left": null
@@ -3295,7 +3825,7 @@
         "last_seen": "2026-12-15",
         "status": "待验证",
         "urgent": false,
-        "days_left": 7
+        "days_left": 6
       },
       {
         "id": "devin-startups-holiday-bots",
@@ -3314,10 +3844,10 @@
         "source_layer": "聚合站收录",
         "unverified": true,
         "first_seen": "2026-12-23",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "miaowu-daily",
@@ -3335,7 +3865,7 @@
         "source_layer": "聚合站收录",
         "unverified": true,
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-22",
+        "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
         "days_left": null
@@ -3356,7 +3886,7 @@
         "source_layer": "聚合站收录",
         "unverified": true,
         "first_seen": "2026-12-13",
-        "last_seen": "2026-12-13",
+        "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
         "days_left": null
@@ -3420,7 +3950,7 @@
         "source_layer": "聚合站收录",
         "unverified": true,
         "first_seen": "2026-12-22",
-        "last_seen": "2026-12-23",
+        "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
         "days_left": null
@@ -3465,6 +3995,27 @@
         "unverified": true,
         "first_seen": "2026-12-18",
         "last_seen": "2026-12-18",
+        "status": "待验证",
+        "urgent": false,
+        "days_left": null
+      },
+      {
+        "id": "sambanova-free-tier",
+        "name": "SambaNova · 免费档每日 20 次 / 20 万 Token",
+        "category": "Token",
+        "link": "https://cloud.sambanova.ai/",
+        "threshold": "注册 SambaCloud，免绑卡（社区说法，待核实）",
+        "amount": "gpt-oss-120b / gemma-4 等，每天约 20 次调用、20 万 Token（待核实）",
+        "deadline": null,
+        "difficulty": 2,
+        "priority": [
+          "noc"
+        ],
+        "note": "NodeSeek 12/23 情报；官方 pricing 页为 JS 渲染，本轮未直读到免费档条款，先标待验证。",
+        "source_layer": "社区线索",
+        "unverified": true,
+        "first_seen": "2026-12-24",
+        "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
         "days_left": null
@@ -3551,7 +4102,7 @@
         "last_seen": "2026-12-13",
         "status": "已结束",
         "urgent": false,
-        "days_left": -77
+        "days_left": -78
       },
       {
         "id": "kouzi-daily-120",
@@ -3572,7 +4123,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -8
+        "days_left": -9
       },
       {
         "id": "teleai-10b-token",
@@ -3593,7 +4144,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -8
+        "days_left": -9
       },
       {
         "id": "infron-kimi-glm-free",
@@ -3613,7 +4164,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -8
+        "days_left": -9
       },
       {
         "id": "opper-bienenelfe",
@@ -3633,7 +4184,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -8
+        "days_left": -9
       },
       {
         "id": "packet-token-factory",
@@ -3656,7 +4207,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "pirouter-free-gpt",
@@ -3678,7 +4229,7 @@
         "last_seen": "2026-12-16",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "trae-kuka-t",
@@ -3699,7 +4250,7 @@
         "last_seen": "2026-12-17",
         "status": "已结束",
         "urgent": false,
-        "days_left": -6
+        "days_left": -7
       },
       {
         "id": "vercel-quiverai-arrow-25",
@@ -3720,7 +4271,7 @@
         "last_seen": "2026-12-18",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "iflytek-spark-x26",
@@ -3741,7 +4292,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "qoder-research-program",
@@ -3763,7 +4314,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "arena-gpt63-astra-direct",
@@ -3785,7 +4336,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "zcode-weekend-100m",
@@ -3807,7 +4358,7 @@
         "last_seen": "2026-12-21",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "zrouter-subq-savant-free",
@@ -3830,7 +4381,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -2
+        "days_left": -3
       },
       {
         "id": "perchai-deepseek-flash-1214-promo",
@@ -3852,7 +4403,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -1
+        "days_left": -2
       }
     ]
   },
@@ -3876,22 +4427,22 @@
         "created_at": "2026-12-15T20:31:31+08:00",
         "done_at": null,
         "status": "upcoming",
-        "days_left": 6,
+        "days_left": 5,
         "remind_today": false
       }
     ]
   },
   "jobs": {
-    "updated_at": "2026-12-23T22:10:00+08:00",
-    "market_note": "今天从猎聘抓 15 个关键词共 495 条、筛出 177 条相关岗（博士 101 条）。行情：实体研发主要在武汉/长沙/合肥/湖州，博士应届 20–35k·13–15 薪是主流；宁波/杭州的实验室（甬江、之江）给到 29–60k，AI4S 最溢价；国企/央企研究院（兵器集团、中煤科工、华润等）也在招博士，多为 20–35k·15–16 薪、常州/苏州/重庆等二线，性价比看落户与稳定性。公务员招博士以选调生、聘任制为主，公告集中在秋招季，暂无在招。",
+    "updated_at": "2026-12-24T08:00:00+08:00",
+    "market_note": "今天猎聘 17 个关键词抓通 11 个（后 6 个弹登录墙没采到），共 442 条、带博士标签 130 条、124 条是新面孔。博士岗薪资 30–35k 最密，30–60k 和 20–40k 也成团；城市仍是上海 24、北京 22、深圳 13、杭州 12 领跑，嘉兴/宁波/珠海各 5 条紧随。今天最成气候的是半导体装备的多物理场仿真（积元科技在嘉兴/武汉/合肥/上海/北京五地同招，30–35k）和电池厂的材料计算（国轩 30–50k·13薪、万向一二三 25–35k）；博后里出现“材料通用势函数模型”方向，和他做机器学习势的路子直接对上。国企研究院的博士价：江铜 25–30k 不限经验；公务员/选调本周无在招博士公告。",
     "stats": {
-      "total": 13,
-      "active": 13,
+      "total": 19,
+      "active": 19,
       "history": 0,
       "by_kind": {
-        "企业研发": 8,
-        "AI4S": 1,
-        "国央企": 3,
+        "企业研发": 12,
+        "AI4S": 2,
+        "国央企": 4,
         "体制内": 0,
         "教职": 0,
         "博后": 1
@@ -3908,7 +4459,7 @@
         "salary": "30-40k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/77770603.shtml",
+        "source_url": "https://www.liepin.com/job/1977770603.shtml",
         "note": "磷酸铁锂正极材料研究员，西安 30–40k；偏材料实验，可以看电池厂博士行情。",
         "added": "2026-12-23",
         "days_left": null,
@@ -3924,7 +4475,7 @@
         "salary": "20-35k·13薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/79131965.shtml",
+        "source_url": "https://www.liepin.com/job/1979131965.shtml",
         "note": "两轮车电池老大哥的材料研发岗，20–35k，挨着上海但不在北上广。",
         "added": "2026-12-23",
         "days_left": null,
@@ -3940,7 +4491,7 @@
         "salary": "30-35k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/80892053.shtml",
+        "source_url": "https://www.liepin.com/job/1980892053.shtml",
         "note": "半导体器件方向，30–35k 起步；跟你计算材料不太贴，但“博士管培”是厂子的标准招法。",
         "added": "2026-12-23",
         "days_left": null,
@@ -3956,7 +4507,7 @@
         "salary": "29-45k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/85342671.shtml",
+        "source_url": "https://www.liepin.com/job/1985342671.shtml",
         "note": "力学仿真直接对口，29–45k 是这批纯 CAE 里最高的；车企 CAE 可以当备选路线。",
         "added": "2026-12-23",
         "days_left": null,
@@ -3972,7 +4523,7 @@
         "salary": "20-30k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/86648143.shtml",
+        "source_url": "https://www.liepin.com/job/1986648143.shtml",
         "note": "湖南本地固态电解质岗，离你家近；偏实验合成，你这理论背景得补点实验经历才好下手。",
         "added": "2026-12-23",
         "days_left": null,
@@ -3988,7 +4539,7 @@
         "salary": "25-40k·14薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/86731051.shtml",
+        "source_url": "https://www.liepin.com/job/1986731051.shtml",
         "note": "力学本行，博士 25–40k·14 薪；具体做结构仿真还是别的，得点进去看 JD。",
         "added": "2026-12-23",
         "days_left": null,
@@ -4004,7 +4555,7 @@
         "salary": "25-35k·13薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/86838759.shtml",
+        "source_url": "https://www.liepin.com/job/1986838759.shtml",
         "note": "装备巨头做电芯，博士 25–35k 在长沙算高；工程味重，理论计算用得少。",
         "added": "2026-12-23",
         "days_left": null,
@@ -4020,9 +4571,73 @@
         "salary": "20-30k·15薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/87361377.shtml",
+        "source_url": "https://www.liepin.com/job/1987361377.shtml",
         "note": "武汉电池大厂的博士管培，先轮岗再定岗；把它当“博士进电池厂”的行情锚点。",
         "added": "2026-12-23",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-66062955",
+        "title": "材料计算专家(J11804)",
+        "org": "国轩高科",
+        "kind": "企业研发",
+        "direction": "电池/新能源",
+        "location": "合肥-包河区",
+        "salary": "30-50k·13薪",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1966062955.shtml",
+        "note": "电池大厂的第一性原理+MD专家岗，合肥 30–50k·13薪 是电池厂材料计算的天花板价；要 3 年以上计算经验，应届先当行情标杆看。",
+        "added": "2026-12-24",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-69643719",
+        "title": "模拟计算工程师（博士）(J10110)",
+        "org": "南京高光",
+        "kind": "企业研发",
+        "direction": "材料/化工",
+        "location": "南京-栖霞区",
+        "salary": "25-30k·13薪",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1969643719.shtml",
+        "note": "OLED 材料的模拟计算，算完要和实测值对照出报告；南京 25–30k·13薪、接受 1 年以下经验，博士刚毕业能投，偏计算服务而非发文章。",
+        "added": "2026-12-24",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-84476311",
+        "title": "电芯材料研发主管（材料仿真计算方向）",
+        "org": "万向一二三股份公司",
+        "kind": "企业研发",
+        "direction": "电池/新能源",
+        "location": "杭州-萧山区",
+        "salary": "25-35k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1984476311.shtml",
+        "note": "电芯厂里少见的“材料仿真计算”主管岗，正负极/电解液界面模拟正对你的老本行；杭州 25–35k，但要 3 年锂电经验加带团队。",
+        "added": "2026-12-24",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-85802407",
+        "title": "等离子体与半导体装备多物理场仿真研发工程师",
+        "org": "嘉兴积元科技有限公司",
+        "kind": "企业研发",
+        "direction": "CAE/力学仿真",
+        "location": "武汉-洪山区",
+        "salary": "30-35k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1985802407.shtml",
+        "note": "做半导体装备等离子体/多物理场仿真的国产 EDA 小公司（A 轮），武汉 30–35k、博士不限经验；嘉兴/合肥/上海也在招同岗，团队在扩。",
+        "added": "2026-12-24",
         "days_left": null,
         "expired": false
       },
@@ -4036,9 +4651,25 @@
         "salary": "30-60k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/86407525.shtml",
+        "source_url": "https://www.liepin.com/job/1986407525.shtml",
         "note": "AI for Science 国家队岗位，30–60k 是这批最高；博后性质，出站再跳企业或教职都行。",
         "added": "2026-12-23",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-72661589",
+        "title": "材料通用势函数模型算法开发研究（博士后）",
+        "org": "之江实验室",
+        "kind": "AI4S",
+        "direction": "AI for Science",
+        "location": "杭州",
+        "salary": "20-40k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1972661589.shtml",
+        "note": "之江新材料计算中心的势函数岗，跟你做机器学习势那套直接对上；杭州 20–40k，博后性质，明写了在站要发高水平论文。",
+        "added": "2026-12-24",
         "days_left": null,
         "expired": false
       },
@@ -4052,7 +4683,7 @@
         "salary": "20-25k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/71538437.shtml",
+        "source_url": "https://www.liepin.com/job/1971538437.shtml",
         "note": "央企研究院科研岗，重庆 20–25k；聚合物方向不对口，但“央企研究院招博士”是条可走的路。",
         "added": "2026-12-23",
         "days_left": null,
@@ -4068,7 +4699,7 @@
         "salary": "30-35k·16薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/74768919.shtml",
+        "source_url": "https://www.liepin.com/job/1974768919.shtml",
         "note": "兵器集团招海内外博士，苏州 30–35k·16 薪；专业口径宽，点进去看是哪个所、具体方向。",
         "added": "2026-12-23",
         "days_left": null,
@@ -4084,9 +4715,25 @@
         "salary": "13-25k·15薪",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/81170561.shtml",
+        "source_url": "https://www.liepin.com/job/1981170561.shtml",
         "note": "华润的央企博士后工作站，常州 13–25k·15 薪；钱不如企业研发，胜在央企背书+落户通道。",
         "added": "2026-12-23",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261224-liepin-62881171",
+        "title": "研发人员(博士)",
+        "org": "江西铜业技术研究院有限公司",
+        "kind": "国央企",
+        "direction": "材料/化工",
+        "location": "南昌-青山湖区",
+        "salary": "25-30k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1962881171.shtml",
+        "note": "江铜的研究院一次招采选/冶化/加工/碳纳米四个所，南昌 25–30k、博士不限经验，985 优先；偏金属材料，先当国企研究院的价锚。",
+        "added": "2026-12-24",
         "days_left": null,
         "expired": false
       },
@@ -4100,7 +4747,7 @@
         "salary": "29-50k",
         "deadline": null,
         "source_name": "猎聘",
-        "source_url": "https://www.liepin.com/a/86475657.shtml",
+        "source_url": "https://www.liepin.com/job/1986475657.shtml",
         "note": "宁波省级实验室的电池博后，29–50k，比大多数海外博后给得多；先留作参照。",
         "added": "2026-12-23",
         "days_left": null,
@@ -4108,5 +4755,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T13:39:20+00:00"
+  "generated_at": "2026-12-23T23:43:09+00:00"
 }
