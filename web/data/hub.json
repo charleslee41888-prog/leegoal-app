@@ -3881,5 +3881,53 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T09:09:43+00:00"
+  "jobs": {
+    "updated_at": "2026-12-23T18:30:00+08:00",
+    "market_note": "首期（12-23）：海外电池/电化学口还在放带薪博后——法国 CNRS 南特全固态电池、澳大利亚 CSIRO 陶瓷电化学，都是 1 月中截止；真正对口的国内企业研发和 AI4S 岗位源正在接入（宁德时代、比亚迪、深势、晶泰、寒武纪等官网 + 脉脉/BOSS），1–2 天内上线。",
+    "stats": {
+      "total": 2,
+      "active": 2,
+      "by_kind": {
+        "企业研发": 0,
+        "AI4S": 0,
+        "教职": 0,
+        "博后": 2
+      }
+    },
+    "items": [
+      {
+        "id": "jm-20261223-cnrs-solid-state-postdoc",
+        "title": "全固态电池材料合成与表征 博后",
+        "org": "法国 CNRS 南特材料研究所（IMN）",
+        "kind": "博后",
+        "direction": "电池/新能源",
+        "location": "法国 南特",
+        "salary": "税前 3,071–4,259 €/月",
+        "deadline": "2027-01-12",
+        "source_name": "PhDRadar / CNRS",
+        "source_url": "https://emploi.cnrs.fr/Offres/CDD/UMR6502-THIBRO-014/Default.aspx",
+        "note": "做全固态电池材料合成和表征，偏实验，和你理论的界面电子转移不贴；镀金可以，回国找教职算对口经历。",
+        "added": "2026-12-23",
+        "days_left": 20,
+        "expired": false
+      },
+      {
+        "id": "jm-20261223-csiro-ceramic-electrochem-postdoc",
+        "title": "陶瓷电化学技术 博后",
+        "org": "澳大利亚 CSIRO（墨尔本）",
+        "kind": "博后",
+        "direction": "电池/新能源",
+        "location": "澳大利亚 墨尔本",
+        "salary": "AU$106K–116K/年 + 15% super",
+        "deadline": "2027-01-24",
+        "source_name": "PhDRadar / CSIRO",
+        "source_url": "https://jobs.csiro.au/job/Melbourne%2C-VIC-CSIRO-Postdoctoral-Fellowship-in-Ceramic-Electrochemical-Technologies/1372006566/",
+        "note": "陶瓷电化学（固态电解质、燃料电池方向），CSIRO 平台稳、钱也体面；你 2029 才毕业，先拿它当样本看这类岗要求啥。",
+        "added": "2026-12-23",
+        "days_left": 32,
+        "expired": false
+      }
+    ]
+  },
+  "generated_at": "2026-12-23T13:12:25+00:00"
 }
