@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-24T07:30:46.190887+08:00",
+    "updated_at": "2026-12-24T09:48:31.609942+08:00",
     "latest_date": "2026-12-24",
     "stats": {
-      "total": 76,
-      "active": 58,
+      "total": 74,
+      "active": 56,
       "archived": 18,
       "by_category": {
         "AI与前沿科技": 22,
         "赚钱与就业": 29,
-        "科研与毕业": 25
+        "科研与毕业": 23
       },
       "by_topic": {
         "国家政策": 9
@@ -30,25 +30,6 @@
       "2026-12-14"
     ],
     "items": [
-      {
-        "id": "20261224-9129f080db4a",
-        "date": "2026-12-24",
-        "category": "科研与毕业",
-        "title": "法国CNRS南特所招全固态电池材料博后",
-        "summary": "法国CNRS南特材料研究所招博后，方向为全固态电池材料的合成与表征，截至2027-01-12，税前月薪3,071.50–4,258.87欧元。",
-        "laoma_take": "电化学固体力学背景对口，适合做固态电池界面与计算建模的博士。",
-        "tags": [
-          "博后",
-          "固态电池",
-          "电化学"
-        ],
-        "topics": [],
-        "priority": "headline",
-        "source_url": "https://emploi.cnrs.fr/Offres/CDD/UMR6502-THIBRO-014/Default.aspx",
-        "source_name": "PhDRadar·博后",
-        "lang": "zh",
-        "archived": false
-      },
       {
         "id": "20261224-ac61ac2f2684",
         "date": "2026-12-24",
@@ -122,25 +103,6 @@
         "priority": "pick",
         "source_url": "https://www.ithome.com/1/046/578.htm",
         "source_name": "IT之家",
-        "lang": "zh",
-        "archived": false
-      },
-      {
-        "id": "20261224-6d2d0415a218",
-        "date": "2026-12-24",
-        "category": "科研与毕业",
-        "title": "CSIRO墨尔本招陶瓷电化学技术博后",
-        "summary": "澳大利亚CSIRO墨尔本招博后，方向为陶瓷电化学技术，截至2027-01-24，年薪AU$106K–116K。",
-        "laoma_take": "陶瓷电解质与电池界面研究直接相关，需有实验或计算电化学背景。",
-        "tags": [
-          "博后",
-          "固态电池",
-          "电化学"
-        ],
-        "topics": [],
-        "priority": "pick",
-        "source_url": "https://jobs.csiro.au/job/Melbourne%2C-VIC-CSIRO-Postdoctoral-Fellowship-in-Ceramic-Electrochemical-Technologies/1372006566/",
-        "source_name": "PhDRadar·博后",
         "lang": "zh",
         "archived": false
       },
@@ -4755,5 +4717,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T23:43:09+00:00"
+  "generated_at": "2026-12-24T01:48:37+00:00"
 }
