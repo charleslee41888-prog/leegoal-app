@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T22:10:00+08:00",
-  "market_note": "今天从猎聘抓 15 个关键词共 495 条、筛出 177 条相关岗（博士 101 条）。行情：实体研发主要在武汉/长沙/合肥/湖州，博士应届 20–35k·13–15 薪是主流；宁波/杭州的实验室（甬江、之江）给到 29–60k，AI4S 最溢价；国企/央企研究院（兵器集团、中煤科工、华润等）也在招博士，多为 20–35k·15–16 薪、常州/苏州/重庆等二线，性价比看落户与稳定性。公务员招博士以选调生、聘任制为主，公告集中在秋招季，暂无在招。",
+  "updated_at": "2026-12-24T08:00:00+08:00",
+  "market_note": "今天猎聘 17 个关键词抓通 11 个（后 6 个弹登录墙没采到），共 442 条、带博士标签 130 条、124 条是新面孔。博士岗薪资 30–35k 最密，30–60k 和 20–40k 也成团；城市仍是上海 24、北京 22、深圳 13、杭州 12 领跑，嘉兴/宁波/珠海各 5 条紧随。今天最成气候的是半导体装备的多物理场仿真（积元科技在嘉兴/武汉/合肥/上海/北京五地同招，30–35k）和电池厂的材料计算（国轩 30–50k·13薪、万向一二三 25–35k）；博后里出现“材料通用势函数模型”方向，和他做机器学习势的路子直接对上。国企研究院的博士价：江铜 25–30k 不限经验；公务员/选调本周无在招博士公告。",
   "items": [
     {
       "id": "jm-20261223-liepin-86648143",
@@ -13,7 +13,7 @@
       "salary": "20-30k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/86648143.shtml",
+      "source_url": "https://www.liepin.com/job/1986648143.shtml",
       "note": "湖南本地固态电解质岗，离你家近；偏实验合成，你这理论背景得补点实验经历才好下手。",
       "added": "2026-12-23"
     },
@@ -27,7 +27,7 @@
       "salary": "20-30k·15薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/87361377.shtml",
+      "source_url": "https://www.liepin.com/job/1987361377.shtml",
       "note": "武汉电池大厂的博士管培，先轮岗再定岗；把它当“博士进电池厂”的行情锚点。",
       "added": "2026-12-23"
     },
@@ -41,7 +41,7 @@
       "salary": "25-35k·13薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/86838759.shtml",
+      "source_url": "https://www.liepin.com/job/1986838759.shtml",
       "note": "装备巨头做电芯，博士 25–35k 在长沙算高；工程味重，理论计算用得少。",
       "added": "2026-12-23"
     },
@@ -55,7 +55,7 @@
       "salary": "25-40k·14薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/86731051.shtml",
+      "source_url": "https://www.liepin.com/job/1986731051.shtml",
       "note": "力学本行，博士 25–40k·14 薪；具体做结构仿真还是别的，得点进去看 JD。",
       "added": "2026-12-23"
     },
@@ -69,7 +69,7 @@
       "salary": "20-35k·13薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/79131965.shtml",
+      "source_url": "https://www.liepin.com/job/1979131965.shtml",
       "note": "两轮车电池老大哥的材料研发岗，20–35k，挨着上海但不在北上广。",
       "added": "2026-12-23"
     },
@@ -83,7 +83,7 @@
       "salary": "29-45k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/85342671.shtml",
+      "source_url": "https://www.liepin.com/job/1985342671.shtml",
       "note": "力学仿真直接对口，29–45k 是这批纯 CAE 里最高的；车企 CAE 可以当备选路线。",
       "added": "2026-12-23"
     },
@@ -97,7 +97,7 @@
       "salary": "30-35k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/80892053.shtml",
+      "source_url": "https://www.liepin.com/job/1980892053.shtml",
       "note": "半导体器件方向，30–35k 起步；跟你计算材料不太贴，但“博士管培”是厂子的标准招法。",
       "added": "2026-12-23"
     },
@@ -111,7 +111,7 @@
       "salary": "30-60k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/86407525.shtml",
+      "source_url": "https://www.liepin.com/job/1986407525.shtml",
       "note": "AI for Science 国家队岗位，30–60k 是这批最高；博后性质，出站再跳企业或教职都行。",
       "added": "2026-12-23"
     },
@@ -125,7 +125,7 @@
       "salary": "29-50k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/86475657.shtml",
+      "source_url": "https://www.liepin.com/job/1986475657.shtml",
       "note": "宁波省级实验室的电池博后，29–50k，比大多数海外博后给得多；先留作参照。",
       "added": "2026-12-23"
     },
@@ -139,7 +139,7 @@
       "salary": "30-40k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/77770603.shtml",
+      "source_url": "https://www.liepin.com/job/1977770603.shtml",
       "note": "磷酸铁锂正极材料研究员，西安 30–40k；偏材料实验，可以看电池厂博士行情。",
       "added": "2026-12-23"
     },
@@ -153,7 +153,7 @@
       "salary": "30-35k·16薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/74768919.shtml",
+      "source_url": "https://www.liepin.com/job/1974768919.shtml",
       "note": "兵器集团招海内外博士，苏州 30–35k·16 薪；专业口径宽，点进去看是哪个所、具体方向。",
       "added": "2026-12-23"
     },
@@ -167,7 +167,7 @@
       "salary": "20-25k",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/71538437.shtml",
+      "source_url": "https://www.liepin.com/job/1971538437.shtml",
       "note": "央企研究院科研岗，重庆 20–25k；聚合物方向不对口，但“央企研究院招博士”是条可走的路。",
       "added": "2026-12-23"
     },
@@ -181,9 +181,93 @@
       "salary": "13-25k·15薪",
       "deadline": null,
       "source_name": "猎聘",
-      "source_url": "https://www.liepin.com/a/81170561.shtml",
+      "source_url": "https://www.liepin.com/job/1981170561.shtml",
       "note": "华润的央企博士后工作站，常州 13–25k·15 薪；钱不如企业研发，胜在央企背书+落户通道。",
       "added": "2026-12-23"
+    },
+    {
+      "id": "jm-20261224-liepin-66062955",
+      "title": "材料计算专家(J11804)",
+      "org": "国轩高科",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "合肥-包河区",
+      "salary": "30-50k·13薪",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1966062955.shtml",
+      "note": "电池大厂的第一性原理+MD专家岗，合肥 30–50k·13薪 是电池厂材料计算的天花板价；要 3 年以上计算经验，应届先当行情标杆看。",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "jm-20261224-liepin-84476311",
+      "title": "电芯材料研发主管（材料仿真计算方向）",
+      "org": "万向一二三股份公司",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "杭州-萧山区",
+      "salary": "25-35k",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1984476311.shtml",
+      "note": "电芯厂里少见的“材料仿真计算”主管岗，正负极/电解液界面模拟正对你的老本行；杭州 25–35k，但要 3 年锂电经验加带团队。",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "jm-20261224-liepin-69643719",
+      "title": "模拟计算工程师（博士）(J10110)",
+      "org": "南京高光",
+      "kind": "企业研发",
+      "direction": "材料/化工",
+      "location": "南京-栖霞区",
+      "salary": "25-30k·13薪",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1969643719.shtml",
+      "note": "OLED 材料的模拟计算，算完要和实测值对照出报告；南京 25–30k·13薪、接受 1 年以下经验，博士刚毕业能投，偏计算服务而非发文章。",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "jm-20261224-liepin-85802407",
+      "title": "等离子体与半导体装备多物理场仿真研发工程师",
+      "org": "嘉兴积元科技有限公司",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "武汉-洪山区",
+      "salary": "30-35k",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1985802407.shtml",
+      "note": "做半导体装备等离子体/多物理场仿真的国产 EDA 小公司（A 轮），武汉 30–35k、博士不限经验；嘉兴/合肥/上海也在招同岗，团队在扩。",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "jm-20261224-liepin-72661589",
+      "title": "材料通用势函数模型算法开发研究（博士后）",
+      "org": "之江实验室",
+      "kind": "AI4S",
+      "direction": "AI for Science",
+      "location": "杭州",
+      "salary": "20-40k",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1972661589.shtml",
+      "note": "之江新材料计算中心的势函数岗，跟你做机器学习势那套直接对上；杭州 20–40k，博后性质，明写了在站要发高水平论文。",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "jm-20261224-liepin-62881171",
+      "title": "研发人员(博士)",
+      "org": "江西铜业技术研究院有限公司",
+      "kind": "国央企",
+      "direction": "材料/化工",
+      "location": "南昌-青山湖区",
+      "salary": "25-30k",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1962881171.shtml",
+      "note": "江铜的研究院一次招采选/冶化/加工/碳纳米四个所，南昌 25–30k、博士不限经验，985 优先；偏金属材料，先当国企研究院的价锚。",
+      "added": "2026-12-24"
     }
   ]
 }
