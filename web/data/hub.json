@@ -5,8 +5,8 @@
     "latest_date": "2026-12-25",
     "stats": {
       "total": 84,
-      "active": 58,
-      "archived": 26,
+      "active": 52,
+      "archived": 32,
       "by_category": {
         "AI与前沿科技": 25,
         "赚钱与就业": 32,
@@ -1042,7 +1042,7 @@
         "source_url": "https://www.ithome.com/1/043/771.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261218-068d50bdc6cf",
@@ -1063,7 +1063,7 @@
         "source_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml",
         "source_name": "中国新闻网",
         "lang": "zh",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261218-cde9f3fa7880",
@@ -1082,7 +1082,7 @@
         "source_url": "https://www.ithome.com/1/043/779.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261218-3e189194fb45",
@@ -1101,7 +1101,7 @@
         "source_url": "https://arxiv.org/abs/2612.25217",
         "source_name": "arXiv",
         "lang": "en",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261218-9ba9e4db3796",
@@ -1120,7 +1120,7 @@
         "source_url": "https://arxiv.org/abs/2612.26398",
         "source_name": "arXiv",
         "lang": "en",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261218-f506804c2d6a",
@@ -1139,7 +1139,7 @@
         "source_url": "https://arxiv.org/abs/2612.26436",
         "source_name": "arXiv",
         "lang": "en",
-        "archived": false
+        "archived": true
       },
       {
         "id": "20261217-c62aeffa2e54",
@@ -1651,33 +1651,12 @@
     "updated_at": "2026-12-25 07:00",
     "stats": {
       "total": 169,
-      "expiring": 4,
+      "expiring": 3,
       "available": 135,
       "unverified": 14,
-      "expired": 16
+      "expired": 17
     },
     "items": [
-      {
-        "id": "trae-cn-kimi-k32-flash-newuser",
-        "name": "TRAE 中国版 · 新用户 Kimi-K3.2-Flash 限免",
-        "category": "Token",
-        "link": "https://forum.trae.cn/t/topic/616490",
-        "threshold": "TRAE 中国版新注册用户，升级到最新版客户端",
-        "amount": "Kimi-K3.2-Flash（1M 上下文、支持图片/视频输入）免费体验",
-        "deadline": "2026-12-25",
-        "difficulty": 2,
-        "priority": [
-          "easy",
-          "limited"
-        ],
-        "note": "TRAE 官方中文社区公告 12/22 直读：即日起至 2026-12-26 00:00（北京时间）新注册用户免费，老用户不免扣积分；按 12/25 07:00 算剩约 17 小时，故截止日按 12/25 记以触发 24 小时预警。",
-        "source_layer": "官方确认",
-        "first_seen": "2026-12-25",
-        "last_seen": "2026-12-25",
-        "status": "即将过期",
-        "urgent": true,
-        "days_left": 0
-      },
       {
         "id": "workbuddy-kimi-k32-flash-free",
         "name": "WorkBuddy 国际版 · Kimi-K3.2-Flash 限免三天",
@@ -1698,7 +1677,7 @@
         "last_seen": "2026-12-25",
         "status": "即将过期",
         "urgent": true,
-        "days_left": 1
+        "days_left": 0
       },
       {
         "id": "a2agent-christmas-spin",
@@ -1718,8 +1697,8 @@
         "first_seen": "2026-12-25",
         "last_seen": "2026-12-25",
         "status": "即将过期",
-        "urgent": false,
-        "days_left": 2
+        "urgent": true,
+        "days_left": 1
       },
       {
         "id": "alipay-ai-benefits-holiday",
@@ -1741,7 +1720,7 @@
         "last_seen": "2026-12-25",
         "status": "即将过期",
         "urgent": false,
-        "days_left": 3
+        "days_left": 2
       },
       {
         "id": "madao-daily",
@@ -1761,7 +1740,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "scaledown-free-december",
@@ -1783,7 +1762,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "scnet-newuser",
@@ -1804,7 +1783,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "tencent-tokenhub-newuser",
@@ -1825,7 +1804,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "workbuddy-deepseek-v41",
@@ -1847,7 +1826,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "cloudbase-ai-inspire-plan",
@@ -1868,7 +1847,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "hcompany-hover-free",
@@ -1889,7 +1868,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "kiro-holiday-10000-credits",
@@ -1910,7 +1889,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "mobileclaw-daily",
@@ -1930,7 +1909,7 @@
         "last_seen": "2026-12-13",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "mobilecloud-moma-25m",
@@ -1951,7 +1930,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "openrouter-inworld-realtime-free",
@@ -1972,7 +1951,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "qiniu-conatus",
@@ -1993,7 +1972,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "siliconflow-newuser",
@@ -2013,7 +1992,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "tencent-tokenhub-hy3d-36-points",
@@ -2034,7 +2013,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "huawei-madao-student-4000",
@@ -2055,7 +2034,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "sybil-all-open-models-free",
@@ -2078,7 +2057,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "chatgpt-skydive-plus-1h",
@@ -2098,7 +2077,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 8
+        "days_left": 7
       },
       {
         "id": "anthropic-holiday-2x",
@@ -2118,7 +2097,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "devin-chatgpt-200-cloud",
@@ -2139,7 +2118,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "perplexity-holiday-100k-coding",
@@ -2160,7 +2139,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "render-holiday-15-credit",
@@ -2180,7 +2159,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "sandscale-holiday-300h",
@@ -2202,7 +2181,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 10
+        "days_left": 9
       },
       {
         "id": "zapier-mcp-free-tasks",
@@ -2222,7 +2201,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 11
+        "days_left": 10
       },
       {
         "id": "workbuddy-hy41-flash-free",
@@ -2245,7 +2224,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 37
+        "days_left": 36
       },
       {
         "id": "sakana-code-credits",
@@ -2265,7 +2244,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 37
+        "days_left": 36
       },
       {
         "id": "openference-deepseek",
@@ -2285,7 +2264,7 @@
         "last_seen": "2026-12-23",
         "status": "可领",
         "urgent": false,
-        "days_left": 37
+        "days_left": 36
       },
       {
         "id": "aliyun-bailian-student",
@@ -2305,7 +2284,7 @@
         "last_seen": "2026-12-25",
         "status": "可领",
         "urgent": false,
-        "days_left": 96
+        "days_left": 95
       },
       {
         "id": "ace-music",
@@ -4572,7 +4551,7 @@
         "last_seen": "2026-12-15",
         "status": "待验证",
         "urgent": false,
-        "days_left": 5
+        "days_left": 4
       },
       {
         "id": "aistore-shanghai-telecom-100m",
@@ -4594,7 +4573,7 @@
         "last_seen": "2026-12-25",
         "status": "待验证",
         "urgent": false,
-        "days_left": 6
+        "days_left": 5
       },
       {
         "id": "devin-startups-holiday-bots",
@@ -4616,7 +4595,7 @@
         "last_seen": "2026-12-24",
         "status": "待验证",
         "urgent": false,
-        "days_left": 9
+        "days_left": 8
       },
       {
         "id": "miaowu-daily",
@@ -4871,7 +4850,7 @@
         "last_seen": "2026-12-13",
         "status": "已结束",
         "urgent": false,
-        "days_left": -79
+        "days_left": -80
       },
       {
         "id": "kouzi-daily-120",
@@ -4892,7 +4871,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -10
+        "days_left": -11
       },
       {
         "id": "teleai-10b-token",
@@ -4913,7 +4892,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -10
+        "days_left": -11
       },
       {
         "id": "infron-kimi-glm-free",
@@ -4933,7 +4912,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -10
+        "days_left": -11
       },
       {
         "id": "opper-bienenelfe",
@@ -4953,7 +4932,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -10
+        "days_left": -11
       },
       {
         "id": "packet-token-factory",
@@ -4976,7 +4955,7 @@
         "last_seen": "2026-12-15",
         "status": "已结束",
         "urgent": false,
-        "days_left": -9
+        "days_left": -10
       },
       {
         "id": "pirouter-free-gpt",
@@ -4998,7 +4977,7 @@
         "last_seen": "2026-12-16",
         "status": "已结束",
         "urgent": false,
-        "days_left": -9
+        "days_left": -10
       },
       {
         "id": "trae-kuka-t",
@@ -5019,7 +4998,7 @@
         "last_seen": "2026-12-17",
         "status": "已结束",
         "urgent": false,
-        "days_left": -8
+        "days_left": -9
       },
       {
         "id": "vercel-quiverai-arrow-25",
@@ -5040,7 +5019,7 @@
         "last_seen": "2026-12-18",
         "status": "已结束",
         "urgent": false,
-        "days_left": -7
+        "days_left": -8
       },
       {
         "id": "iflytek-spark-x26",
@@ -5061,7 +5040,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "qoder-research-program",
@@ -5083,7 +5062,7 @@
         "last_seen": "2026-12-20",
         "status": "已结束",
         "urgent": false,
-        "days_left": -5
+        "days_left": -6
       },
       {
         "id": "arena-gpt63-astra-direct",
@@ -5105,7 +5084,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "zcode-weekend-100m",
@@ -5127,7 +5106,7 @@
         "last_seen": "2026-12-21",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "zrouter-subq-savant-free",
@@ -5150,7 +5129,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -4
+        "days_left": -5
       },
       {
         "id": "perchai-deepseek-flash-1214-promo",
@@ -5172,7 +5151,7 @@
         "last_seen": "2026-12-22",
         "status": "已结束",
         "urgent": false,
-        "days_left": -3
+        "days_left": -4
       },
       {
         "id": "tencent-openclaw-free",
@@ -5190,6 +5169,27 @@
         "note": "12/22 07:00 复看活动页仍在线；2核4G3M/每日 100 台/12-24 截止来自官方规则页转述，领前看一眼规则；只给 1 个普通公网 IP，到期按官网价续费。；12/23 aihr 实测活动页 200，每日限量 100 个，12/24 收口",
         "source_layer": "官方确认",
         "first_seen": "2026-12-14",
+        "last_seen": "2026-12-25",
+        "status": "已结束",
+        "urgent": false,
+        "days_left": -2
+      },
+      {
+        "id": "trae-cn-kimi-k32-flash-newuser",
+        "name": "TRAE 中国版 · 新用户 Kimi-K3.2-Flash 限免",
+        "category": "Token",
+        "link": "https://forum.trae.cn/t/topic/616490",
+        "threshold": "TRAE 中国版新注册用户，升级到最新版客户端",
+        "amount": "Kimi-K3.2-Flash（1M 上下文、支持图片/视频输入）免费体验",
+        "deadline": "2026-12-25",
+        "difficulty": 2,
+        "priority": [
+          "easy",
+          "limited"
+        ],
+        "note": "TRAE 官方中文社区公告 12/22 直读：即日起至 2026-12-26 00:00（北京时间）新注册用户免费，老用户不免扣积分；按 12/25 07:00 算剩约 17 小时，故截止日按 12/25 记以触发 24 小时预警。",
+        "source_layer": "官方确认",
+        "first_seen": "2026-12-25",
         "last_seen": "2026-12-25",
         "status": "已结束",
         "urgent": false,
@@ -5217,7 +5217,7 @@
         "created_at": "2026-12-15T20:31:31+08:00",
         "done_at": null,
         "status": "upcoming",
-        "days_left": 4,
+        "days_left": 3,
         "remind_today": false
       }
     ]
@@ -5641,5 +5641,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-24T23:37:47+00:00"
+  "generated_at": "2026-12-26T01:58:54+00:00"
 }
