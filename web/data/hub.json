@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2026-12-25T07:30:42.187072+08:00",
-    "latest_date": "2026-12-25",
+    "updated_at": "2026-12-26T09:58:54.401021+08:00",
+    "latest_date": "2026-12-26",
     "stats": {
-      "total": 84,
-      "active": 52,
+      "total": 92,
+      "active": 60,
       "archived": 32,
       "by_category": {
-        "AI与前沿科技": 25,
-        "赚钱与就业": 32,
-        "科研与毕业": 27
+        "AI与前沿科技": 28,
+        "赚钱与就业": 34,
+        "科研与毕业": 30
       },
       "by_topic": {
         "国家政策": 9
       }
     },
     "dates": [
+      "2026-12-26",
       "2026-12-25",
       "2026-12-24",
       "2026-12-23",
@@ -31,6 +32,158 @@
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20261226-29fff801026e",
+        "date": "2026-12-26",
+        "category": "科研与毕业",
+        "title": "遗传算法+机器学习势高效搜索难熔高熵合金低能结构",
+        "summary": "研究将表格高斯近似势与多样性感知遗传采样结合，在等预算下比能量驱动采样更快找到更多不等价低能MoNbTaVW构型。",
+        "laoma_take": "势函数误差不解决，任何采样都只是围绕错能量面打转。",
+        "tags": [
+          "机器学习势",
+          "高熵合金",
+          "结构搜索"
+        ],
+        "topics": [],
+        "priority": "headline",
+        "source_url": "https://arxiv.org/abs/2612.40392",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
+      {
+        "id": "20261226-41fad6ee1eeb",
+        "date": "2026-12-26",
+        "category": "AI与前沿科技",
+        "title": "黄仁勋称英伟达将成前沿AI模型企业，开放模型拉动算力需求",
+        "summary": "黄仁勋在播客称英伟达将聚焦语言、物理AI、人形机器人、自动驾驶与生物学，并以开放模型让伙伴做后训练；另其提出设首席合规官、探索以租代售管理终端用途风险。",
+        "laoma_take": "开放模型+合规官的组合是商业叙事，未披露各路线收入前别当财报。",
+        "tags": [
+          "英伟达",
+          "开放模型",
+          "合规"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8253813.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261226-e1843d78fe58",
+        "date": "2026-12-26",
+        "category": "AI与前沿科技",
+        "title": "亚马逊与OpenAI、Meta洽谈智能体接入电商，谈判进展缓慢",
+        "summary": "据FT，亚马逊与Meta（Muse）、OpenAI（Dots）讨论第三方购物智能体接入，顾虑数据共享与交易佣金；此前亚马逊已与Instinct在Alexa for Shopping下受限合作，结账仍回站内。",
+        "laoma_take": "第三方智能体能否拿到商品数据与佣金，比模型榜单更决定AI购物落地。",
+        "tags": [
+          "亚马逊",
+          "AI购物",
+          "智能体"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/047/734.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261226-e1bb5c62694b",
+        "date": "2026-12-26",
+        "category": "AI与前沿科技",
+        "title": "英伟达开源nano-code2video智能体，可用代码生成可编辑3D场景",
+        "summary": "该框架配合GPT-6.3 Astra在Blender中生成拉力赛车等场景，开源nano-skill称可降词元费用69.3%、代码量51%；演示动用515个智能体运行33小时花约4518美元。",
+        "laoma_take": "智能体生成3D先算清token账，否则演示好看、工程不可复制。",
+        "tags": [
+          "英伟达",
+          "AI智能体",
+          "3D生成"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/047/775.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261226-3fb9d7117874",
+        "date": "2026-12-26",
+        "category": "赚钱与就业",
+        "title": "国银金租一个月三笔超155亿采购算力设备转经营租赁",
+        "summary": "12月22日国银金租公告与上海顺诠科技订约，以约10.26亿元购计算机设备再经营租赁；此前两笔累计超155亿元，年内已披露17笔相关采购约506.85亿元。",
+        "laoma_take": "算力设备从买断转租赁，科研团队算力预算可问租赁而非只买GPU。",
+        "tags": [
+          "算力租赁",
+          "金融租赁",
+          "数据中心"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8252822.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261226-87ffce51e04f",
+        "date": "2026-12-26",
+        "category": "赚钱与就业",
+        "title": "AI安全人才争夺升温，METR开出最高约69万美元年薪",
+        "summary": "多家AI安全机构称申请增多但合格人才仍紧缺，METR为研究员和工程师开出最高68.7万美元年薪，部分人员拒绝AI公司邀约；OpenAI与Anthropic更易吸纳领军者。",
+        "laoma_take": "安规与模型能力同涨，但高薪岗位更看重能设计可复现风险实验的人。",
+        "tags": [
+          "AI安全",
+          "人才招聘",
+          "薪资"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/047/735.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20261226-1a451cc01553",
+        "date": "2026-12-26",
+        "category": "科研与毕业",
+        "title": "X射线衍射显微成像定量铌酸锂铁电畴壁应变张量",
+        "summary": "用高分辨扫描X射线衍射显微测量三组非共线布拉格反射，成像周期极化LiNbO3畴壁附近约250nm内应变与旋转张量，估计局域电场约3.3kV/mm。",
+        "laoma_take": "应变测量能到万分之一量级，但缺陷起源与畴壁结构因果还需单独实验证。",
+        "tags": [
+          "铁电畴壁",
+          "应变成像",
+          "LiNbO3"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2612.41167",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
+      {
+        "id": "20261226-e14fb993471a",
+        "date": "2026-12-26",
+        "category": "科研与毕业",
+        "title": "生成式AI筛选金属磷化物半导体：137种稳定相中仅8%为半导体",
+        "summary": "研究结合MatterGen生成、微调DPA3势与DFT验证约13.7万已知金属磷化物，筛出31个光伏和18个热电候选，含各8个新结构。",
+        "laoma_take": "生成模型产出99%是导体或金属，先看产率再谈发现能力才是真本事。",
+        "tags": [
+          "生成模型",
+          "半导体筛选",
+          "DPA3"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2606.10251",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
       {
         "id": "20261225-008d96db1b50",
         "date": "2026-12-25",
@@ -5223,16 +5376,16 @@
     ]
   },
   "jobs": {
-    "updated_at": "2026-12-25T08:00:00+08:00",
-    "market_note": "今天猎聘登录态彻底过期，17 个关键词全被跳 wow.liepin.com 登录墙，今日新抓 0 条；改用昨天 442 条 raw 里还没入榜的存量补了 6 条。存量里带博士标签 126 条（29%），博士岗薪资仍以 30–35k 最密、30–40k 次之；城市还是上海 24、北京 22、深圳 13、杭州 12 领跑，珠海/嘉兴/宁波各 5 条。方向上新冒头的是半导体设备的多物理场/分子动力学仿真（中微、积元）和电池厂力学仿真（孚能 22–35k·15薪），AI4S 仍是高薪但多要 5 年以上经验。中科院自动化所一次挂了 5 个 AI4S 材料计算博后（14–29k），博后身价分层明显；体制内本周已完成搜索，无新增博士公告。",
+    "updated_at": "2026-12-26T08:00:00+08:00",
+    "market_note": "今天猎聘前 11 个关键词正常出结果、之后 6 个词（研究院/央企/事业单位/公务员/管培生/不限专业）又跳 wow 登录墙，仍抓到 437 条，其中带博士标签 122 条（28%），薪资带宽还是 30–35k 最密，20–40k、30–60k 次之。城市上海 109、北京 53、深圳 42、杭州 32，非一线里无锡 16、长沙 15、苏州 15 已经追上来。跟 12-24 的 442 条比有 96 条新面孔，新增最集中在电化学（16）、第一性原理（12）、机器学习材料（12）、固态电池（10），电池/电芯仿真仍是最大雇主方向。今天补了 6 条：吉利电芯仿真（AI+材料计算）、三一长沙电池结构仿真、正力新能寿命仿真、云锡仿真博士、中石油固态电池材料、创材深造 AI4S。",
     "stats": {
-      "total": 25,
-      "active": 25,
+      "total": 31,
+      "active": 31,
       "history": 0,
       "by_kind": {
-        "企业研发": 16,
-        "AI4S": 3,
-        "国央企": 4,
+        "企业研发": 19,
+        "AI4S": 4,
+        "国央企": 6,
         "体制内": 0,
         "教职": 0,
         "博后": 2
@@ -5496,6 +5649,54 @@
         "expired": false
       },
       {
+        "id": "jm-20261226-liepin-83416705",
+        "title": "电池寿命仿真工程师",
+        "org": "江苏正力新能电池技术股份有限公司",
+        "kind": "企业研发",
+        "direction": "电池/新能源",
+        "location": "苏州-常熟",
+        "salary": "20-30k·14薪",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1983416705.shtml",
+        "note": "正力新能做电芯寿命仿真，算衰减建模，跟你算反应速率那条线重合；20–30k·14薪 中规中矩，常熟电池圈稳定，对口度高。",
+        "added": "2026-12-26",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261226-liepin-85144915",
+        "title": "电芯仿真开发（AI+材料计算",
+        "org": "浙江吉利控股集团",
+        "kind": "企业研发",
+        "direction": "电池/新能源",
+        "location": "宁波-慈溪",
+        "salary": "15-45k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1985144915.shtml",
+        "note": "吉利的电芯仿真岗，AI+材料计算，正好踩你 MLIP 加电化学的交叉；挂硕士门槛但博士更吃香，慈溪成本低，值得细看。",
+        "added": "2026-12-26",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261226-liepin-87120559",
+        "title": "电池结构仿真工程师",
+        "org": "三一集团",
+        "kind": "企业研发",
+        "direction": "CAE/力学仿真",
+        "location": "长沙-长沙县",
+        "salary": "20-50k·16薪",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1987120559.shtml",
+        "note": "三一长沙电池包结构仿真，20–50k 按级别给，16 薪；偏力学不是电化学，但长沙离家近、大平台，能接受力学方向就很稳。",
+        "added": "2026-12-26",
+        "days_left": null,
+        "expired": false
+      },
+      {
         "id": "jm-20261223-liepin-86407525",
         "title": "AI+Science 算法博士后",
         "org": "之江实验室",
@@ -5540,6 +5741,22 @@
         "source_url": "https://www.liepin.com/job/1985807709.shtml",
         "note": "把物理建模和 AI 结合做科学计算，方向和你 MLIP/加速采样思路一脉；嘉兴小城、经验不限，AI4S 少见的产业岗。",
         "added": "2026-12-25",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261226-liepin-87322491",
+        "title": "金属材料工程师（AI4S）",
+        "org": "创材深造",
+        "kind": "AI4S",
+        "direction": "AI for Science",
+        "location": "苏州-相城区",
+        "salary": "20-35k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1987322491.shtml",
+        "note": "做金属材料机器学习的 AI4S 小公司，跟你 MLIP 路子最近；小团队看人和期权，别只听画饼，苏州相城成本低、试错便宜。",
+        "added": "2026-12-26",
         "days_left": null,
         "expired": false
       },
@@ -5608,6 +5825,38 @@
         "expired": false
       },
       {
+        "id": "jm-20261226-liepin-84764291",
+        "title": "高级研发工程师-固态电池材料",
+        "org": "中石油(上海)新材料研究院有限公司",
+        "kind": "国央企",
+        "direction": "电池/新能源",
+        "location": "上海-浦东新区",
+        "salary": "20-40k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1984764291.shtml",
+        "note": "中石油新材料研究院做固态电池材料，央企平台稳、项目经费不愁；偏实验合成，你纯理论得掂量，但央企履历和上海位置都值钱。",
+        "added": "2026-12-26",
+        "days_left": null,
+        "expired": false
+      },
+      {
+        "id": "jm-20261226-liepin-87567663",
+        "title": "仿真模拟博士研发员",
+        "org": "云南锡业新材料股份有限公司",
+        "kind": "国央企",
+        "direction": "材料/化工",
+        "location": "昆明-呈贡区",
+        "salary": "20-30k",
+        "deadline": null,
+        "source_name": "猎聘",
+        "source_url": "https://www.liepin.com/job/1987567663.shtml",
+        "note": "云锡是国企，招仿真模拟博士，20–30k 按当地算不错；方向偏有色/材料模拟，不对口电池，当国企保底选项看看就行。",
+        "added": "2026-12-26",
+        "days_left": null,
+        "expired": false
+      },
+      {
         "id": "jm-20261223-liepin-86475657",
         "title": "博士后（电池技术）",
         "org": "甬江实验室",
@@ -5641,5 +5890,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-26T01:58:54+00:00"
+  "generated_at": "2026-12-26T02:02:20+00:00"
 }
