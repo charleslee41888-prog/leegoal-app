@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -16,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SPACES = Path("C:/Users/lihaoran/HermesSpaces")
 HUB = ROOT / "web/data/hub.json"
 VERSION = ROOT / "web/version.json"
+SECTIONS = ("news", "promos", "todos", "jobs")
 CATEGORIES = ("AI与前沿科技", "赚钱与就业", "科研与毕业")
 SOURCE_CATEGORIES = {"财经与商业": "赚钱与就业", "国内与北京": "科研与毕业"}
 STATUSES = {"即将过期": "expiring", "可领": "available", "待验证": "unverified", "已结束": "expired"}
@@ -39,6 +41,18 @@ def read_optional(path):
         return load_object(path)
     except FileNotFoundError:
         return {}
+
+
+def read_ui_version(previous_version):
+    try:
+        source = (ROOT / "web/app.js").read_text(encoding="utf-8-sig")
+        match = re.search(r'^\s*const\s+UI_VERSION\s*=\s*"([^"\r\n]+)"\s*;', source, re.MULTILINE)
+        if match:
+            return match.group(1)
+    except (OSError, UnicodeError):
+        pass
+    previous = previous_version.get("ui_version", "")
+    return previous if isinstance(previous, str) else ""
 
 
 def parse_day(value, field):
@@ -386,7 +400,7 @@ def push_outputs(out, version_out):
     if (out.resolve(), version_out.resolve()) != (HUB, VERSION):
         print("Skipping --push: use the default output paths to publish to origin.")
         return
-    paths = ("web/data/hub.json", "web/version.json")
+    paths = ("web/data/hub.json", *(f"web/data/{name}.json" for name in SECTIONS), "web/version.json")
     git("add", "--", *paths, check=True)
     changes = git("diff", "--cached", "--quiet", "--", *paths)
     if changes.returncode == 1:
@@ -409,6 +423,7 @@ def main():
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--today", metavar="YYYY-MM-DD")
     parser.add_argument("--app-version")
+    parser.add_argument("--ui-version")
     parser.add_argument("--version-code", type=int, default=1)
     parser.add_argument("--apk-url")
     parser.add_argument("--push", action="store_true")
@@ -423,6 +438,13 @@ def main():
             app_version = read_optional(ROOT / "package.json").get("version", "1.0.0")
         if not nonblank(app_version):
             raise ValueError("app version must be a nonempty string")
+
+        if not args.check:
+            shards = {name: args.out.parent / f"{name}.json" for name in SECTIONS}
+            targets = [path.resolve() for path in (args.out, args.version_out, *shards.values())]
+            inputs = {path.resolve() for path in (args.news, args.promos, args.todos, args.jobs)}
+            if len(set(targets)) != len(targets) or inputs.intersection(targets):
+                raise ValueError("outputs must be distinct from each other and from the inputs")
 
         news = load_space(args.news, build_news, today)
         if args.fetch_covers and not args.check:
@@ -443,22 +465,24 @@ def main():
         todos = load_todos(args.todos, today)
         jobs = load_jobs(args.jobs, today)
         if not args.check:
-            targets = (args.out.resolve(), args.version_out.resolve())
-            if targets[0] == targets[1] or set(targets) & {args.news.resolve(), args.promos.resolve()}:
-                raise ValueError("outputs must be distinct from each other and from the inputs")
             previous_version = read_optional(args.version_out)
             previous_hub = read_optional(args.out)
+            previous_shards = {name: read_optional(path) for name, path in shards.items()}
             now = datetime.now(timezone.utc).isoformat(timespec="seconds")
             hub = {"schema_version": 1, "news": news, "promos": promos, "todos": todos, "jobs": jobs}
             version = {
                 "app_name": "Leegoal",
                 "package_id": "com.leegoal.app",
                 "latest_version": app_version,
+                "ui_version": read_ui_version(previous_version) if args.ui_version is None else args.ui_version,
                 "version_code": args.version_code,
                 "apk_url": previous_version.get("apk_url", "") if args.apk_url is None else args.apk_url,
                 "release_notes": previous_version.get("release_notes", ""),
             }
             write_revision(args.out, hub, previous_hub, "generated_at", now)
+            for name, path in shards.items():
+                data = {"schema_version": 1, **hub[name]}
+                write_revision(path, data, previous_shards[name], timestamp_key="generated_at", now=now)
             write_revision(args.version_out, version, previous_version, "updated_at", now)
             if args.push:
                 push_outputs(args.out, args.version_out)

@@ -49,11 +49,13 @@ class SyncDataTests(unittest.TestCase):
         temp = TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
+        self.script = ROOT / "scripts" / "sync_data.py"
         self.news = self.root / "news.json"
         self.promos = self.root / "promos.json"
         self.todos_file = self.root / "todos.json"
         self.jobs_file = self.root / "jobs.json"
         self.hub = self.root / "public" / "data" / "hub.json"
+        self.shards = {name: self.hub.with_name(f"{name}.json") for name in ("news", "promos", "todos", "jobs")}
         self.version = self.root / "public" / "version.json"
         self.set_news([])
         self.set_promos([])
@@ -88,7 +90,7 @@ class SyncDataTests(unittest.TestCase):
 
     def sync(self, *args):
         return subprocess.run([
-            sys.executable, "-X", "utf8", str(ROOT / "scripts" / "sync_data.py"),
+            sys.executable, "-X", "utf8", str(self.script),
             "--news", str(self.news), "--promos", str(self.promos), "--todos", str(self.todos_file),
             "--jobs", str(self.jobs_file),
             "--out", str(self.hub), "--version-out", str(self.version),
@@ -260,6 +262,42 @@ class SyncDataTests(unittest.TestCase):
         self.assertEqual(promos["items"][0]["priority"], [])
         self.assertEqual(promos["items"][-2]["priority"], ["easy"])
 
+    def test_shards_match_hub_and_update_independently(self):
+        self.set_news([news_item("first", TODAY)])
+        self.set_promos([promo("first", TODAY)])
+        self.set_todos([{"id": "first", "title": "待办"}])
+        self.set_jobs([], note="本期观察")
+        self.sync_ok()
+        hub = self.read_json(self.hub)
+        original = {}
+        for name, path in self.shards.items():
+            shard = self.read_json(path)
+            self.assertEqual(shard, {"schema_version": 1, "generated_at": hub["generated_at"], **hub[name]})
+            shard["generated_at"] = "2020-01-01T00:00:00+00:00"
+            self.write_json(path, shard)
+            original[name] = path.read_bytes()
+
+        self.set_jobs([], note="新观察")
+        self.sync_ok()
+        hub = self.read_json(self.hub)
+        for name in ("news", "promos", "todos"):
+            self.assertEqual(self.shards[name].read_bytes(), original[name])
+        jobs = self.read_json(self.shards["jobs"])
+        self.assertEqual(jobs["market_note"], "新观察")
+        self.assertEqual(jobs["generated_at"], hub["generated_at"])
+
+    def test_shard_path_collisions(self):
+        for name, path in self.shards.items():
+            with self.subTest(name=name):
+                result = self.sync(f"--{name}", str(path))
+                self.assertNotEqual(result.returncode, 0)
+                self.assertIn("outputs must be distinct", result.stderr)
+        for option in ("--version-out", "--out"):
+            result = self.sync(option, str(self.shards["news"]))
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("outputs must be distinct", result.stderr)
+        self.assertFalse(self.hub.parent.parent.exists())
+
     def test_check_does_not_write(self):
         result = self.sync_ok("--check", "--push")
         self.assertEqual(result.stdout.strip(), (
@@ -268,24 +306,45 @@ class SyncDataTests(unittest.TestCase):
             "Todos 0 open (today 0, overdue 0) | Jobs 0 active"
         ))
         self.assertFalse(self.hub.parent.parent.exists())
-        for path in (self.hub, self.version):
+        outputs = (self.hub, self.version, *self.shards.values())
+        for path in outputs:
+            self.assertFalse(path.exists())
             self.write_json(path, {"original": True})
         self.sync_ok("--check")
-        for path in (self.hub, self.version):
+        for path in outputs:
             self.assertEqual(self.read_json(path), {"original": True})
+
+    def test_ui_version_from_app_and_fallback(self):
+        script = self.root / "scripts" / "sync_data.py"
+        script.parent.mkdir()
+        script.write_bytes(self.script.read_bytes())
+        self.script = script
+        app = self.root / "web" / "app.js"
+        app.parent.mkdir()
+        self.sync_ok()
+        self.assertEqual(self.read_json(self.version)["ui_version"], "")
+        app.write_text('  const UI_VERSION = "3.2.1";', encoding="utf-8")
+        self.sync_ok()
+        self.assertEqual(self.read_json(self.version)["ui_version"], "3.2.1")
+        app.write_text('const OTHER = "4";', encoding="utf-8")
+        self.sync_ok()
+        self.assertEqual(self.read_json(self.version)["ui_version"], "3.2.1")
+        app.unlink()
+        self.sync_ok()
+        self.assertEqual(self.read_json(self.version)["ui_version"], "3.2.1")
 
     def test_version_preserves_release_metadata(self):
         self.write_json(self.version, {
             "apk_url": "https://example.com/Leegoal.apk",
             "release_notes": "已有发布说明",
         })
-        self.sync_ok("--app-version", "2.0.1", "--version-code", "7")
+        self.sync_ok("--app-version", "2.0.1", "--version-code", "7", "--ui-version", "2.1.0")
         version = self.read_json(self.version)
         self.assertEqual(
             {key: value for key, value in version.items() if key != "updated_at"},
             {
                 "app_name": "Leegoal", "package_id": "com.leegoal.app",
-                "latest_version": "2.0.1", "version_code": 7,
+                "latest_version": "2.0.1", "version_code": 7, "ui_version": "2.1.0",
                 "apk_url": "https://example.com/Leegoal.apk", "release_notes": "已有发布说明",
             },
         )

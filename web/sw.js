@@ -1,10 +1,18 @@
-const CACHE_NAME = "leegoal-shell-v18";
+const CACHE_NAME = "leegoal-shell-v19";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest"
+];
+const DATA_FILES = [
+  "hub.json",
+  "news.json",
+  "promos.json",
+  "todos.json",
+  "jobs.json",
+  "version.json"
 ];
 
 self.addEventListener("install", (event) => {
@@ -25,17 +33,27 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.pathname.endsWith("hub.json") || url.pathname.endsWith("version.json")) {
+  if (DATA_FILES.some((name) => url.pathname.endsWith(name))) {
     event.respondWith(
-      fetch(req).catch(() => caches.match(req))
+      fetch(req)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
     );
     return;
   }
   event.respondWith(
     fetch(req, { cache: "no-store" })
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+        if (res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+        }
         return res;
       })
       .catch(() => caches.match(req))
