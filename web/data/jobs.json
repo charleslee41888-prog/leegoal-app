@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T08:00:00+08:00",
-  "market_note": "今天 17 个关键词全跑完（490 条，没撞 wow 墙），轮转回到材料计算/CAE/半导体/AI科学计算那一组，带博士标签 228 条占 47%，比昨天的 57% 回落。城市深圳 67、上海 67、北京 58 领跑，杭州 36、宁波 34（甬江实验室一口气挂了几十个博士后岗，29-50k）、广州 27、武汉 18；薪资档 30-40k 最密，29-50k、20-30k 紧随。同关键词结果每天换血很厉害，和昨天 389 条只重合 7 条。值得记两笔：vivo 电池安全算法博士 30-50k·14薪、BYD 高级 CAE 博士 40-55k 都算高位；反过来钠电（骆驼集团襄阳）和爱尔集南京电化学机理博士只给 10-25k，同方向价差 3 倍。今天补 6 条：南京电化学机理、东莞 vivo 电池算法、长沙央企 AI+工业、佛山美的材料研究员、常州天合电池管培、广州卫蓝电芯仿真。另周一例行查体制内，补 1 条清远事业单位博士引才（57 人、1/12 截止）。",
+  "updated_at": "2026-12-29T08:00:00+08:00",
+  "market_note": "今天 17 个关键词全跑完 488 条，没撞 wow 墙；和昨天 490 条重合 417 条（轮转只挪一位、同一批词），带博士标签 254 条占 52%，比昨天的 47% 回升。城市深圳 69、上海 63、北京 60、杭州 37、宁波 35 领跑，武汉 21、南京 15、成都 14；博士岗薪资 30-40k 最密，29-50k、25-35k、20-30k 紧随。两笔值得记：宁德时代开 30-50k·17薪招材料博士、张江实验室 20-40k 招 TCAD/第一性原理仿真；中部性价比在抬头——武汉东风商用车 29-45k 招电池热管理博士、合肥江淮实验室力仿真给 25-50k。宁波甬江实验室仍是几十个博后岗 29-50k 批量挂，博后供给还在放量。",
   "stats": {
-    "total": 44,
-    "active": 44,
+    "total": 50,
+    "active": 50,
     "history": 0,
     "by_kind": {
-      "企业研发": 27,
+      "企业研发": 33,
       "AI4S": 5,
       "国央企": 9,
       "体制内": 1,
@@ -449,6 +449,102 @@
       "expired": false
     },
     {
+      "id": "jm-20261229-liepin-84032895",
+      "title": "力仿真设计师",
+      "org": "江淮前沿技术协同创新中心(江淮实验室)",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "合肥-高新区",
+      "salary": "25-50k",
+      "note": "安徽省实验室招力仿真博士，25-50k 上限高、合肥生活成本低；力学出身直接对口，偏工程项目，发论文空间有限。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1984032895.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261229-liepin-85332599",
+      "title": "硅光工程师（博士）",
+      "org": "万集科技",
+      "kind": "企业研发",
+      "direction": "半导体/芯片",
+      "location": "武汉-洪山区",
+      "salary": "25-35k",
+      "note": "武汉硅光器件博士岗，25-35k 在中部算中上；从材料计算转器件要补光电子，但武汉房价和竞争压力都友好。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1985332599.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261229-liepin-85341185",
+      "title": "电池热管理开发工程师-技术中心-新能源开发部",
+      "org": "东风商用车有限公司",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "武汉",
+      "salary": "29-45k",
+      "note": "东风商用车新能源开发部招电池热管理博士，热-流仿真对口力学底子；武汉 29-45k 在商用车里算高位，缺点是企业节奏、偏工程落地。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1985341185.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261229-liepin-87039113",
+      "title": "研发工程师（博士）",
+      "org": "杭州芯研科半导体材料有限公司",
+      "kind": "企业研发",
+      "direction": "半导体/芯片",
+      "location": "杭州-临平区",
+      "salary": "16-35k·15薪",
+      "note": "半导体材料公司的第一性原理路径，和你 DFT 背景最贴；16-35k 跨度大看谈判，杭州临平，平台偏小但方向对。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1987039113.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261229-liepin-87476263",
+      "title": "新型有机材料开发工程师",
+      "org": "宁德时代",
+      "kind": "企业研发",
+      "direction": "材料/化工",
+      "location": "宁德-蕉城区",
+      "salary": "30-50k·17薪",
+      "note": "宁德时代招材料博士，30-50k·17薪是电池行业头部水位；偏实验还是计算要看 JD，城市小但攒钱快、履历硬。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1987476263.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261229-liepin-87589941",
+      "title": "研发仿真工程师（TCAD仿真/第一性原理计算）",
+      "org": "张江实验室",
+      "kind": "企业研发",
+      "direction": "半导体/芯片",
+      "location": "上海-浦东新区",
+      "salary": "20-40k",
+      "note": "TCAD + 第一性原理器件仿真，和你 VASP 计算几乎直连；上海浦东 20-40k 不算高，胜在平台名头、半导体器件出路宽。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1987589941.shtml",
+      "added": "2026-12-29",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261223-liepin-86407525",
       "title": "AI+Science 算法博士后",
       "org": "之江实验室",
@@ -685,7 +781,7 @@
       "source_url": "https://gaoxiaojob.com/announcement/detail/455929.html",
       "note": "清远事业编一次招 57 名博士，力学/材料/化学/物理都在需求学科里，专业不限岗也有；12/29 起报名到 1/12，广东非一线，想进体制可看。",
       "added": "2026-12-28",
-      "days_left": 15,
+      "days_left": 14,
       "expired": false
     },
     {
@@ -721,5 +817,5 @@
       "expired": false
     }
   ],
-  "generated_at": "2026-12-28T03:11:54+00:00"
+  "generated_at": "2026-12-28T23:32:58+00:00"
 }

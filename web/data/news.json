@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T07:30:58.571085+08:00",
-  "latest_date": "2026-12-28",
+  "updated_at": "2026-12-29T07:30:58.715115+08:00",
+  "latest_date": "2026-12-29",
   "stats": {
-    "total": 107,
-    "active": 61,
-    "archived": 46,
+    "total": 115,
+    "active": 62,
+    "archived": 53,
     "by_category": {
-      "AI与前沿科技": 32,
-      "赚钱与就业": 40,
-      "科研与毕业": 35
+      "AI与前沿科技": 34,
+      "赚钱与就业": 43,
+      "科研与毕业": 38
     },
     "by_topic": {
       "国家政策": 10
     }
   },
   "dates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -33,6 +34,158 @@
     "2026-12-14"
   ],
   "items": [
+    {
+      "id": "20261229-b8e7787a5cf9",
+      "date": "2026-12-29",
+      "category": "AI与前沿科技",
+      "title": "国产算力撑起中国AI下一程：昇腾910C训出2850亿参数模型",
+      "summary": "中国电信12月发布2850亿参数Xing4.1-Preview，全程用8192颗昇腾910C预训练；DeepSeek开源昇腾平台DeepInfer推理代码，国产算力从追着适配走向原生共建。",
+      "laoma_take": "国产算力已有真实算例，找工作看昇腾适配与推理优化岗。",
+      "tags": [
+        "国产算力",
+        "昇腾",
+        "大模型"
+      ],
+      "topics": [],
+      "priority": "headline",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+      "source_name": "中国新闻网",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261229-3a58c4d21bab",
+      "date": "2026-12-29",
+      "category": "AI与前沿科技",
+      "title": "OpenAI拟明年对外销售自研AI芯片",
+      "summary": "《金融时报》报道，OpenAI计划明年通过定制模型、扩大广告业务和向第三方销售自研芯片增收，预计2027年广告收入可覆盖全球免费用户成本，并寻求万亿美元估值上市。",
+      "laoma_take": "芯片开放外销是信号，做AI编译与推理优化的工程师迎来新需求。",
+      "tags": [
+        "OpenAI",
+        "AI芯片",
+        "广告变现"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/048/782.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261229-248933ae672e",
+      "date": "2026-12-29",
+      "category": "赚钱与就业",
+      "title": "Anthropic算力账单9009亿美元，十个月收入增九倍",
+      "summary": "Anthropic招股书披露截至9月30日远期算力义务约9009亿美元；年化收入从2025年12月约90亿增至2026年10月约810亿美元，前三季调整后经营利润40.81亿美元。",
+      "laoma_take": "算力承诺逼近万亿而收入才八百亿，别只看AI估值看现金流。",
+      "tags": [
+        "Anthropic",
+        "算力成本",
+        "AI商业"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8254939.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261229-8315911ab08b",
+      "date": "2026-12-29",
+      "category": "赚钱与就业",
+      "title": "海洋工程装备订单同比增123%，占全球份额超八成",
+      "summary": "前三季度中国海洋工程装备新接订单金额同比增长123.3%，占全球份额超八成；海洋生产总值8.5万亿元、同比增4.9%；海牛Ⅲ号海试推进钻探水深至7742.5米。",
+      "laoma_take": "深海装备订单含金量高，工科博士可关注海洋装备材料与工艺岗。",
+      "tags": [
+        "海洋装备",
+        "深海工程",
+        "订单"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
+      "source_name": "中国新闻网",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261229-b3e474998f97",
+      "date": "2026-12-29",
+      "category": "赚钱与就业",
+      "title": "韩国大企业明年研发招聘收缩，IT业受AI冲击最深",
+      "summary": "韩国产技协调查500家企业：2027年人力RSI为99.0，大企业仅94.9，连续5年预期缩减；IT业人力RSI仅90.0垫底，但研发投资RSI达106.3。",
+      "laoma_take": "IT研发扩张而招聘收缩，AI转型期读博选岗要盯投资加码的细分。",
+      "tags": [
+        "韩国",
+        "研发招聘",
+        "AI转型"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/048/722.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261229-0beffc987bfc",
+      "date": "2026-12-29",
+      "category": "科研与毕业",
+      "title": "Springer-Nature因网络安全事件连续五天无法访问",
+      "summary": "Ars Technica报道，Springer-Nature自12月24日起全部期刊站点不可用五天，访问返回503，恢复时间未定，Nature与BioMed Central及Springer旗下期刊均受影响。",
+      "laoma_take": "查文献前先备份PDF，出版社集中托管一旦宕机你的综述就停摆。",
+      "tags": [
+        "Springer-Nature",
+        "网络安全",
+        "科研工具"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source_name": "Ars Technica",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261229-3b483c9d0e74",
+      "date": "2026-12-29",
+      "category": "科研与毕业",
+      "title": "科学家把霓虹脂鲤细胞做成激光器",
+      "summary": "研究团队在APL Photonics发文，用霓虹脂鲤细胞实现激光发射，延续此前孔雀羽毛生物激光腔的工作，利用周期纳米结构而非色素产生激光。",
+      "laoma_take": "生物结构当光学谐振腔是新路子，光子学博士值得跟踪这类交叉论文。",
+      "tags": [
+        "生物激光",
+        "仿生材料",
+        "光子学"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "source_name": "Ars Technica",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261229-edc2d1592278",
+      "date": "2026-12-29",
+      "category": "科研与毕业",
+      "title": "仁信新材定增3亿押注光学级PMMA项目",
+      "summary": "仁信新材拟简易程序定增不超3亿元，全部投入10万吨/年光学级PMMA树脂项目，项目总投资6.8亿元、建设周期3年；公司前三季度归母净利-1.31亿元、同比降508.77%。",
+      "laoma_take": "亏损仍投高端光学材料，高分子博士求职要看PMMA与光学膜产业链。",
+      "tags": [
+        "光学级PMMA",
+        "新材料",
+        "再融资"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8255771.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
     {
       "id": "20261228-f3e72b07bf65",
       "date": "2026-12-28",
@@ -1094,7 +1247,7 @@
       "source_url": "https://www.tmtpost.com/8246993.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-b06e559051a0",
@@ -1113,7 +1266,7 @@
       "source_url": "https://www.ithome.com/1/044/881.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-d73c0d92ef9f",
@@ -1134,7 +1287,7 @@
       "source_url": "https://www.tmtpost.com/8247253.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-dceb979cfcec",
@@ -1153,7 +1306,7 @@
       "source_url": "https://www.ithome.com/1/044/876.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-648142e0f8d2",
@@ -1172,7 +1325,7 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-9b7404d7dea9",
@@ -1191,7 +1344,7 @@
       "source_url": "https://www.ithome.com/1/044/883.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-cdba2bd83ad0",
@@ -1210,7 +1363,7 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261220-180dd28b1125",
@@ -2101,5 +2254,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-28T03:11:54+00:00"
+  "generated_at": "2026-12-28T23:32:58+00:00"
 }
