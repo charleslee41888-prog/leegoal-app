@@ -114,7 +114,10 @@ def prepare_news(item, today):
     ):
         raise ValueError("source_url must be an HTTP(S) article URL")
     day = parse_day(item.get("date"), "date")
-    return dict(item, category=category, topics=topics, archived=(today - day).days > 7)
+    cover_url = item.get("cover_url")
+    if cover_url is not None and not isinstance(cover_url, str):
+        raise ValueError("cover_url must be a string")
+    return dict(item, category=category, topics=topics, archived=(today - day).days > 7, **({"cover_url": cover_url.strip()} if isinstance(cover_url, str) and cover_url.strip() else {}))
 
 
 def build_news(data, today):
@@ -401,6 +404,8 @@ def main():
     parser.add_argument("--jobs", type=Path, default=ROOT / "data/jobs.json")
     parser.add_argument("--out", type=Path, default=HUB)
     parser.add_argument("--version-out", type=Path, default=VERSION)
+    parser.add_argument("--covers", type=Path, default=ROOT / "data/news_covers.json")
+    parser.add_argument("--fetch-covers", action="store_true", help="Fetch missing article cover images into --covers cache")
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--today", metavar="YYYY-MM-DD")
     parser.add_argument("--app-version")
@@ -420,6 +425,20 @@ def main():
             raise ValueError("app version must be a nonempty string")
 
         news = load_space(args.news, build_news, today)
+        if args.fetch_covers and not args.check:
+            from fetch_news_covers import fetch_covers_for_items
+            fetch_covers_for_items(news["items"], args.covers, max_items=40)
+        if args.covers.is_file():
+            try:
+                cover_cache = json.loads(args.covers.read_text(encoding="utf-8-sig"))
+                if isinstance(cover_cache, dict):
+                    for item in news["items"]:
+                        if not item.get("cover_url"):
+                            cached_cover = cover_cache.get(item["source_url"], "")
+                            if isinstance(cached_cover, str) and cached_cover.startswith(("http://", "https://")):
+                                item["cover_url"] = cached_cover
+            except ValueError:
+                pass
         promos = load_space(args.promos, build_promos, today)
         todos = load_todos(args.todos, today)
         jobs = load_jobs(args.jobs, today)
