@@ -1,6 +1,6 @@
 (function () {
   const APP_VERSION = "1.1.0";
-  const UI_VERSION = "1.3.1";
+  const UI_VERSION = "1.3.2";
   const CACHE_KEY = "leegoal_hub_cache_v1";
   const READ_KEY = "leegoal_read_v1";
   const SAVED_KEY = "leegoal_saved_v1";
@@ -30,6 +30,7 @@
   let promoFilter = "ACTIVE";
   let todoFilter = "OPEN";
   let jobFilter = "ALL";
+  let savedFilter = "ALL";
   let selectedIssue = null; // null = 始终跟随最新一期
 
   let readSet = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]"));
@@ -165,8 +166,18 @@
       headerTitle.textContent = "就业市场";
       headerSub.textContent = `在招 ${jobStats.active || 0} · 企业 ${byKind["企业研发"] || 0} · 国央企 ${byKind["国央企"] || 0} · 体制内 ${byKind["体制内"] || 0} · 往期 ${jobStats.history || 0}`;
     } else if (activeTab === "saved") {
+      const savedNews = (hubData?.news?.items || []).filter((x) => savedSet.has(`news:${x.id}`));
+      const savedPromos = (hubData?.promos?.items || []).filter((x) => savedSet.has(`promo:${x.id}`));
+      const total = savedNews.length + savedPromos.length;
       headerTitle.textContent = "收藏";
-      headerSub.textContent = `${savedSet.size} 条已收藏`;
+      if (savedFilter === "ALL") {
+        headerSub.textContent = `共 ${total} 条 · 新闻 ${savedNews.length} · 福利 ${savedPromos.length}`;
+      } else if (savedFilter === "PROMOS") {
+        headerSub.textContent = `福利 ${savedPromos.length} 条 · 共 ${total} 条`;
+      } else {
+        const cnt = savedNews.filter((x) => matchesNewsFilter(x, savedFilter)).length;
+        headerSub.textContent = `${NEWS_FILTER_LABELS[savedFilter] || savedFilter} ${cnt} 条 · 共 ${total} 条`;
+      }
     } else {
       headerTitle.textContent = "我的";
       headerSub.textContent = `壳 v${APP_VERSION} · 界面 v${UI_VERSION}`;
@@ -243,6 +254,17 @@
       ];
       filterBar.innerHTML = chips
         .map((c) => `<button class="chip ${todoFilter === c.id ? "active" : ""}" type="button" data-filter="${c.id}">${c.label}</button>`)
+        .join("");
+    } else if (activeTab === "saved") {
+      filterBar.classList.remove("hidden");
+      const chips = [
+        { id: "ALL", label: "全部" },
+        ...NEWS_CATEGORIES.map((c) => ({ id: c, label: NEWS_FILTER_LABELS[c] })),
+        ...NEWS_TOPICS.map((t) => ({ id: t, label: NEWS_FILTER_LABELS[t] || t })),
+        { id: "PROMOS", label: "福利" },
+      ];
+      filterBar.innerHTML = chips
+        .map((c) => `<button class="chip ${savedFilter === c.id ? "active" : ""}" type="button" data-filter="${esc(c.id)}">${esc(c.label)}</button>`)
         .join("");
     } else {
       filterBar.classList.add("hidden");
@@ -506,12 +528,39 @@
       return;
     }
     let html = "";
-    if (newsItems.length) {
-      html += `<div class="section-label"><span class="section-title"><span class="dot dot-accent"></span>收藏的新闻</span><span class="tabular">${newsItems.length} 条</span></div>`;
-      html += newsItems.map(newsCardHtml).join("");
+    if (savedFilter === "PROMOS") {
+      if (!promoItems.length) {
+        viewRoot.innerHTML = '<div class="empty-box">暂无收藏的福利。</div>';
+        return;
+      }
+      html += `<div class="section-label"><span class="section-title"><span class="dot"></span>福利</span><span class="tabular">${promoItems.length} 条</span></div>`;
+      html += promoItems.map(promoCardHtml).join("");
+      viewRoot.innerHTML = html;
+      return;
     }
+    if (savedFilter !== "ALL") {
+      const filtered = newsItems.filter((x) => matchesNewsFilter(x, savedFilter));
+      if (!filtered.length) {
+        viewRoot.innerHTML = `<div class="empty-box">「${esc(NEWS_FILTER_LABELS[savedFilter] || savedFilter)}」下暂无收藏的新闻。</div>`;
+        return;
+      }
+      html += `<div class="section-label"><span class="section-title"><span class="dot dot-accent"></span>${esc(NEWS_FILTER_LABELS[savedFilter] || savedFilter)}</span><span class="tabular">${filtered.length} 条</span></div>`;
+      html += filtered.map(newsCardHtml).join("");
+      viewRoot.innerHTML = html;
+      return;
+    }
+    const groupedCats = [...NEWS_CATEGORIES];
+    newsItems.forEach((x) => {
+      if (x.category && !groupedCats.includes(x.category)) groupedCats.push(x.category);
+    });
+    groupedCats.forEach((cat) => {
+      const group = newsItems.filter((x) => x.category === cat);
+      if (!group.length) return;
+      html += `<div class="section-label"><span class="section-title"><span class="dot dot-accent"></span>${esc(cat)}</span><span class="tabular">${group.length} 条</span></div>`;
+      html += group.map(newsCardHtml).join("");
+    });
     if (promoItems.length) {
-      html += `<div class="section-label"><span class="section-title"><span class="dot"></span>收藏的福利</span><span class="tabular">${promoItems.length} 条</span></div>`;
+      html += `<div class="section-label"><span class="section-title"><span class="dot"></span>福利</span><span class="tabular">${promoItems.length} 条</span></div>`;
       html += promoItems.map(promoCardHtml).join("");
     }
     viewRoot.innerHTML = html;
@@ -696,6 +745,7 @@
     else if (activeTab === "promos") promoFilter = btn.dataset.filter;
     else if (activeTab === "todos") todoFilter = btn.dataset.filter;
     else if (activeTab === "jobs") jobFilter = btn.dataset.filter;
+    else if (activeTab === "saved") savedFilter = btn.dataset.filter;
     render();
   });
 
