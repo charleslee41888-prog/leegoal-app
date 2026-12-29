@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:30:58.715115+08:00",
-  "latest_date": "2026-12-29",
+  "updated_at": "2026-12-30T07:30:58.734986+08:00",
+  "latest_date": "2026-12-30",
   "stats": {
-    "total": 115,
-    "active": 62,
-    "archived": 53,
+    "total": 123,
+    "active": 63,
+    "archived": 60,
     "by_category": {
-      "AI与前沿科技": 34,
-      "赚钱与就业": 43,
-      "科研与毕业": 38
+      "AI与前沿科技": 36,
+      "赚钱与就业": 46,
+      "科研与毕业": 41
     },
     "by_topic": {
       "国家政策": 10
     }
   },
   "dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -34,6 +35,158 @@
     "2026-12-14"
   ],
   "items": [
+    {
+      "id": "20261230-b560413d6a2c",
+      "date": "2026-12-30",
+      "category": "赚钱与就业",
+      "title": "前11月规上工业利润增14.8%，电子行业翻番",
+      "summary": "国家统计局数据显示，1至11月规模以上工业企业利润同比增长14.8%，电子行业利润同比增长1.0倍，拉动全部工业利润增长10个百分点；11月当月增速回落至4.9%。",
+      "laoma_take": "电子行业利润翻番靠的是算力与芯片需求，材料博士应主动对接这一轮需求。",
+      "tags": [
+        "工业利润",
+        "电子行业",
+        "AI需求"
+      ],
+      "topics": [],
+      "priority": "headline",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+      "source_name": "中国新闻网",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261230-069a91015a68",
+      "date": "2026-12-30",
+      "category": "AI与前沿科技",
+      "title": "受美AI模型访问限制，欧企转用Mistral与中国开源模型",
+      "summary": "据《商业内幕》报道，美国今夏限制外国公民访问Anthropic部分模型后，六家欧洲企业表示正将工作流迁移至Mistral开源权重模型，部分核心业务改用中国GLM-5.3。",
+      "laoma_take": "供应链随时可被一刀切断，做AI应用的博士也应给架构留退路。",
+      "tags": [
+        "AI模型",
+        "开源",
+        "供应链风险"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/049/389.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261230-fc93470eaacd",
+      "date": "2026-12-30",
+      "category": "AI与前沿科技",
+      "title": "谷歌AI芯片明年产量或追平英伟达，Meta租TPU",
+      "summary": "路透社称谷歌扩大自研AI芯片对外销售，明年新品产量预计与英伟达大致持平；Meta同意从谷歌与黑石合资的Crux AI租下2027年大部分TPU算力，谷歌与Meta未置评。",
+      "laoma_take": "算力不再只有CUDA一条路，做科研计算的博士值得研究TPU生态。",
+      "tags": [
+        "AI芯片",
+        "TPU",
+        "算力"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/049/442.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261230-c25c02f089b6",
+      "date": "2026-12-30",
+      "category": "赚钱与就业",
+      "title": "2026年国内AI：调用量增成本降，千余工具倒闭",
+      "summary": "月狐数据显示，截至12月初国内API全年调用量破3000T，11月国产大模型占Top10调用量88.9%；累计出现过7900多款AI工具，逾1700款关停，11月AI投资188亿元。",
+      "laoma_take": "AI工具平均存活不到一年，别追概念做应用，先把一个真实场景跑通再说。",
+      "tags": [
+        "AI产业",
+        "创业",
+        "投融资"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8255757.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261230-cb00b0f74b23",
+      "date": "2026-12-30",
+      "category": "赚钱与就业",
+      "title": "具身智能分层：顶尖算法百万年薪，数据采集时薪不足10元",
+      "summary": "报道称具身智能行业招聘平均年薪33.38万元、顶尖算法工程师年薪可达200万；包装在众包平台的人形机器人数据采集岗位时薪最低不到10元，从业者多为宝妈、待岗者。",
+      "laoma_take": "同一个赛道，决定你收入的不是努力，而是是否掌握算法与工程能力。",
+      "tags": [
+        "具身智能",
+        "就业",
+        "薪资分化"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8256603.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261230-48ae8dccf8a7",
+      "date": "2026-12-30",
+      "category": "科研与毕业",
+      "title": "AI智能体五周从零写出GPU混合DFT代码",
+      "summary": "研究团队用大语言模型智能体在约五周内从零写出C++与CUDA的LCAO-DFT程序Vibe-LCAO-DFT，无需人工读代码，结合PEXSI与GPU加速，可对千原子含金属界面做HSE06计算。",
+      "laoma_take": "别人五周出可跑千原子的第一性原理代码，你还在手写循环就落后了。",
+      "tags": [
+        "计算材料",
+        "DFT",
+        "AI编程"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.44744",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261230-64c7b5f75a08",
+      "date": "2026-12-30",
+      "category": "科研与毕业",
+      "title": "Mech-JEPA：从材料结构图像直接预测力学本构模型",
+      "summary": "研究将物理约束本构神经网络(CANN)的权重视为潜空间，改造JEPA架构，由材料异质结构图像直接预测描述该材料的CANN权重，无需逐个训练力学模型。",
+      "laoma_take": "新架构的价值在于省掉大量标注与训练，材料博士可把建模工作交给预测器。",
+      "tags": [
+        "机器学习",
+        "本构模型",
+        "材料计算"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.43734",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261230-7763b114a8a2",
+      "date": "2026-12-30",
+      "category": "科研与毕业",
+      "title": "LLM智能体做材料发现时陷于利用，探索指令改变结果",
+      "summary": "研究以Li10GeP2S12为起点搜索固态电解质，三款前沿模型在自主状态下提案贴近已知材料；明确探索指令后，11次扩散系数大幅提升中9次来自探索，交替指令使达标比例由4-18%升至34-43%。",
+      "laoma_take": "别让智能体只围着已知材料转，写清探索与利用指令，才能提高发现率。",
+      "tags": [
+        "LLM智能体",
+        "材料发现",
+        "固态电解质"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.43635",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
     {
       "id": "20261229-b8e7787a5cf9",
       "date": "2026-12-29",
@@ -1123,7 +1276,7 @@
       "source_url": "https://www.tmtpost.com/8248688.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261222-28335815d521",
@@ -1142,7 +1295,7 @@
       "source_url": "https://www.ithome.com/1/045/451.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/89c51385-ba00-4b93-9f59-bee914e52e7c.jpg?x-bce-process=image/format,f_auto"
     },
     {
@@ -1162,7 +1315,7 @@
       "source_url": "https://www.tmtpost.com/8247167.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/cc7ae1899ac6355c3b059afeb6460e4c_1797848321.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x2026/gravity/center/crop/!1440x2026&ext=.jpg"
     },
     {
@@ -1182,7 +1335,7 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261222-e10e40aa40a7",
@@ -1201,7 +1354,7 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-22/10752702.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261222-79cc0ee99ecb",
@@ -1220,7 +1373,7 @@
       "source_url": "https://arxiv.org/abs/2612.30066",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261222-7d4fe2082f3c",
@@ -1239,7 +1392,7 @@
       "source_url": "https://arxiv.org/abs/2612.29606",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261221-8285f9f93167",
@@ -2290,5 +2443,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-29T01:01:02+00:00"
+  "generated_at": "2026-12-29T23:32:47+00:00"
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T08:00:00+08:00",
-  "market_note": "今天 17 个关键词全跑完 488 条，没撞 wow 墙；和昨天 490 条重合 417 条（轮转只挪一位、同一批词），带博士标签 254 条占 52%，比昨天的 47% 回升。城市深圳 69、上海 63、北京 60、杭州 37、宁波 35 领跑，武汉 21、南京 15、成都 14；博士岗薪资 30-40k 最密，29-50k、25-35k、20-30k 紧随。两笔值得记：宁德时代开 30-50k·17薪招材料博士、张江实验室 20-40k 招 TCAD/第一性原理仿真；中部性价比在抬头——武汉东风商用车 29-45k 招电池热管理博士、合肥江淮实验室力仿真给 25-50k。宁波甬江实验室仍是几十个博后岗 29-50k 批量挂，博后供给还在放量。",
+  "updated_at": "2026-12-30T08:00:00+08:00",
+  "market_note": "今天 17 个关键词全跑完 501 条，没撞 wow 墙；和昨天 488 条重合 409 条，博士标签 248 条占 49.5%，比昨天的 52% 略降。城市还是深圳 73、上海 69、北京 61、杭州 40、宁波 34 领跑，武汉 19、成都 18、南京 15、长沙 11；博士岗薪资 30-40k 与 29-50k 各 17 条并列最密，25-35k 13 条、15-25k 12 条。央企国企博士岗在放量：兵器工业集团以 30-35k·16 薪在南京/成都/重庆/昆明四地同时挂「海内外博士」，中电系在长沙挂 AI+产业政策博士，杭钢、杭氧环保博士后站也在招。电池这边新面孔是卫蓝广州南沙电芯机理博士岗 20-35k、楚能武汉博士管培生 20-25k·15 薪；宁波甬江实验室仍以 15-25k 批量挂十几个博后岗，待遇比上周那批 29-50k 明显缩水。",
   "stats": {
-    "total": 50,
-    "active": 50,
+    "total": 56,
+    "active": 56,
     "history": 0,
     "by_kind": {
-      "企业研发": 33,
+      "企业研发": 37,
       "AI4S": 5,
-      "国央企": 9,
+      "国央企": 11,
       "体制内": 1,
       "教职": 0,
       "博后": 2
@@ -545,6 +545,70 @@
       "expired": false
     },
     {
+      "id": "jm-20261230-liepin-81085291",
+      "title": "博士管培生（电芯/材料/PACK开发）",
+      "org": "楚能新能源",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "武汉-江夏区",
+      "salary": "20-25k·15薪",
+      "note": "武汉江夏，博士管培生进电芯/材料/PACK 轮岗，20-25k·15 薪折年约 30-38 万；门槛博士+应届，中部电池厂扩产期的好样本。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1981085291.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261230-liepin-81424513",
+      "title": "博士研发工程师",
+      "org": "双环传动",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "嘉兴-桐乡",
+      "salary": "20-40k",
+      "note": "嘉兴桐乡齿轮龙头，博士研发 20-40k，CAE/力学仿真方向对口；长三角小城性价比高，民企节奏快，可当制造业仿真保底。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1981424513.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261230-liepin-83541251",
+      "title": "2-P4助理研究员:半导体器件设计与封装测试",
+      "org": "乾元实验室",
+      "kind": "企业研发",
+      "direction": "半导体/芯片",
+      "location": "杭州-西湖区",
+      "salary": "30-50k",
+      "note": "杭州乾元实验室（新型科研机构）器件设计与封装测试，30-50k 明显高于高校；博士应届，偏器件工艺，材料计算背景要补半导体基础。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1983541251.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261230-liepin-86163193",
+      "title": "电芯机理分析岗（应届博士）",
+      "org": "北京卫蓝新能源科技股份有限公司",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "广州-南沙区",
+      "salary": "20-35k",
+      "note": "固态电池头部玩家，电芯机理分析正对上你的界面电子转移/电化学计算；广州南沙 20-35k 中等偏上，固态路线风险与期权并存。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1986163193.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261223-liepin-86407525",
       "title": "AI+Science 算法博士后",
       "org": "之江实验室",
@@ -769,6 +833,38 @@
       "expired": false
     },
     {
+      "id": "jm-20261230-liepin-74768917",
+      "title": "工程师（海内外博士）",
+      "org": "中国兵器工业集团有限公司",
+      "kind": "国央企",
+      "direction": "其他",
+      "location": "南京-江宁区",
+      "salary": "30-35k·16薪",
+      "note": "兵器集团南京江宁，海内外博士 30-35k·16 薪，年包约 58-67 万；不卡专业方向，博士就能进，央企军工稳但保密约束多。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1974768917.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261230-liepin-81738639",
+      "title": "AI+产业政策研究博士",
+      "org": "中电工业互联网有限公司",
+      "kind": "国央企",
+      "direction": "其他",
+      "location": "长沙-岳麓区",
+      "salary": "15-25k",
+      "note": "长沙岳麓，中国电子旗下，AI+产业政策研究博士岗 15-25k；不坐实验台、走研究和政策线，钱少但长沙成本低、央企平台稳。",
+      "deadline": null,
+      "source_name": "猎聘",
+      "source_url": "https://www.liepin.com/job/1981738639.shtml",
+      "added": "2026-12-30",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261228-gwy-qingyuan2026",
       "title": "清远市事业单位2026年公开招聘博士研究生（57人）",
       "org": "清远市事业单位（广东）",
@@ -781,7 +877,7 @@
       "source_url": "https://gaoxiaojob.com/announcement/detail/455929.html",
       "note": "清远事业编一次招 57 名博士，力学/材料/化学/物理都在需求学科里，专业不限岗也有；12/29 起报名到 1/12，广东非一线，想进体制可看。",
       "added": "2026-12-28",
-      "days_left": 14,
+      "days_left": 13,
       "expired": false
     },
     {
@@ -817,5 +913,5 @@
       "expired": false
     }
   ],
-  "generated_at": "2026-12-28T23:32:58+00:00"
+  "generated_at": "2026-12-29T23:32:47+00:00"
 }
