@@ -52,7 +52,8 @@
         "source_url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
         "source_name": "中国新闻网",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://i2.chinanews.com.cn/simg/ypt/2026/261228/db5a1468-eef2-4ec1-8b6b-5619edcf62b6_zsite.jpeg"
       },
       {
         "id": "20261229-3a58c4d21bab",
@@ -90,7 +91,8 @@
         "source_url": "https://www.tmtpost.com/8254939.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/28/31c5bef53a7cf63db9534b64f881b7c9_1798425897_64e620e4.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x1189/gravity/center/crop/!1440x1189&ext=.png"
       },
       {
         "id": "20261229-8315911ab08b",
@@ -147,7 +149,8 @@
         "source_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
         "source_name": "Ars Technica",
         "lang": "en",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-640x448.jpg"
       },
       {
         "id": "20261229-3b483c9d0e74",
@@ -166,7 +169,8 @@
         "source_url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
         "source_name": "Ars Technica",
         "lang": "en",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-640x427.jpg"
       },
       {
         "id": "20261229-edc2d1592278",
@@ -185,7 +189,8 @@
         "source_url": "https://www.tmtpost.com/8255771.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/a4b12e288850929087555cd403733296_1798463609.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x682/gravity/center/crop/!1440x682&ext=.png"
       },
       {
         "id": "20261228-f3e72b07bf65",
@@ -828,7 +833,8 @@
         "source_url": "https://www.ithome.com/1/046/592.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/29619c3a-ed26-4364-be0d-dcc043e3c88c.jpg?x-bce-process=image/format,f_auto"
       },
       {
         "id": "20261224-ccb8cb4b9f11",
@@ -847,7 +853,8 @@
         "source_url": "https://www.ithome.com/1/046/614.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/c94a5fee-0c4d-4ba4-9f1c-126a2a5c5d8c.png"
       },
       {
         "id": "20261224-03809c0c20ba",
@@ -885,7 +892,8 @@
         "source_url": "https://www.tmtpost.com/8250658.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/735f628c6a9730cb4281fd94382d021c_1798024749.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x960&ext=.jpg"
       },
       {
         "id": "20261224-df7cb55065a5",
@@ -1020,7 +1028,8 @@
         "source_url": "https://www.tmtpost.com/8250249.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/23/9ada2409dbecd3ec9be4f6b66308044e_1797995693_3856ed93.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x310/gravity/center/crop/!1440x310&ext=.png"
       },
       {
         "id": "20261223-3a7fa7abd0d5",
@@ -1134,7 +1143,8 @@
         "source_url": "https://www.ithome.com/1/045/451.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/89c51385-ba00-4b93-9f59-bee914e52e7c.jpg?x-bce-process=image/format,f_auto"
       },
       {
         "id": "20261222-0a0b1102bba5",
@@ -1153,7 +1163,8 @@
         "source_url": "https://www.tmtpost.com/8247167.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": false
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/cc7ae1899ac6355c3b059afeb6460e4c_1797848321.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x2026/gravity/center/crop/!1440x2026&ext=.jpg"
       },
       {
         "id": "20261222-846c39904129",
@@ -1248,7 +1259,8 @@
         "source_url": "https://www.tmtpost.com/8246993.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": true
+        "archived": true,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/12d90c162fdcd22a5d676d7e2cd01e07_1797756295.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x1718/gravity/center/crop/!1440x1718&ext=.jpg"
       },
       {
         "id": "20261221-b06e559051a0",
@@ -1307,7 +1319,8 @@
         "source_url": "https://www.ithome.com/1/044/876.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": true
+        "archived": true,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2025/11/49e3c3c3-5ece-4eb9-bb3b-fc680292d666.png?x-bce-process=image/format,f_auto"
       },
       {
         "id": "20261221-648142e0f8d2",
@@ -1345,7 +1358,8 @@
         "source_url": "https://www.ithome.com/1/044/883.htm",
         "source_name": "IT之家",
         "lang": "zh",
-        "archived": true
+        "archived": true,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/9f89c11a-a465-4f5f-b511-45d2f5b1d6fd.png"
       },
       {
         "id": "20261221-cdba2bd83ad0",
@@ -1383,7 +1397,8 @@
         "source_url": "https://www.tmtpost.com/8246516.html",
         "source_name": "钛媒体",
         "lang": "zh",
-        "archived": true
+        "archived": true,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/9b6b01ffa8577de86d4af53282b8dadf_1797665117.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x810&ext=.png"
       },
       {
         "id": "20261220-31ff987f9959",
@@ -9491,5 +9506,5 @@
       }
     ]
   },
-  "generated_at": "2026-12-28T23:32:58+00:00"
+  "generated_at": "2026-12-29T00:31:04+00:00"
 }
