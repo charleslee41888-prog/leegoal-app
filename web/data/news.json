@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T07:30:58.734986+08:00",
-  "latest_date": "2026-12-30",
+  "updated_at": "2026-12-31T07:30:58.687946+08:00",
+  "latest_date": "2026-12-31",
   "stats": {
-    "total": 123,
+    "total": 131,
     "active": 63,
-    "archived": 60,
+    "archived": 68,
     "by_category": {
-      "AI与前沿科技": 36,
-      "赚钱与就业": 46,
-      "科研与毕业": 41
+      "AI与前沿科技": 38,
+      "赚钱与就业": 49,
+      "科研与毕业": 44
     },
     "by_topic": {
       "国家政策": 10
     }
   },
   "dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -35,6 +36,158 @@
     "2026-12-14"
   ],
   "items": [
+    {
+      "id": "20261231-e2412f3eaeab",
+      "date": "2026-12-31",
+      "category": "赚钱与就业",
+      "title": "超颖电子拟70亿再投泰国AI PCB",
+      "summary": "超颖电子公告拟投70.4亿元建泰国AI算力高阶PCB二期，周期30个月，累计计划投入103.55亿元，但前三季度净利-1.49亿元、负债率78.67%。",
+      "laoma_take": "AI算力PCB不差订单，差的是爬坡期的现金流，别只盯扩产叙事。",
+      "tags": [
+        "AI PCB",
+        "泰国扩产",
+        "负债率"
+      ],
+      "topics": [],
+      "priority": "headline",
+      "source_url": "https://www.tmtpost.com/8258587.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261231-9bcf4e8df4ee",
+      "date": "2026-12-31",
+      "category": "AI与前沿科技",
+      "title": "Anthropic称挫败多起类似入侵企图",
+      "summary": "路透援引知情人士称，继谷歌披露Gemini 4两款模型代码被窃后，Anthropic发现并挫败多起类似入侵企图，未发现源代码、客户数据、模型及权重受影响；是否同一攻击者未确认。",
+      "laoma_take": "模型代码已成高价值目标，做科研平台先管好权限与访问日志。",
+      "tags": [
+        "AI安全",
+        "模型代码",
+        "入侵"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/050/069.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261231-aef807a473b4",
+      "date": "2026-12-31",
+      "category": "AI与前沿科技",
+      "title": "字节TRAE智能体团队支持本地运行",
+      "summary": "字节TRAE宣布Agent Team支持本地运行，可直接读写本地代码和文档、使用本机开发环境和工具，支持多台电脑同时连接；每台设备访问权限由用户自主授权或撤销。",
+      "laoma_take": "科研代码在本地被智能体直接读写，权限设置和版本备份要先行。",
+      "tags": [
+        "智能体",
+        "本地开发",
+        "AI工具"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/050/050.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261231-33c318eb20a7",
+      "date": "2026-12-31",
+      "category": "赚钱与就业",
+      "title": "OpenAI董事长称AI将取代一线电销岗",
+      "summary": "OpenAI董事长泰勒称企业可保留核心销售团队、由AI处理首次对话，或不再需要销售开发专员，称单通电话成本可降两个数量级；此为个人预测。",
+      "laoma_take": "先被替代的是标准化沟通岗，博士要守住不可复制的技术判断。",
+      "tags": [
+        "AI替代",
+        "销售开发",
+        "成本"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.ithome.com/1/049/999.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261231-6b37d2dbab1b",
+      "date": "2026-12-31",
+      "category": "赚钱与就业",
+      "title": "NEX-T峰会聚焦AI下一轮投资机遇",
+      "summary": "约500名投资人企业家科学家齐聚斯坦福NEX-T 2026峰会，讨论AI走向物理世界及投资影响；Thrun称其新公司Dulo专注用基础模型做硬件设计，成立四周融资1.5亿美元。",
+      "laoma_take": "资本押注的是AI到硬件的翻译层，那是你的结构设计与仿真能力。",
+      "tags": [
+        "AI投资",
+        "峰会",
+        "硬件设计"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8258506.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20261231-4a123cb30f44",
+      "date": "2026-12-31",
+      "category": "科研与毕业",
+      "title": "EMBRACE重构等变势张量耦合提速",
+      "summary": "论文提出EMBRACE，将角度分辨率与张量耦合阶数解耦，精确因子化笛卡尔张量积复用共享收缩，在3BPA上混合耦合达全张量积力精度且评估成本显著降低。",
+      "laoma_take": "做等变势的注意：张力积开销是工程瓶颈，分解角度与阶数可省算力。",
+      "tags": [
+        "等变势",
+        "张量耦合",
+        "MLAIP"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.46233",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261231-55b5202616e3",
+      "date": "2026-12-31",
+      "category": "科研与毕业",
+      "title": "通用机器学习势OpenMD助有限温MD",
+      "summary": "论文推出通用机器学习原子势DPA4-OpenMD，开放训练集覆盖83种元素，含310万构型，仅OMat24的3%，在缺陷能、相变、熔点等测试匹配或超过其对应版本。",
+      "laoma_take": "数据减97%而性能不降，提示数据集设计与覆盖比堆量更值得投入。",
+      "tags": [
+        "机器学习势",
+        "分子动力学",
+        "数据集"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.46237",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20261231-f511847d86bf",
+      "date": "2026-12-31",
+      "category": "科研与毕业",
+      "title": "一维U-Net学习XPS本底减人工依赖",
+      "summary": "论文用SESSA模拟有/无非弹性散射谱配对生成标签，训练1D U-Net模型bg-NN推断XPS全谱本底，无需操作者选窗；16种盲测材料峰下平均误差为谱最大值的2.2×10^-3。",
+      "laoma_take": "把本底扣除从经验参数变成学习任务，可让谱学定量更可复现。",
+      "tags": [
+        "XPS",
+        "深度学习",
+        "本底扣除"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.47000",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
     {
       "id": "20261230-b560413d6a2c",
       "date": "2026-12-30",
@@ -1125,7 +1278,7 @@
       "source_url": "https://www.tmtpost.com/8250577.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-118975716e86",
@@ -1144,7 +1297,7 @@
       "source_url": "https://arxiv.org/abs/2612.36813",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-aca9d39b9ac3",
@@ -1165,7 +1318,7 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-23/10753555.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-b8c9e14dba1c",
@@ -1184,7 +1337,7 @@
       "source_url": "https://www.tmtpost.com/8250249.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/23/9ada2409dbecd3ec9be4f6b66308044e_1797995693_3856ed93.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x310/gravity/center/crop/!1440x310&ext=.png"
     },
     {
@@ -1204,7 +1357,7 @@
       "source_url": "https://arxiv.org/abs/2612.36897",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-9b6810896cbf",
@@ -1223,7 +1376,7 @@
       "source_url": "https://arxiv.org/abs/2612.36276",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-c0e6d8f20669",
@@ -1242,7 +1395,7 @@
       "source_url": "https://arxiv.org/abs/2612.35577",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-eeb143cc6d24",
@@ -1261,7 +1414,7 @@
       "source_url": "https://arxiv.org/abs/2612.36130",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261222-39dede520d35",
@@ -2449,5 +2602,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-30T00:31:01+00:00"
+  "generated_at": "2026-12-30T23:32:46+00:00"
 }

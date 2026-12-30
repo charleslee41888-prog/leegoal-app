@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T08:00:00+08:00",
-  "market_note": "今天 17 个关键词全跑完 501 条，没撞 wow 墙；和昨天 488 条重合 409 条，博士标签 248 条占 49.5%，比昨天的 52% 略降。城市还是深圳 73、上海 69、北京 61、杭州 40、宁波 34 领跑，武汉 19、成都 18、南京 15、长沙 11；博士岗薪资 30-40k 与 29-50k 各 17 条并列最密，25-35k 13 条、15-25k 12 条。央企国企博士岗在放量：兵器工业集团以 30-35k·16 薪在南京/成都/重庆/昆明四地同时挂「海内外博士」，中电系在长沙挂 AI+产业政策博士，杭钢、杭氧环保博士后站也在招。电池这边新面孔是卫蓝广州南沙电芯机理博士岗 20-35k、楚能武汉博士管培生 20-25k·15 薪；宁波甬江实验室仍以 15-25k 批量挂十几个博后岗，待遇比上周那批 29-50k 明显缩水。",
+  "updated_at": "2026-12-31T08:00:00+08:00",
+  "market_note": "今天 17 个关键词全跑完 494 条，全程没撞 wow 墙，比昨天 501 条略少、重合 427 条，只新增 67 条（其中博士仅 11 条），这套词池基本挖到了底。博士标签 230 条占 46.6%，比昨天 49.5% 再降。城市照旧是深圳 70、上海 67、北京 59、杭州 40、宁波 34、广州 31，武汉 19、成都 15、南京 15、长沙 12。博士岗薪资 29-50k 17 条居首（多为甬江实验室那批博后），15-25k 13 条、25-35k 12 条。新面孔里最扎眼的是武汉东风商用车一口气挂 4 个博士仿真岗 29-45k，另外常州天合储能、无锡拉普拉斯、广州视源也都挂了博士仿真/储能岗——中部和长三角二线在放仿真博士岗。",
   "stats": {
-    "total": 56,
-    "active": 56,
+    "total": 62,
+    "active": 62,
     "history": 0,
     "by_kind": {
-      "企业研发": 37,
+      "企业研发": 42,
       "AI4S": 5,
       "国央企": 11,
       "体制内": 1,
       "教职": 0,
-      "博后": 2
+      "博后": 3
     }
   },
   "items": [
@@ -609,6 +609,86 @@
       "expired": false
     },
     {
+      "id": "jm-20261231-liepin-84908349",
+      "title": "流动传热仿真AI高级研究员（博士）",
+      "org": "视源股份",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "广州-黄埔区",
+      "salary": "30-45k",
+      "note": "广州视源股份把 CFD 和 AI 绑一起招博士，30-45k 在仿真岗里算高；显示/家电行业，想走仿真+AI 路线的很对口。",
+      "source_url": "https://www.liepin.com/job/1984908349.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261231-liepin-85342099",
+      "title": "多体动力学仿真工程师（技术中心）",
+      "org": "东风商用车有限公司",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "武汉",
+      "salary": "29-45k",
+      "note": "武汉东风商用车技术中心，博士应届 29-45k，多体动力学是纯力学对口岗；车企稳定、中部生活成本低，想去武汉的值得看。",
+      "source_url": "https://www.liepin.com/job/1985342099.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261231-liepin-86562503",
+      "title": "储能系统工程师（校招·博士）",
+      "org": "江苏天合储能有限公司",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "常州-新北区",
+      "salary": "25-35k·15薪",
+      "note": "常州天合储能校招博士岗 25-35k·15薪，偏储能系统集成应用而非机理；长三角新能源大厂，比自己卷电芯实验轻松点。",
+      "source_url": "https://www.liepin.com/job/1986562503.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261231-liepin-86829199",
+      "title": "博士专项-电磁仿真高级工程师",
+      "org": "拉普拉斯新能源科技股份有限公司",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "无锡-锡山区",
+      "salary": "25-35k",
+      "note": "无锡光伏设备龙头，博士专项电磁仿真 25-35k，是设备端场仿真；和电池界面理论不直接对口，但仿真建模底子能迁移。",
+      "source_url": "https://www.liepin.com/job/1986829199.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20261231-liepin-87415059",
+      "title": "研发博士（正极材料）",
+      "org": "天赐材料",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "广州-黄埔区",
+      "salary": "20-30k·13薪",
+      "note": "电解液龙头天赐的正极材料研发博士，20-30k·13薪偏低；岗偏实验合成，纯计算背景转过去要补湿实验，作为保底样本。",
+      "source_url": "https://www.liepin.com/job/1987415059.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261223-liepin-86407525",
       "title": "AI+Science 算法博士后",
       "org": "之江实验室",
@@ -877,7 +957,7 @@
       "source_url": "https://gaoxiaojob.com/announcement/detail/455929.html",
       "note": "清远事业编一次招 57 名博士，力学/材料/化学/物理都在需求学科里，专业不限岗也有；12/29 起报名到 1/12，广东非一线，想进体制可看。",
       "added": "2026-12-28",
-      "days_left": 13,
+      "days_left": 12,
       "expired": false
     },
     {
@@ -911,7 +991,23 @@
       "added": "2026-12-25",
       "days_left": null,
       "expired": false
+    },
+    {
+      "id": "jm-20261231-liepin-81684975",
+      "title": "中科院博士后 AI4M 材料计算 AI",
+      "org": "深圳理工大学",
+      "kind": "博后",
+      "direction": "AI for Science",
+      "location": "深圳-光明区",
+      "salary": "25-40k",
+      "note": "深圳理工中科院联培博后，AI+材料计算 25-40k，和你的 MLIP/DESSP 路子最贴；博后当跳板钱不错，但要问清出站留任。",
+      "source_url": "https://www.liepin.com/job/1981684975.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2026-12-31",
+      "days_left": null,
+      "expired": false
     }
   ],
-  "generated_at": "2026-12-29T23:32:47+00:00"
+  "generated_at": "2026-12-30T23:32:46+00:00"
 }
