@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T08:00:00+08:00",
-  "market_note": "今天 17 个关键词全跑完 494 条，全程没撞 wow 墙，比昨天 501 条略少、重合 427 条，只新增 67 条（其中博士仅 11 条），这套词池基本挖到了底。博士标签 230 条占 46.6%，比昨天 49.5% 再降。城市照旧是深圳 70、上海 67、北京 59、杭州 40、宁波 34、广州 31，武汉 19、成都 15、南京 15、长沙 12。博士岗薪资 29-50k 17 条居首（多为甬江实验室那批博后），15-25k 13 条、25-35k 12 条。新面孔里最扎眼的是武汉东风商用车一口气挂 4 个博士仿真岗 29-45k，另外常州天合储能、无锡拉普拉斯、广州视源也都挂了博士仿真/储能岗——中部和长三角二线在放仿真博士岗。",
+  "updated_at": "2027-01-01T08:00:00+08:00",
+  "market_note": "今天 17 个词全跑完 483 条，全程没撞 wow 墙，比昨天 494 条略少，重合 405 条、新面孔 78 条（其中博士 24 条），这套词池基本见底了。博士标签 226 条占 46.8%，和昨天 46.6% 几乎持平；城市深圳 74、上海 58、北京 58、杭州 38、宁波 35、广州 30，武汉 20、成都 17、长沙 13。博士岗薪资 25-35k 16 条、甬江实验室 29-50k 那批 16 条、15-25k 14 条居前。新亮点是字节跳动挂出「高通量系统工程师 - AI for Science」30-60k·15薪、自动化所 AI+材料科学助研，大厂和院所开始按硕士价招高通量计算的人；企业端国轩补招机械类博士、湖南航天镁合金博士岗、株洲宏工博士校招，中部 25-40k 的研发博士岗明显变多。",
   "stats": {
-    "total": 62,
-    "active": 62,
+    "total": 68,
+    "active": 68,
     "history": 0,
     "by_kind": {
-      "企业研发": 42,
-      "AI4S": 5,
-      "国央企": 11,
+      "企业研发": 45,
+      "AI4S": 7,
+      "国央企": 12,
       "体制内": 1,
       "教职": 0,
       "博后": 3
@@ -689,6 +689,54 @@
       "expired": false
     },
     {
+      "id": "jm-20270101-liepin-82125511",
+      "title": "博士（机械类）(J15313)",
+      "org": "国轩高科",
+      "kind": "企业研发",
+      "direction": "CAE/力学仿真",
+      "location": "合肥-包河区",
+      "salary": "18-26k·13薪",
+      "note": "电池龙头的机械类博士岗，偏结构/热管理仿真，合肥 18-26k·13薪不算高，但国轩同时在招材料计算专家，可一起投。",
+      "source_url": "https://www.liepin.com/job/1982125511.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20270101-liepin-83718199",
+      "title": "器件研发工程师（2027博士）",
+      "org": "深圳方正微电子有限公司",
+      "kind": "企业研发",
+      "direction": "半导体/芯片",
+      "location": "深圳",
+      "salary": "30-40k·15薪",
+      "note": "深圳国资背景的功率器件厂，2027 届博士器件研发 30-40k·15薪；做功率半导体工艺与器件仿真，待遇给得实在。",
+      "source_url": "https://www.liepin.com/job/1983718199.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20270101-liepin-86504661",
+      "title": "2027届宏硕校招—研发技术类（博士）",
+      "org": "宏工科技",
+      "kind": "企业研发",
+      "direction": "电池/新能源",
+      "location": "株洲-天元区",
+      "salary": "25-40k",
+      "note": "锂电材料自动化设备商宏工的博士校招，株洲 25-40k，做粉体物料系统或结构仿真；离怀化近，湖南方向可留意。",
+      "source_url": "https://www.liepin.com/job/1986504661.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261223-liepin-86407525",
       "title": "AI+Science 算法博士后",
       "org": "之江实验室",
@@ -765,6 +813,38 @@
       "source_name": "猎聘",
       "source_url": "https://www.liepin.com/job/1983569371.shtml",
       "added": "2026-12-27",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20270101-liepin-84964541",
+      "title": "高通量系统工程师 - AI for Science",
+      "org": "字节跳动",
+      "kind": "AI4S",
+      "direction": "AI for Science",
+      "location": "深圳-南山区",
+      "salary": "30-60k·15薪",
+      "note": "大厂少见的 AI4S 岗，高通量计算/分子动力学方向 30-60k·15薪，硕士起投，MLIP 背景吃香，值得试水。",
+      "source_url": "https://www.liepin.com/job/1984964541.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
+      "days_left": null,
+      "expired": false
+    },
+    {
+      "id": "jm-20270101-liepin-87448371",
+      "title": "AI+材料科学助理研究员(J10653)",
+      "org": "中科院自动化研究所",
+      "kind": "AI4S",
+      "direction": "AI for Science",
+      "location": "北京-海淀区",
+      "salary": "20-27k",
+      "note": "自动化所 AI+材料科学助研，第一性原理加材料数据方向，北京 20-27k；平台硬，适合当 AI4S 履历的跳板。",
+      "source_url": "https://www.liepin.com/job/1987448371.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
       "days_left": null,
       "expired": false
     },
@@ -945,6 +1025,22 @@
       "expired": false
     },
     {
+      "id": "jm-20270101-liepin-85003111",
+      "title": "镁合金材料研究岗（博士）",
+      "org": "湖南航天有限责任公司",
+      "kind": "国央企",
+      "direction": "材料/化工",
+      "location": "长沙-岳麓区",
+      "salary": "15-18k",
+      "note": "航天科工旗下湖南航天，镁合金材料研究博士岗，长沙 15-18k 偏稳不高，家在湖南又想进体制内可以看看。",
+      "source_url": "https://www.liepin.com/job/1985003111.shtml",
+      "deadline": null,
+      "source_name": "猎聘",
+      "added": "2027-01-01",
+      "days_left": null,
+      "expired": false
+    },
+    {
       "id": "jm-20261228-gwy-qingyuan2026",
       "title": "清远市事业单位2026年公开招聘博士研究生（57人）",
       "org": "清远市事业单位（广东）",
@@ -957,7 +1053,7 @@
       "source_url": "https://gaoxiaojob.com/announcement/detail/455929.html",
       "note": "清远事业编一次招 57 名博士，力学/材料/化学/物理都在需求学科里，专业不限岗也有；12/29 起报名到 1/12，广东非一线，想进体制可看。",
       "added": "2026-12-28",
-      "days_left": 12,
+      "days_left": 11,
       "expired": false
     },
     {
@@ -1009,5 +1105,5 @@
       "expired": false
     }
   ],
-  "generated_at": "2026-12-30T23:32:46+00:00"
+  "generated_at": "2026-12-31T23:32:53+00:00"
 }

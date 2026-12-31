@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T07:30:58.687946+08:00",
-  "latest_date": "2026-12-31",
+  "updated_at": "2027-01-01T07:30:58.924713+08:00",
+  "latest_date": "2027-01-01",
   "stats": {
-    "total": 131,
+    "total": 139,
     "active": 63,
-    "archived": 68,
+    "archived": 76,
     "by_category": {
-      "AI与前沿科技": 38,
-      "赚钱与就业": 49,
-      "科研与毕业": 44
+      "AI与前沿科技": 40,
+      "赚钱与就业": 52,
+      "科研与毕业": 47
     },
     "by_topic": {
       "国家政策": 10
     }
   },
   "dates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -36,6 +37,158 @@
     "2026-12-14"
   ],
   "items": [
+    {
+      "id": "20270101-12165b50813f",
+      "date": "2027-01-01",
+      "category": "赚钱与就业",
+      "title": "高端光模块出口增速超100倍",
+      "summary": "央视财经称，武汉龙头企业800G及以上光模块出口同比增超100倍；华工科技一季度海外销售额同比增13974%，800G以上月产能超60万只。",
+      "laoma_take": "光模块出口已进入爆发期，800G以上高端产品是芯片通信岗的硬通货。",
+      "tags": [
+        "光模块",
+        "出口",
+        "AI算力"
+      ],
+      "topics": [],
+      "priority": "headline",
+      "source_url": "https://www.ithome.com/1/050/652.htm",
+      "source_name": "IT之家",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20270101-329f1ecc3f45",
+      "date": "2027-01-01",
+      "category": "AI与前沿科技",
+      "title": "AI算力瓶颈转向数据中心网络",
+      "summary": "IDC报告称2026年三季度全球交换机收入223亿美元、同比增51.4%，数据中心部分153亿美元、增73%，其中800G端口收入占数据中心交换机市场47%；1.6T端口首季出货超100万个。",
+      "laoma_take": "GPU集群东西向流量暴涨，网络与交换芯片才是下一波确定性工程岗。",
+      "tags": [
+        "数据中心网络",
+        "交换机",
+        "AI基建"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8259245.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20270101-afa5e83a0211",
+      "date": "2027-01-01",
+      "category": "AI与前沿科技",
+      "title": "AI手机年末收放：豆包下线智能体",
+      "summary": "2026年12月14日豆包手机助手下线系统级智能体服务，涉及努比亚M153与NaviX Ultra；次日苹果iOS 27.3等更新在华接入阿里千问，但新一代Siri AI未纳入。",
+      "laoma_take": "手机智能体卡在授权与成本，不是模型能力，做系统调度岗要盯协议。",
+      "tags": [
+        "AI手机",
+        "智能体",
+        "系统"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8258620.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20270101-0be649371dc8",
+      "date": "2027-01-01",
+      "category": "赚钱与就业",
+      "title": "金海高科签31.61亿算力合同",
+      "summary": "金海高科全资子公司杭州金海签两份算力合同合计约31.61亿元，期限均60个月，A公司合同约27.42亿元、规模约17000P；公司6月更换实控人后涉足AIDC。",
+      "laoma_take": "跨界算力租赁的订单含金量，要看交付验收能否兑现。",
+      "tags": [
+        "算力租赁",
+        "订单",
+        "AIDC"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.tmtpost.com/8259607.html",
+      "source_name": "钛媒体",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20270101-cd111c1672a1",
+      "date": "2027-01-01",
+      "category": "赚钱与就业",
+      "title": "山东机器人转向钢厂港口作业",
+      "summary": "山东机器人从演示转向真实岗位：山钢高炉四足巡检机器人将全线检测从近两小时缩至约50分钟，测温误差降至±0.5℃内；舍弗勒太仓工厂5台人形机器人参与料箱搬运与装配。",
+      "laoma_take": "能进高炉、上码头的机器人工程岗，比进发布会做展示的更值钱。",
+      "tags": [
+        "机器人",
+        "工业落地",
+        "岗位"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
+      "source_name": "中国新闻网",
+      "lang": "zh",
+      "archived": false
+    },
+    {
+      "id": "20270101-6f09d5c37321",
+      "date": "2027-01-01",
+      "category": "科研与毕业",
+      "title": "MagLM大模型预测磁性并逆向设计",
+      "summary": "arXiv的MagLM基于开放权重大模型，用22597条观测-性能记录评估，其中多任务微调使MAE较预训练模型降63.6-95.4%；居里温度MAE 83.15K，饱和磁化强度22.13 A·m²/kg。",
+      "laoma_take": "磁性材料数据少，多任务微调比硬塞结构信息更见效，值得复现。",
+      "tags": [
+        "大模型",
+        "磁性材料",
+        "逆向设计"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.47541",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20270101-e1200f4444a1",
+      "date": "2027-01-01",
+      "category": "科研与毕业",
+      "title": "论文提出材料模拟智能体评测基准",
+      "summary": "arXiv论文构建计算凝聚态物理与材料科学智能体基准，衡量其计算电子能带结构与声子频率的准确性与效率，并提供领域技能与可执行工作流；文中称准确度已较高，效率仍待改进。",
+      "laoma_take": "别拿能者居之糊弄：智能体算能带还行，效率不够就上不了前沿材料模拟。",
+      "tags": [
+        "智能体",
+        "材料模拟",
+        "基准"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.47202",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
+    {
+      "id": "20270101-e87fd754b5aa",
+      "date": "2027-01-01",
+      "category": "科研与毕业",
+      "title": "MACE-Field模拟PbZrO3应变滞后",
+      "summary": "arXiv研究以含结构依赖玻恩有效电荷的MACE-Field机器学习势做分子动力学，在400K、-3%至+3%双轴应变下考察PbZrO3反铁电-铁电转换，-1%应变出现非极性倾斜相与双滞回线。",
+      "laoma_take": "机器学习势加电场第一性原理，是做铁电存储相变方向的实用组合。",
+      "tags": [
+        "机器学习势",
+        "铁电",
+        "分子动力学"
+      ],
+      "topics": [],
+      "priority": "pick",
+      "source_url": "https://arxiv.org/abs/2612.47636",
+      "source_name": "arXiv",
+      "lang": "en",
+      "archived": false
+    },
     {
       "id": "20261231-e2412f3eaeab",
       "date": "2026-12-31",
@@ -1127,7 +1280,7 @@
       "source_url": "https://www.ithome.com/1/046/619.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261224-ac61ac2f2684",
@@ -1146,7 +1299,7 @@
       "source_url": "https://www.ithome.com/1/046/592.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/29619c3a-ed26-4364-be0d-dcc043e3c88c.jpg?x-bce-process=image/format,f_auto"
     },
     {
@@ -1166,7 +1319,7 @@
       "source_url": "https://www.ithome.com/1/046/614.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/c94a5fee-0c4d-4ba4-9f1c-126a2a5c5d8c.png"
     },
     {
@@ -1186,7 +1339,7 @@
       "source_url": "https://www.ithome.com/1/046/613.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261224-21ac0746ed70",
@@ -1205,7 +1358,7 @@
       "source_url": "https://www.tmtpost.com/8250658.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/735f628c6a9730cb4281fd94382d021c_1798024749.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x960&ext=.jpg"
     },
     {
@@ -1225,7 +1378,7 @@
       "source_url": "https://www.ithome.com/1/046/578.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261224-ac40cb487dcb",
@@ -1244,7 +1397,7 @@
       "source_url": "https://arxiv.org/abs/2607.21726",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261224-af5471020367",
@@ -1263,7 +1416,7 @@
       "source_url": "https://arxiv.org/abs/2607.16783",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261223-efdd9a1bceae",
@@ -2606,5 +2759,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-31T00:31:03+00:00"
+  "generated_at": "2026-12-31T23:32:53+00:00"
 }
