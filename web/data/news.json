@@ -54,7 +54,8 @@
       "source_url": "https://www.ithome.com/1/050/652.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": false,
+      "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/495f3335-2639-4b1b-9e19-b10cc2fcf054.jpg"
     },
     {
       "id": "20270101-329f1ecc3f45",
@@ -73,7 +74,8 @@
       "source_url": "https://www.tmtpost.com/8259245.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false
+      "archived": false,
+      "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/6e5aa95e50e744955203e8d442b7b149_1798704787.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x810&ext=.png"
     },
     {
       "id": "20270101-afa5e83a0211",
@@ -130,7 +132,8 @@
       "source_url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
       "source_name": "中国新闻网",
       "lang": "zh",
-      "archived": false
+      "archived": false,
+      "cover_url": "https://i2.chinanews.com.cn/simg/ypt/2026/261231/da90ec39-0f8b-4640-afeb-a07e7607a850_zsite.JPG"
     },
     {
       "id": "20270101-6f09d5c37321",
@@ -2759,5 +2762,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-31T23:32:53+00:00"
+  "generated_at": "2027-01-01T00:30:59+00:00"
 }
