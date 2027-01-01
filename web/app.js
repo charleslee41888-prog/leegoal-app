@@ -1,6 +1,6 @@
 (function () {
   const APP_VERSION = "1.1.0";
-  const UI_VERSION = "1.4.0";
+  const UI_VERSION = "1.4.1";
 
   // Legacy keys preserved intact
   const CACHE_KEY = "leegoal_hub_cache_v1";
@@ -399,7 +399,9 @@
       const jobStats = hubData?.jobs?.stats || {};
       const tracked = Object.keys(jobStatusMap).filter((k) => jobStatusMap[k]).length;
       headerTitle.textContent = "就业市场";
-      headerSub.textContent = `在招 ${jobStats.active || 0} · 跟进 ${tracked} · 往期 ${jobStats.history || 0}`;
+      const today = jobDay();
+      const count = (hubData?.jobs?.items || []).filter(x => !x.expired && x.added === today).length;
+      headerSub.textContent = `今日新增 ${count} · 在招 ${jobStats.active || 0} · 已跟进 ${tracked}`;
     } else if (activeTab === "saved") {
       const nCnt = (hubData?.news?.items || []).filter((x) => savedSet.has(`news:${x.id}`)).length;
       const pCnt = (hubData?.promos?.items || []).filter((x) => savedSet.has(`promo:${x.id}`)).length;
@@ -474,6 +476,8 @@
       filterBar.classList.remove("hidden");
       const chips = [
         { id: "ALL", label: "全部" },
+        { id: "TODAY", label: "今日新增" },
+        { id: "WEEK", label: "近7天新增" },
         { id: "TRACKED", label: "已跟进" },
         { id: "企业研发", label: "企业研发" },
         { id: "国央企", label: "国央企" },
@@ -814,6 +818,11 @@
     return "badge-neutral";
   }
 
+  // added is a Beijing calendar date, not the time of the last news sync.
+  function jobDay(offset = 0) {
+    return new Date(Date.now() + (8 + 24 * offset) * 3600000).toISOString().slice(0, 10);
+  }
+
   function jobDeadlineText(item) {
     if (!item.deadline) return "长期";
     if (item.expired) return "已截止";
@@ -840,6 +849,7 @@
       <article class="card job-card ${item.expired || isRead || status === "dropped" ? "is-read" : ""}">
         <div class="card-meta">
           <div class="badges">
+            ${!item.expired && item.added === jobDay() ? '<span class="badge job-new">NEW</span>' : ""}
             <span class="badge ${jobKindBadge(item.kind)}">${esc(item.kind)}</span>
             <span class="badge badge-neutral">${esc(item.direction)}</span>
             ${statusMeta ? `<span class="badge ${statusMeta.cls}">${statusMeta.text}</span>` : ""}
@@ -849,6 +859,7 @@
         <h3 class="card-title">
           <a href="${esc(item.source_url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a>
         </h3>
+        ${item.added ? `<div class="date-text">${esc(item.added)} 收录</div>` : ""}
         <div class="job-kv">
           <div class="kv-full"><span class="kv-label">公司：</span><span class="kv-val ${orgText === "未知" ? "is-unknown" : ""}">${esc(orgText)}</span></div>
           <div><span class="kv-label">地点：</span><span class="kv-val ${locText === "未知" ? "is-unknown" : ""}">${esc(locText)}</span></div>
@@ -883,7 +894,11 @@
     const note = hubData?.jobs?.market_note || "";
 
     let list;
+    const today = jobDay();
+    const weekStart = jobDay(-6);
     if (jobFilter === "ALL") list = active;
+    else if (jobFilter === "TODAY") list = active.filter(x => x.added === today);
+    else if (jobFilter === "WEEK") list = active.filter(x => x.added >= weekStart && x.added <= today);
     else if (jobFilter === "已截止") list = history;
     else if (jobFilter === "TRACKED") list = allItems.filter((x) => Boolean(jobStatusMap[x.id]));
     else list = active.filter((x) => x.kind === jobFilter);
@@ -893,13 +908,16 @@
       return matchesQuery([x.title, x.org, x.location, x.kind, x.direction, x.salary, x.note, x.source_name], q);
     });
 
-    let html = !q && note ? `<div class="note-block market-note"><strong>行情观察：</strong>${esc(note)}</div>` : "";
+    const updated = formatLocalTime(hubData.jobs.updated_at);
+    let html = `<div class="jobs-update">岗位更新 ${esc(updated)} · 往期 ${history.length}</div>`;
+    html += !q && note ? `<div class="note-block market-note"><strong>行情观察：</strong>${esc(note)}</div>` : "";
     if (!list.length) {
-      html += `<div class="empty-box">${jobFilter === "TRACKED" ? "暂无已标记跟进状态的岗位。" : jobFilter === "已截止" ? "暂无往期岗位。" : q ? `没有找到与「${esc(q)}」相关的岗位。` : "当前筛选下暂无在招岗位。"}</div>`;
+      html += `<div class="empty-box">${jobFilter === "TRACKED" ? "暂无已标记跟进状态的岗位。" : jobFilter === "已截止" ? "暂无往期岗位。" : q ? `没有找到与「${esc(q)}」相关的岗位。` : jobFilter === "TODAY" ? "今日暂无符合条件的新增岗位，试试「近7天新增」。" : jobFilter === "WEEK" ? "近7天暂无符合条件的新增岗位。" : "当前筛选下暂无在招岗位。"}</div>`;
       viewRoot.innerHTML = html;
       return;
     }
     const limit = visibleLimits.jobs;
+    list.sort((a, b) => String(b.added || "").localeCompare(String(a.added || "")));
     html += list.slice(0, limit).map(jobCardHtml).join("");
     if (list.length > limit) {
       html += `<button class="load-more-btn" type="button" data-act="load-more" data-tab="jobs">加载更多（剩余 ${list.length - limit} 条）</button>`;

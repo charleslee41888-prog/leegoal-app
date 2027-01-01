@@ -1,9 +1,9 @@
-const CACHE_NAME = "leegoal-shell-v19";
+const CACHE_NAME = "leegoal-shell-v20";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
-  "./styles.css",
-  "./app.js",
+  "./styles.css?v=1.4.1",
+  "./app.js?v=1.4.1",
   "./manifest.webmanifest"
 ];
 const DATA_FILES = [

@@ -1,0 +1,55 @@
+// Run with Node and playwright-core, against web/ served locally or a deployed URL.
+const { chromium } = require('playwright-core');
+const assert = require('node:assert/strict');
+(async () => {
+  const browser = await chromium.launch({channel: 'chrome'});
+  try {
+    const page = await browser.newPage({viewport: {width: 375, height: 812}, timezoneId: 'UTC', serviceWorkers: 'block'});
+    page.setDefaultTimeout(6000);
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    const response = page.waitForResponse(r => r.url().includes('/data/jobs.json'));
+    await page.goto(process.argv[2] || 'http://127.0.0.1:18954/', {waitUntil: 'domcontentloaded'});
+    const data = await (await response).json();
+    const active = data.items.filter(x => !x.expired).sort((a,b) => (b.added || '').localeCompare(a.added || ''));
+    const latest = active[0].added;
+    const midnight = Date.parse(`${latest}T00:05:00+08:00`);
+    const weekStart = new Date(Date.parse(latest) - 6 * 86400000).toISOString().slice(0,10);
+    await page.clock.setFixedTime(new Date(midnight));
+    await page.locator('.nav-item[data-tab=jobs]').click();
+    const cards = page.locator('.job-card');
+    const ids = () => page.locator('.job-card select').evaluateAll(xs => xs.map(x => x.dataset.id));
+    await cards.first().waitFor();
+    const first = await ids();
+    console.log('first',first[0], 'expected',active[0].id);
+    assert.deepEqual(first, active.slice(0,20).map(x=>x.id));
+    const chip = key => page.locator(`.chip[data-filter="${key}"]`).click();
+    const today = active.filter(x=>x.added===latest);
+    assert.ok(today.length);
+    assert.match(await page.locator('#header-sub').innerText(), new RegExp(`今日新增 ${today.length}.*在招 ${active.length}`));
+    assert.ok((await page.locator('.jobs-update').innerText()).includes(new Date(data.updated_at).toISOString().slice(0,10)));
+    await chip('TODAY');
+    assert.deepEqual(await ids(), today.slice(0,20).map(x=>x.id));
+    assert.equal(await page.locator('.job-new').count(),Math.min(20,today.length));
+    await cards.first().locator('[data-act=save]').click();
+    await cards.first().locator('select').selectOption('applied');
+    await chip('TRACKED');
+    assert.deepEqual(await ids(),[today[0].id]);
+    assert.equal(await cards.first().locator('[data-act=save].on').count(),1);
+    await chip('WEEK');
+    while(await page.locator('.load-more-btn').count()) await page.locator('.load-more-btn').click();
+    const week = active.filter(x=>x.added>=weekStart && x.added<=latest);
+    assert.deepEqual(await ids(),week.map(x=>x.id));
+    await chip('国央企');
+    assert.deepEqual(await ids(),active.filter(x=>x.kind==='国央企').slice(0,20).map(x=>x.id));
+    await page.clock.setFixedTime(new Date(midnight + 86400000));
+    await chip('ALL');
+    assert.equal(await page.locator('.job-new').count(),0);
+    await chip('TODAY');
+    assert.equal(await cards.count(),0);
+    assert.match(await page.locator('.empty-box').innerText(),/今日/);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.deepEqual(errors,[]);
+    console.log('OK', today.length,week.length,active.length);
+  } finally { await browser.close(); }
+})();

@@ -537,6 +537,13 @@ html, body {
   font-variant-numeric: tabular-nums;
 }
 
+.jobs-update {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin: 2px 0 10px;
+}
+.badge.job-new { color: #fff; background: #067455; font-weight: 700; }
+
 .market-note {
   margin-bottom: 16px;
 }
