@@ -1,22 +1,23 @@
 {
   "schema_version": 1,
   "news": {
-    "updated_at": "2027-01-01T07:30:58.924713+08:00",
-    "latest_date": "2027-01-01",
+    "updated_at": "2027-01-02T09:40:00.829330+08:00",
+    "latest_date": "2027-01-02",
     "stats": {
-      "total": 139,
-      "active": 55,
+      "total": 147,
+      "active": 63,
       "archived": 84,
       "by_category": {
-        "AI与前沿科技": 40,
-        "赚钱与就业": 52,
-        "科研与毕业": 47
+        "AI与前沿科技": 42,
+        "赚钱与就业": 56,
+        "科研与毕业": 49
       },
       "by_topic": {
         "国家政策": 10
       }
     },
     "dates": [
+      "2027-01-02",
       "2027-01-01",
       "2026-12-31",
       "2026-12-30",
@@ -38,6 +39,162 @@
       "2026-12-14"
     ],
     "items": [
+      {
+        "id": "20270102-1dfa03e081e4",
+        "date": "2027-01-02",
+        "category": "AI与前沿科技",
+        "title": "Grok 5发布：22万GPU训练11天，工程评测领先",
+        "summary": "xAI发布1.8万亿参数Grok 5，用22万张英伟达GPU、11天完成预训练；第三方综合智能指数60分列第三，长周期工程基准SWE-Marathon得分85%。",
+        "laoma_take": "算力换工程质量的路子成立，但纯推理HLE仅60.2%，偏科明显。",
+        "tags": [
+          "Grok 5",
+          "大模型",
+          "xAI"
+        ],
+        "topics": [],
+        "priority": "headline",
+        "source_url": "https://www.tmtpost.com/8260199.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false,
+        "cover_url": "https://images.tmtpost.com/uploads/images/2027/01/9a9eb31a4fd3c3d205f99468071933de_1798851960.jpg?imageMogr2/auto-orient/strip/interlace/1/quality/85/thumbnail/1440x615&ext=.jpg"
+      },
+      {
+        "id": "20270102-e06c6d675e42",
+        "date": "2027-01-02",
+        "category": "AI与前沿科技",
+        "title": "Grok 5一次会话调动2.9万Agent写450万行代码",
+        "summary": "演示中Grok 5调动2.9万个智能体、生成450万行代码，把曼哈顿4.5万栋建筑与地铁系统搬进浏览器；专业知识工作评测AA-Briefcase第一，单任务成本约为Claude的27%。",
+        "laoma_take": "Agent协作规模是亮点，但自建基准成绩别太当真。",
+        "tags": [
+          "AI智能体",
+          "Grok 5",
+          "代码生成"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8259885.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20270102-3d7c2fa9f81b",
+        "date": "2027-01-02",
+        "category": "赚钱与就业",
+        "title": "汤臣倍健年内科技投资超7亿，认购月之暗面F轮",
+        "summary": "汤臣倍健以7000万元认购月之暗面F轮股份，累计投资约1.75亿元；年内科技投资及基金认缴规模超7亿元，涉及大模型、推理芯片与光电子芯片。",
+        "laoma_take": "主业承压转向AI投资，注意与实控人亲属关联交易风险。",
+        "tags": [
+          "产业资本",
+          "大模型投资",
+          "汤臣倍健"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.tmtpost.com/8259641.html",
+        "source_name": "钛媒体",
+        "lang": "zh",
+        "archived": false
+      },
+      {
+        "id": "20270102-5afbf5b47ea3",
+        "date": "2027-01-02",
+        "category": "赚钱与就业",
+        "title": "AI普及反推高律所需求，美国私营律所就业创40年新高",
+        "summary": "美国私营律所从业人数近115万，同比增逾2%；2026年前9个月前200律所营收增逾12%，计费工时增近5%，AI数据中心融资与版权诉讼成增量业务。",
+        "laoma_take": "AI造出合规与诉讼需求，但约三分之一大所拟减少暑期实习招聘。",
+        "tags": [
+          "律师就业",
+          "AI合规",
+          "法律服务"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/050/866.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2027/1/114d9c44-0e15-49ee-9fa9-7b5ac8455021.jpg?x-bce-process=image/format,f_auto"
+      },
+      {
+        "id": "20270102-8c76dbbdfaab",
+        "date": "2027-01-02",
+        "category": "赚钱与就业",
+        "title": "云南云枢算力聚合平台上线，词元超市支持251个模型",
+        "summary": "平台已上线251个模型条目，汇聚阿里、字节等12家厂商，支持一站式试用、成本核算与统一API调用，已落地工业碳足迹、微短剧、跨境电商等场景。",
+        "laoma_take": "中小团队按单任务核算成本，比自建API对接省事。",
+        "tags": [
+          "算力平台",
+          "词元交易",
+          "中小企业"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+        "source_name": "中国新闻网",
+        "lang": "zh",
+        "archived": false,
+        "cover_url": "https://www.chinanews.com.cn/fileftp/2022/04/2022-04-20/U719P4T47D50049F24533DT20220420152844.png"
+      },
+      {
+        "id": "20270102-cfe396aad0aa",
+        "date": "2027-01-02",
+        "category": "赚钱与就业",
+        "title": "联通元景接入腾讯WorkBuddy：词元包10元/月起",
+        "summary": "联通元景算力接入腾讯WorkBuddy，可选DeepSeek-V4-Flash等模型；MaaS词元包10元每月含1万元铢，试商用期订购额度三倍到账。",
+        "laoma_take": "按词元明码计价，开发者可先小额试用来比对成本。",
+        "tags": [
+          "联通",
+          "词元计费",
+          "MaaS"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://www.ithome.com/1/050/822.htm",
+        "source_name": "IT之家",
+        "lang": "zh",
+        "archived": false,
+        "cover_url": "https://img.ithome.com/newsuploadfiles/2027/1/1cda1ffa-6416-4d4d-9a69-396fb266c813.jpg"
+      },
+      {
+        "id": "20270102-1d9c85b86b27",
+        "date": "2027-01-02",
+        "category": "科研与毕业",
+        "title": "通用机器学习势算晶格热导率可靠性仍有差距",
+        "summary": "auto-kappa-MLIP工作流用两种通用机器学习势计算293种材料的晶格热导率；NequIP-OAM-XL无系统偏差、94%材料误差在50%内，MACE-MPA-0误差更大。",
+        "laoma_take": "用通用MLIP算热导率先对照DFT校准，别直接出结论。",
+        "tags": [
+          "机器学习势",
+          "热导率",
+          "计算材料"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2612.49902",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
+      {
+        "id": "20270102-ccb0dcbd4574",
+        "date": "2027-01-02",
+        "category": "科研与毕业",
+        "title": "甘将智能体自改分析代码，XRD精修失败率降77%",
+        "summary": "科学智能体Gan Jiang在粉末X射线衍射中自主控制实验，通过递归自改进修订分析代码；900组配对测试中精修失败由389降至88，降幅77%。",
+        "laoma_take": "科学家该把失败精修记录喂给智能体，让它改代码而非只提问。",
+        "tags": [
+          "科学智能体",
+          "XRD精修",
+          "自动化科研"
+        ],
+        "topics": [],
+        "priority": "pick",
+        "source_url": "https://arxiv.org/abs/2610.07862",
+        "source_name": "arXiv",
+        "lang": "en",
+        "archived": false
+      },
       {
         "id": "20270101-12165b50813f",
         "date": "2027-01-01",
@@ -12773,5 +12930,5 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T01:40:00+00:00"
+  "generated_at": "2027-01-02T01:41:32+00:00"
 }
