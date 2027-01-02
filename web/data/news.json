@@ -4,8 +4,8 @@
   "latest_date": "2027-01-01",
   "stats": {
     "total": 139,
-    "active": 63,
-    "archived": 76,
+    "active": 55,
+    "archived": 84,
     "by_category": {
       "AI与前沿科技": 40,
       "赚钱与就业": 52,
@@ -1129,7 +1129,7 @@
       "source_url": "https://arxiv.org/abs/2612.38088",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261225-90fb5b0a3afe",
@@ -1148,7 +1148,7 @@
       "source_url": "https://arxiv.org/abs/2612.38313",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261225-e4ea482a9e6f",
@@ -1167,7 +1167,7 @@
       "source_url": "https://www.ithome.com/1/047/226.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261225-e93b1eb5950b",
@@ -1186,7 +1186,7 @@
       "source_url": "https://www.ithome.com/1/047/237.htm",
       "source_name": "IT之家",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://img.ithome.com/newsuploadfiles/2026/12/2f287492-5362-4c7f-9689-d36deb06df59.jpg"
     },
     {
@@ -1206,7 +1206,7 @@
       "source_url": "https://www.tmtpost.com/8252561.html",
       "source_name": "钛媒体",
       "lang": "zh",
-      "archived": false,
+      "archived": true,
       "cover_url": "https://images.tmtpost.com/uploads/images/2026/12/8644535e686784c8234870dde5d7edb8_1798123111.png?imageMogr2/auto-orient/strip/interlace/1/quality/85/format/jpg/thumbnail/1440x810&ext=.png"
     },
     {
@@ -1226,7 +1226,7 @@
       "source_url": "https://arxiv.org/abs/2612.39038",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261225-3fc71e15212d",
@@ -1245,7 +1245,7 @@
       "source_url": "https://arxiv.org/abs/2612.39008",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261225-ee21a9e48824",
@@ -1264,7 +1264,7 @@
       "source_url": "https://arxiv.org/abs/2610.26611",
       "source_name": "arXiv",
       "lang": "en",
-      "archived": false
+      "archived": true
     },
     {
       "id": "20261224-252c596db93b",
@@ -2762,5 +2762,5 @@
       ]
     }
   ],
-  "generated_at": "2027-01-01T00:30:59+00:00"
+  "generated_at": "2027-01-02T01:40:00+00:00"
 }

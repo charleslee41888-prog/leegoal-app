@@ -3,121 +3,12 @@
   "updated_at": "2027-01-01 07:08",
   "stats": {
     "total": 422,
-    "expiring": 16,
-    "available": 319,
+    "expiring": 15,
+    "available": 315,
     "unverified": 28,
-    "expired": 59
+    "expired": 64
   },
   "items": [
-    {
-      "id": "botkeep-christmas-3months",
-      "name": "Botkeep · 圣诞码 CHRISTMAS2026 免费托管 3 个月",
-      "category": "云服务器",
-      "link": "https://botkeep.cloud/christmas-free",
-      "threshold": "免费账号邮箱验证 + 兑换码 CHRISTMAS2026，免绑卡，限前 10000 账号",
-      "amount": "3 个服务席位共用 1.5GB 内存 / 1 vCore / 1GB 存储 × 3 个月（自兑换日起算）",
-      "deadline": "2027-01-01",
-      "difficulty": 2,
-      "priority": [
-        "noc",
-        "easy",
-        "limited"
-      ],
-      "note": "官方活动页 12/26 直读：12/23–1/2 01:00 CET 兑换码 CHRISTMAS2026，1/1 前兑换可免用到 4/1；3 服务席位共用 1.5GB 内存/1 vCore/1GB 存储，免绑卡，限量 1 万账号；官方域名更正为 botkeep.cloud（旧 botkeep.com 跳转 lander）；12/27 aihr 复核。",
-      "source_layer": "官方确认",
-      "unverified": false,
-      "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
-      "status": "即将过期",
-      "urgent": true,
-      "days_left": 0
-    },
-    {
-      "id": "firecrawl-christmas-2000",
-      "name": "Firecrawl · 圣诞免费档翻倍 2000 积分",
-      "category": "Token",
-      "link": "https://www.firecrawl.dev/pricing",
-      "threshold": "注册免费档，免绑卡",
-      "amount": "2,000 积分（圣诞翻倍，网页抓取/爬取 API）",
-      "deadline": "2027-01-01",
-      "difficulty": 2,
-      "priority": [
-        "easy",
-        "noc",
-        "limited"
-      ],
-      "note": "aihr 日报59（12/26）核实 www.firecrawl.dev/pricing 实测 200；口径至 2027/1/1，给 Agent 做网页转 Markdown 与抓取很顺手。",
-      "source_layer": "聚合站收录",
-      "unverified": false,
-      "first_seen": "2026-12-26",
-      "last_seen": "2026-12-29",
-      "status": "即将过期",
-      "urgent": true,
-      "days_left": 0
-    },
-    {
-      "id": "sydear-free-1m-spu",
-      "name": "Sydear · 免费 API 注册领 100 万 SPU（30 天）",
-      "category": "Token",
-      "link": "https://sydear.space/",
-      "threshold": "邮箱注册并验证，免绑卡",
-      "amount": "1,000,000 SPU/30 天，10 RPM、3000 请求/天、并发 2，9 个模型 OpenAI 兼容",
-      "deadline": "2027-01-01",
-      "difficulty": 2,
-      "priority": [
-        "noc",
-        "limited"
-      ],
-      "note": "泰国网关含 GLM-5.3-Flash / DeepSeek V4.1-Flash 等；FAQ 写 1000 请求/天与套餐 3000 不一致，以 Console 为准。",
-      "source_layer": "官方确认",
-      "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
-      "status": "即将过期",
-      "urgent": true,
-      "days_left": 0
-    },
-    {
-      "id": "aliyun-intl-token-plan-half-price",
-      "name": "阿里云国际站 Token Plan 个人版 · 新客半价至 1/1",
-      "category": "Token",
-      "link": "https://www.alibabacloud.com/",
-      "threshold": "国际站新客（从未买过个人版）+ 实名，需绑卡订阅",
-      "amount": "Lite $3/月（原 $6）2 万 Credits；Essential $5/月（原 $10）4.5 万 Credits，可调 Qwen4-Max/DeepSeek V4.1 Flash/GLM-5.4",
-      "deadline": "2027-01-01",
-      "difficulty": 3,
-      "priority": [
-        "limited"
-      ],
-      "note": "AI技术网 10166（12/30 官方文档核实）：北京时间 2027-01-01 00:00 收口，之后原价续费；仅新加坡地域，限编程/智能体工具内交互使用，禁跑脚本或自建后端。",
-      "source_layer": "官方确认",
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
-      "status": "即将过期",
-      "urgent": true,
-      "days_left": 0
-    },
-    {
-      "id": "quotum-free-deepseek-20m-daily",
-      "name": "quotum · 免费 DeepSeek V4.1 Flash API 每天最高 2000 万 Token",
-      "category": "Token",
-      "link": "https://quotum.org/free",
-      "threshold": "Discord / Google / GitHub / 邮箱注册；Discord 档需账号满 30 天并加官方服务器",
-      "amount": "每天最高 2000 万 Token（officina-deepseek-v4-1-flash-1214-uncensored）",
-      "deadline": "2027-01-01",
-      "difficulty": 3,
-      "priority": [
-        "big",
-        "noc",
-        "limited"
-      ],
-      "note": "官网免费页 12/28 直读 200；加量档至北京 1/1 08:00，之后大幅下调；新号前两天减半、30 天内仅 20 天可用；额度用完从余额扣费，无需买其代币；Base URL https://api.quotum.org/v1。",
-      "source_layer": "官方确认",
-      "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
-      "status": "即将过期",
-      "urgent": true,
-      "days_left": 0
-    },
     {
       "id": "sybil-all-open-models-free",
       "name": "Sybil · 全站开源模型网页 + API 限免",
@@ -139,7 +30,7 @@
       "last_seen": "2026-12-29",
       "status": "即将过期",
       "urgent": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
       "id": "chatgpt-skydive-plus-1h",
@@ -159,7 +50,7 @@
       "last_seen": "2027-01-01",
       "status": "即将过期",
       "urgent": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
       "id": "flyio-hackmas-2026",
@@ -179,7 +70,7 @@
       "last_seen": "2027-01-01",
       "status": "即将过期",
       "urgent": true,
-      "days_left": 1
+      "days_left": 0
     },
     {
       "id": "anthropic-holiday-2x",
@@ -198,8 +89,8 @@
       "first_seen": "2026-12-22",
       "last_seen": "2027-01-01",
       "status": "即将过期",
-      "urgent": false,
-      "days_left": 2
+      "urgent": true,
+      "days_left": 1
     },
     {
       "id": "hyperset-december-build-pass",
@@ -220,8 +111,8 @@
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-31",
       "status": "即将过期",
-      "urgent": false,
-      "days_left": 2
+      "urgent": true,
+      "days_left": 1
     },
     {
       "id": "devin-chatgpt-200-cloud",
@@ -241,8 +132,8 @@
       "first_seen": "2026-12-24",
       "last_seen": "2027-01-01",
       "status": "即将过期",
-      "urgent": false,
-      "days_left": 2
+      "urgent": true,
+      "days_left": 1
     },
     {
       "id": "perplexity-holiday-100k-coding",
@@ -262,8 +153,8 @@
       "first_seen": "2026-12-25",
       "last_seen": "2027-01-01",
       "status": "即将过期",
-      "urgent": false,
-      "days_left": 2
+      "urgent": true,
+      "days_left": 1
     },
     {
       "id": "render-holiday-15-credit",
@@ -282,8 +173,8 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-29",
       "status": "即将过期",
-      "urgent": false,
-      "days_left": 2
+      "urgent": true,
+      "days_left": 1
     },
     {
       "id": "sandscale-holiday-300h",
@@ -305,7 +196,7 @@
       "last_seen": "2027-01-01",
       "status": "即将过期",
       "urgent": false,
-      "days_left": 3
+      "days_left": 2
     },
     {
       "id": "trae-keyword-lottery-500",
@@ -325,7 +216,7 @@
       "last_seen": "2026-12-31",
       "status": "即将过期",
       "urgent": false,
-      "days_left": 3
+      "days_left": 2
     },
     {
       "id": "zcode-newyear-100m-glm54",
@@ -347,7 +238,7 @@
       "last_seen": "2027-01-01",
       "status": "即将过期",
       "urgent": false,
-      "days_left": 3
+      "days_left": 2
     },
     {
       "id": "coderouter-tokenwatt-qwen-free",
@@ -367,9 +258,9 @@
       "source_layer": "官方确认",
       "first_seen": "2026-12-27",
       "last_seen": "2026-12-31",
-      "status": "可领",
+      "status": "即将过期",
       "urgent": false,
-      "days_left": 4
+      "days_left": 3
     },
     {
       "id": "zapier-mcp-free-tasks",
@@ -387,9 +278,9 @@
       "source_layer": "聚合站收录",
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-29",
-      "status": "可领",
+      "status": "即将过期",
       "urgent": false,
-      "days_left": 4
+      "days_left": 3
     },
     {
       "id": "grok-campus-leads-ultra",
@@ -407,9 +298,9 @@
       "source_layer": "官方确认",
       "first_seen": "2026-12-29",
       "last_seen": "2026-12-30",
-      "status": "可领",
+      "status": "即将过期",
       "urgent": false,
-      "days_left": 4
+      "days_left": 3
     },
     {
       "id": "tencent-hunyuan-demo-10b",
@@ -429,9 +320,9 @@
       "unverified": false,
       "first_seen": "2026-12-26",
       "last_seen": "2027-01-01",
-      "status": "可领",
+      "status": "即将过期",
       "urgent": false,
-      "days_left": 4
+      "days_left": 3
     },
     {
       "id": "fireworks-free-serverless-training",
@@ -452,7 +343,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 6
+      "days_left": 5
     },
     {
       "id": "inferaft-free-10m-daily",
@@ -474,7 +365,7 @@
       "last_seen": "2026-12-31",
       "status": "可领",
       "urgent": false,
-      "days_left": 7
+      "days_left": 6
     },
     {
       "id": "kado-holidays-invite-25m",
@@ -496,7 +387,7 @@
       "last_seen": "2026-12-31",
       "status": "可领",
       "urgent": false,
-      "days_left": 7
+      "days_left": 6
     },
     {
       "id": "claude-duet-500-weekly",
@@ -517,7 +408,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 7
+      "days_left": 6
     },
     {
       "id": "workbuddy-deepseek-v41",
@@ -539,7 +430,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 13
+      "days_left": 12
     },
     {
       "id": "qianwen-app-invite-100m",
@@ -560,7 +451,7 @@
       "last_seen": "2026-12-30",
       "status": "可领",
       "urgent": false,
-      "days_left": 17
+      "days_left": 16
     },
     {
       "id": "workbuddy-hy41-flash-free",
@@ -583,7 +474,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "apevon-science-xbfems-3000",
@@ -604,7 +495,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "databricks-genie-one-free",
@@ -624,7 +515,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "plamo3-translate-free",
@@ -646,7 +537,7 @@
       "last_seen": "2026-12-29",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "sakana-code-credits",
@@ -666,7 +557,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "stripe-queries-api-free",
@@ -688,7 +579,7 @@
       "last_seen": "2026-12-27",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "openference-deepseek",
@@ -708,7 +599,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "perplexity-free-coding-models-jan",
@@ -726,7 +617,7 @@
       "last_seen": "2026-12-31",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "perplexity-holiday-github-credits",
@@ -747,7 +638,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "qiniu-conatus",
@@ -769,7 +660,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "claude-smb-workshop-1month-max",
@@ -790,7 +681,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "developerweek-2027-hackathon",
@@ -811,7 +702,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 41
+      "days_left": 40
     },
     {
       "id": "scnet-maas-phase3-10m",
@@ -832,7 +723,7 @@
       "last_seen": "2026-12-31",
       "status": "可领",
       "urgent": false,
-      "days_left": 58
+      "days_left": 57
     },
     {
       "id": "hack-nation-8-200k-credits",
@@ -853,7 +744,7 @@
       "last_seen": "2026-12-31",
       "status": "可领",
       "urgent": false,
-      "days_left": 58
+      "days_left": 57
     },
     {
       "id": "capcut-adc-30000-credits",
@@ -876,7 +767,7 @@
       "last_seen": "2026-12-29",
       "status": "可领",
       "urgent": false,
-      "days_left": 63
+      "days_left": 62
     },
     {
       "id": "aliyun-bailian-student",
@@ -896,7 +787,7 @@
       "last_seen": "2026-12-29",
       "status": "可领",
       "urgent": false,
-      "days_left": 89
+      "days_left": 88
     },
     {
       "id": "guizhou-compute-voucher-30pct",
@@ -916,7 +807,7 @@
       "last_seen": "2026-12-30",
       "status": "可领",
       "urgent": false,
-      "days_left": 89
+      "days_left": 88
     },
     {
       "id": "cloudbase-ai-inspire-plan",
@@ -937,7 +828,7 @@
       "last_seen": "2027-01-01",
       "status": "可领",
       "urgent": false,
-      "days_left": 180
+      "days_left": 179
     },
     {
       "id": "ace-music",
@@ -7014,7 +6905,7 @@
       "last_seen": "2027-01-01",
       "status": "待验证",
       "urgent": false,
-      "days_left": 2
+      "days_left": 1
     },
     {
       "id": "devin-startups-holiday-bots",
@@ -7036,7 +6927,7 @@
       "last_seen": "2027-01-01",
       "status": "待验证",
       "urgent": false,
-      "days_left": 2
+      "days_left": 1
     },
     {
       "id": "google-vids-25-videos",
@@ -7059,7 +6950,7 @@
       "last_seen": "2027-01-01",
       "status": "待验证",
       "urgent": false,
-      "days_left": 30
+      "days_left": 29
     },
     {
       "id": "sensetime-roc",
@@ -7618,7 +7509,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -86
+      "days_left": -87
     },
     {
       "id": "kouzi-daily-120",
@@ -7639,7 +7530,7 @@
       "last_seen": "2026-12-15",
       "status": "已结束",
       "urgent": false,
-      "days_left": -17
+      "days_left": -18
     },
     {
       "id": "teleai-10b-token",
@@ -7660,7 +7551,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -17
+      "days_left": -18
     },
     {
       "id": "infron-kimi-glm-free",
@@ -7680,7 +7571,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -17
+      "days_left": -18
     },
     {
       "id": "opper-bienenelfe",
@@ -7700,7 +7591,7 @@
       "last_seen": "2026-12-15",
       "status": "已结束",
       "urgent": false,
-      "days_left": -17
+      "days_left": -18
     },
     {
       "id": "packet-token-factory",
@@ -7723,7 +7614,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -16
+      "days_left": -17
     },
     {
       "id": "pirouter-free-gpt",
@@ -7745,7 +7636,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -16
+      "days_left": -17
     },
     {
       "id": "trae-kuka-t",
@@ -7766,7 +7657,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -15
+      "days_left": -16
     },
     {
       "id": "vercel-quiverai-arrow-25",
@@ -7787,7 +7678,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -14
+      "days_left": -15
     },
     {
       "id": "iflytek-spark-x26",
@@ -7808,7 +7699,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -12
+      "days_left": -13
     },
     {
       "id": "qoder-research-program",
@@ -7830,7 +7721,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -12
+      "days_left": -13
     },
     {
       "id": "arena-gpt63-astra-direct",
@@ -7852,7 +7743,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -11
+      "days_left": -12
     },
     {
       "id": "zcode-weekend-100m",
@@ -7874,7 +7765,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -11
+      "days_left": -12
     },
     {
       "id": "zrouter-subq-savant-free",
@@ -7897,7 +7788,7 @@
       "last_seen": "2026-12-22",
       "status": "已结束",
       "urgent": false,
-      "days_left": -11
+      "days_left": -12
     },
     {
       "id": "perchai-deepseek-flash-1214-promo",
@@ -7919,7 +7810,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -10
+      "days_left": -11
     },
     {
       "id": "tencent-openclaw-free",
@@ -7940,7 +7831,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -8
+      "days_left": -9
     },
     {
       "id": "trae-cn-kimi-k32-flash-newuser",
@@ -7961,7 +7852,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -7
+      "days_left": -8
     },
     {
       "id": "workbuddy-kimi-k32-flash-free",
@@ -7983,7 +7874,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -6
+      "days_left": -7
     },
     {
       "id": "a2agent-christmas-spin",
@@ -8004,7 +7895,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -5
+      "days_left": -6
     },
     {
       "id": "alipay-ai-benefits-holiday",
@@ -8026,7 +7917,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -4
+      "days_left": -5
     },
     {
       "id": "inception-mercury-100m",
@@ -8047,7 +7938,7 @@
       "last_seen": "2026-12-30",
       "status": "已结束",
       "urgent": false,
-      "days_left": -4
+      "days_left": -5
     },
     {
       "id": "inferdex-deepseek-v41-eco-free",
@@ -8070,7 +7961,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -4
+      "days_left": -5
     },
     {
       "id": "zcode-christmas-100m-glm54",
@@ -8093,7 +7984,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -4
+      "days_left": -5
     },
     {
       "id": "elevenlabs-first-month-1usd-dec29",
@@ -8113,7 +8004,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -3
+      "days_left": -4
     },
     {
       "id": "codex-christmas-quota-reset",
@@ -8135,7 +8026,7 @@
       "last_seen": "2026-12-31",
       "status": "已结束",
       "urgent": false,
-      "days_left": -2
+      "days_left": -3
     },
     {
       "id": "tianyi-cloudpc-1month",
@@ -8157,7 +8048,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -2
+      "days_left": -3
     },
     {
       "id": "pinecone-starter-embedding-2x",
@@ -8181,7 +8072,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "zapier-pro-trial-december",
@@ -8204,7 +8095,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "100milionseek-100m-free",
@@ -8227,7 +8118,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "amd-modelscope-gpu-100h",
@@ -8250,7 +8141,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "inferway-christmas-20m-qwen4",
@@ -8271,7 +8162,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "iproyal-500-free-credits",
@@ -8293,7 +8184,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "langsmith-plus-free-2026",
@@ -8314,7 +8205,7 @@
       "last_seen": "2026-12-31",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "lovable-mobile-app-20-credits",
@@ -8337,7 +8228,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "madao-daily",
@@ -8357,7 +8248,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "pirouter-newyear-3days-gpt62-sol",
@@ -8378,7 +8269,7 @@
       "last_seen": "2026-12-31",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "pixai-christmas-credits",
@@ -8401,7 +8292,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "scaledown-free-december",
@@ -8423,7 +8314,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "scnet-newuser",
@@ -8444,7 +8335,7 @@
       "last_seen": "2026-12-31",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "t-cloud-public-250-eur",
@@ -8466,7 +8357,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "tencent-tokenhub-newuser",
@@ -8487,7 +8378,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "uos-ai-deepseek-50",
@@ -8510,7 +8401,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "vercel-gateway-fish-audio-free",
@@ -8532,7 +8423,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "aistore-shanghai-telecom-100m",
@@ -8554,7 +8445,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "hcompany-hover-free",
@@ -8575,7 +8466,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "kiro-holiday-10000-credits",
@@ -8596,7 +8487,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "mobileclaw-daily",
@@ -8616,7 +8507,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "mobilecloud-moma-25m",
@@ -8637,7 +8528,7 @@
       "last_seen": "2026-12-30",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "openrouter-inworld-realtime-free",
@@ -8658,7 +8549,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "orion-personal-ai-lifetime-free",
@@ -8680,7 +8571,7 @@
       "last_seen": "2026-12-30",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "qianwen-office-dual-membership",
@@ -8702,7 +8593,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "siliconflow-newuser",
@@ -8722,7 +8613,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "stepfun-step-code-invite-50m",
@@ -8743,7 +8634,7 @@
       "last_seen": "2026-12-31",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "tencent-lighthouse-workbuddy-1month",
@@ -8765,7 +8656,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "tencent-tokenhub-hy3d-36-points",
@@ -8786,7 +8677,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "unicom-cloud-ai-desktop-free-month",
@@ -8809,7 +8700,7 @@
       "last_seen": "2027-01-01",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "google-ai-pro-us-student-1year",
@@ -8829,7 +8720,7 @@
       "last_seen": "2026-12-30",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "huawei-madao-student-4000",
@@ -8850,7 +8741,7 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
-      "days_left": -1
+      "days_left": -2
     },
     {
       "id": "replit-holiday-2months-pro",
@@ -8872,8 +8763,117 @@
       "last_seen": "2026-12-29",
       "status": "已结束",
       "urgent": false,
+      "days_left": -2
+    },
+    {
+      "id": "botkeep-christmas-3months",
+      "name": "Botkeep · 圣诞码 CHRISTMAS2026 免费托管 3 个月",
+      "category": "云服务器",
+      "link": "https://botkeep.cloud/christmas-free",
+      "threshold": "免费账号邮箱验证 + 兑换码 CHRISTMAS2026，免绑卡，限前 10000 账号",
+      "amount": "3 个服务席位共用 1.5GB 内存 / 1 vCore / 1GB 存储 × 3 个月（自兑换日起算）",
+      "deadline": "2027-01-01",
+      "difficulty": 2,
+      "priority": [
+        "noc",
+        "easy",
+        "limited"
+      ],
+      "note": "官方活动页 12/26 直读：12/23–1/2 01:00 CET 兑换码 CHRISTMAS2026，1/1 前兑换可免用到 4/1；3 服务席位共用 1.5GB 内存/1 vCore/1GB 存储，免绑卡，限量 1 万账号；官方域名更正为 botkeep.cloud（旧 botkeep.com 跳转 lander）；12/27 aihr 复核。",
+      "source_layer": "官方确认",
+      "unverified": false,
+      "first_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
+      "status": "已结束",
+      "urgent": false,
+      "days_left": -1
+    },
+    {
+      "id": "firecrawl-christmas-2000",
+      "name": "Firecrawl · 圣诞免费档翻倍 2000 积分",
+      "category": "Token",
+      "link": "https://www.firecrawl.dev/pricing",
+      "threshold": "注册免费档，免绑卡",
+      "amount": "2,000 积分（圣诞翻倍，网页抓取/爬取 API）",
+      "deadline": "2027-01-01",
+      "difficulty": 2,
+      "priority": [
+        "easy",
+        "noc",
+        "limited"
+      ],
+      "note": "aihr 日报59（12/26）核实 www.firecrawl.dev/pricing 实测 200；口径至 2027/1/1，给 Agent 做网页转 Markdown 与抓取很顺手。",
+      "source_layer": "聚合站收录",
+      "unverified": false,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-29",
+      "status": "已结束",
+      "urgent": false,
+      "days_left": -1
+    },
+    {
+      "id": "sydear-free-1m-spu",
+      "name": "Sydear · 免费 API 注册领 100 万 SPU（30 天）",
+      "category": "Token",
+      "link": "https://sydear.space/",
+      "threshold": "邮箱注册并验证，免绑卡",
+      "amount": "1,000,000 SPU/30 天，10 RPM、3000 请求/天、并发 2，9 个模型 OpenAI 兼容",
+      "deadline": "2027-01-01",
+      "difficulty": 2,
+      "priority": [
+        "noc",
+        "limited"
+      ],
+      "note": "泰国网关含 GLM-5.3-Flash / DeepSeek V4.1-Flash 等；FAQ 写 1000 请求/天与套餐 3000 不一致，以 Console 为准。",
+      "source_layer": "官方确认",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "status": "已结束",
+      "urgent": false,
+      "days_left": -1
+    },
+    {
+      "id": "aliyun-intl-token-plan-half-price",
+      "name": "阿里云国际站 Token Plan 个人版 · 新客半价至 1/1",
+      "category": "Token",
+      "link": "https://www.alibabacloud.com/",
+      "threshold": "国际站新客（从未买过个人版）+ 实名，需绑卡订阅",
+      "amount": "Lite $3/月（原 $6）2 万 Credits；Essential $5/月（原 $10）4.5 万 Credits，可调 Qwen4-Max/DeepSeek V4.1 Flash/GLM-5.4",
+      "deadline": "2027-01-01",
+      "difficulty": 3,
+      "priority": [
+        "limited"
+      ],
+      "note": "AI技术网 10166（12/30 官方文档核实）：北京时间 2027-01-01 00:00 收口，之后原价续费；仅新加坡地域，限编程/智能体工具内交互使用，禁跑脚本或自建后端。",
+      "source_layer": "官方确认",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "status": "已结束",
+      "urgent": false,
+      "days_left": -1
+    },
+    {
+      "id": "quotum-free-deepseek-20m-daily",
+      "name": "quotum · 免费 DeepSeek V4.1 Flash API 每天最高 2000 万 Token",
+      "category": "Token",
+      "link": "https://quotum.org/free",
+      "threshold": "Discord / Google / GitHub / 邮箱注册；Discord 档需账号满 30 天并加官方服务器",
+      "amount": "每天最高 2000 万 Token（officina-deepseek-v4-1-flash-1214-uncensored）",
+      "deadline": "2027-01-01",
+      "difficulty": 3,
+      "priority": [
+        "big",
+        "noc",
+        "limited"
+      ],
+      "note": "官网免费页 12/28 直读 200；加量档至北京 1/1 08:00，之后大幅下调；新号前两天减半、30 天内仅 20 天可用；额度用完从余额扣费，无需买其代币；Base URL https://api.quotum.org/v1。",
+      "source_layer": "官方确认",
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "status": "已结束",
+      "urgent": false,
       "days_left": -1
     }
   ],
-  "generated_at": "2026-12-31T23:32:53+00:00"
+  "generated_at": "2027-01-02T01:40:00+00:00"
 }
